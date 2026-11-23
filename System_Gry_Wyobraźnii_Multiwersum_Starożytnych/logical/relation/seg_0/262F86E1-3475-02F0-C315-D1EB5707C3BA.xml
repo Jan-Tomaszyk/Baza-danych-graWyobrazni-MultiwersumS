@@ -4,12 +4,12 @@
 <createdTime>2026-06-06 17:30:48 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="2E7E2234-E01C-AA44-D3B2-5926F38E4C51" value="true"/>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
 </engineerTo>
 <sourcePk>4F9D44BC-04A0-C243-D182-CC85AC48234F</sourcePk>
 <identifying>false</identifying>
-<nameOnSource>broń wymagana do techniki</nameOnSource>
-<nameOnTarget>specjalna technika</nameOnTarget>
+<nameOnSource>jest wymagana</nameOnSource>
+<nameOnTarget>wymaga</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

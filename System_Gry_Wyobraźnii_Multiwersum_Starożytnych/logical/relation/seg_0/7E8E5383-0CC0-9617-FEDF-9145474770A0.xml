@@ -4,12 +4,12 @@
 <createdTime>2026-06-06 17:28:31 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="2E7E2234-E01C-AA44-D3B2-5926F38E4C51" value="true"/>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
 </engineerTo>
 <sourcePk>7E79DA88-E4DA-17E3-588B-37D8902FB5C6</sourcePk>
 <identifying>true</identifying>
-<nameOnSource>Wymagana Umiejętność</nameOnSource>
-<nameOnTarget>Kategoria Umiejęrnościowa</nameOnTarget>
+<nameOnSource>jest wymagana</nameOnSource>
+<nameOnTarget>wymaga</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

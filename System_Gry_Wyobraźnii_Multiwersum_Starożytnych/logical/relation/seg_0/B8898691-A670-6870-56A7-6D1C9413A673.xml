@@ -8,8 +8,8 @@
 </engineerTo>
 <sourcePk>891293CD-8750-3751-976C-7CA458C33636</sourcePk>
 <identifying>true</identifying>
-<nameOnSource>typ</nameOnSource>
-<nameOnTarget>egzemplarz</nameOnTarget>
+<nameOnSource>definiuje</nameOnSource>
+<nameOnTarget>należy</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

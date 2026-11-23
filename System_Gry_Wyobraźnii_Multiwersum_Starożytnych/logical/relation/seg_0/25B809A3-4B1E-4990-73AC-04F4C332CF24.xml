@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>AA62C970-15AA-9C13-490C-288FE7F6D8A0</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>określa</nameOnSource>
+<nameOnTarget>należy</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
