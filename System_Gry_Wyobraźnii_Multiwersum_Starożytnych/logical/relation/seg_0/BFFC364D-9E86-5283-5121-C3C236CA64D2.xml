@@ -4,10 +4,12 @@
 <createdTime>2026-06-06 21:49:36 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="2E7E2234-E01C-AA44-D3B2-5926F38E4C51" value="true"/>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
 </engineerTo>
 <sourcePk>D605D08D-7A8A-AC6C-8B9B-73F470E7468B</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>dotyczy</nameOnSource>
+<nameOnTarget>dotyczy</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

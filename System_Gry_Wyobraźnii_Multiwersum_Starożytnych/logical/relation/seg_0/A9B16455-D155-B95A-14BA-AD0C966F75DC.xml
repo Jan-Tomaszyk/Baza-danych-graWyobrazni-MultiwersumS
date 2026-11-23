@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>A6417DC0-CB09-A72C-AD74-DD1561F2ED73</sourcePk>
 <identifying>true</identifying>
+<nameOnSource>posiada</nameOnSource>
+<nameOnTarget>jest posiadana</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

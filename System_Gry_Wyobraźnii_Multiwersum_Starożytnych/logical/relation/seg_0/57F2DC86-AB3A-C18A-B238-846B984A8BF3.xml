@@ -8,8 +8,8 @@
 </engineerTo>
 <sourcePk>9FDE8CF9-EB6C-AC35-D2E7-EA203581076D</sourcePk>
 <identifying>false</identifying>
-<nameOnSource>z niej pochodzi</nameOnSource>
-<nameOnTarget>jest z</nameOnTarget>
+<nameOnSource>określa</nameOnSource>
+<nameOnTarget>należy</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

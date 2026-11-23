@@ -456,6 +456,7 @@
 <engineerTo>
 <item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <referedAttribute>4DB9EC79-F3A8-AA56-A5FF-8233C87661C2</referedAttribute>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>

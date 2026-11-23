@@ -8,8 +8,10 @@
 </engineerTo>
 <sourcePk>F494AF07-A79B-D58B-521D-8CE4F5B6589A</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>posiada</nameOnSource>
+<nameOnTarget>należy do</nameOnTarget>
 <optionalSource>true</optionalSource>
-<optionalTarget>false</optionalTarget>
+<optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>24646F6A-CBF0-BBE7-9D20-0917A3C557EE</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

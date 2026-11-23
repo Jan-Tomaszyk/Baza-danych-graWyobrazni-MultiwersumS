@@ -8,6 +8,8 @@
 </engineerTo>
 <sourcePk>73C0572E-3FA7-B2C7-5CD7-22277FCF78D0</sourcePk>
 <identifying>false</identifying>
+<nameOnSource>posiada</nameOnSource>
+<nameOnTarget>znajdują się</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="obecność na sesji" directorySegmentName="seg_0" id="01592E50-57F7-DF73-A058-BF6C141C34BF">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-11-23 13:31:48 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<engineerTo>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+</engineerTo>
+<sourcePk>CE93F0D0-B6EF-98A5-DBBE-156351161C97</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>posiada wiele</nameOnSource>
+<nameOnTarget>dotyczy</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9BB19572-C1BF-9B3E-1369-7A0F935214C8</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5EE43E3C-1CB2-5024-075A-232D60906DB0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
