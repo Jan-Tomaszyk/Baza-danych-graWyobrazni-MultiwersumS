@@ -25,7 +25,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data początku" id="CA05D102-9E36-1566-FFFE-B092C554A4C4">
+<Attribute name="Data początku" id="CA05D102-9E36-1566-FFFE-B092C554A4C4">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:56:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -35,7 +35,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data obecna" id="9B6C9125-8573-D5C7-14CA-4D0CD0B884F2">
+<Attribute name="Data obecna" id="9B6C9125-8573-D5C7-14CA-4D0CD0B884F2">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:57:06 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -45,7 +45,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data końca" id="14ABDE97-59CD-750C-57CD-9EC33540CCDA">
+<Attribute name="Data końca" id="14ABDE97-59CD-750C-57CD-9EC33540CCDA">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:57:20 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -56,7 +56,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data rozpoczęcia" id="01F22DD1-43C5-881A-2891-4B07B17C72A3">
+<Attribute name="Data rozpoczęcia" id="01F22DD1-43C5-881A-2891-4B07B17C72A3">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 01:00:52 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -67,7 +67,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data zakończenia" id="D139058B-8452-2000-C79B-793A656DFF0D">
+<Attribute name="Data zakończenia" id="D139058B-8452-2000-C79B-793A656DFF0D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 01:01:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

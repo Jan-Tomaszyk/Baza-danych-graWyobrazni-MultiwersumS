@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="nazwa" id="90CC39C5-0428-6172-4854-F837DB502D38">
+<Attribute name="Nazwa" id="90CC39C5-0428-6172-4854-F837DB502D38">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:50:07 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -26,7 +26,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="opis" id="7ED5C27C-A1D7-D7BF-1D62-2E7EEFE1FA21">
+<Attribute name="Opis" id="7ED5C27C-A1D7-D7BF-1D62-2E7EEFE1FA21">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:50:14 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

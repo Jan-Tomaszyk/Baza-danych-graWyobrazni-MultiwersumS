@@ -28,7 +28,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bonus_do_cech_co_poziomów" id="E0CFDFD7-D3CA-3FF4-552C-C5DC79068652">
+<Attribute name="Bonus do cech co poziomów" id="E0CFDFD7-D3CA-3FF4-552C-C5DC79068652">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:53:28 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -39,7 +39,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bonus_do_cech_wartość" id="1E8FA44B-2251-D7BD-4A24-1D8B970FD20E">
+<Attribute name="Bonus do cech wartość" id="1E8FA44B-2251-D7BD-4A24-1D8B970FD20E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:01:44 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -49,7 +49,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="punkty_cech_na_awans" id="5CF74820-6D49-5770-B321-92354F501C7D">
+<Attribute name="Punkty cech na awans" id="5CF74820-6D49-5770-B321-92354F501C7D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:01:44 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -59,7 +59,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bonusy za rangę" id="AE8052F7-1194-B091-C9D6-6A6A11D67C8D">
+<Attribute name="Bonusy za rangę" id="AE8052F7-1194-B091-C9D6-6A6A11D67C8D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:52:44 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -71,7 +71,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="minimalne punkty klasowe" id="80FC3D50-3186-144F-18E6-C581E5231B39">
+<Attribute name="Minimalne punkty klasowe" id="80FC3D50-3186-144F-18E6-C581E5231B39">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:53:16 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -82,7 +82,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nazwa1" id="BCEBD3A6-00F4-8AA7-DC2E-9A3E5B89FFD5">
+<Attribute name="Nazwa3" id="BCEBD3A6-00F4-8AA7-DC2E-9A3E5B89FFD5">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:55:14 UTC</createdTime>
 <generatorID>9201EE2A-95DE-C8AC-33C3-0CD7CBDEA49B</generatorID>
@@ -109,7 +109,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nazwa11" id="C7811218-3FC4-CF0A-D7EE-79C10453108D">
+<Attribute name="Nazwa1" id="C7811218-3FC4-CF0A-D7EE-79C10453108D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:57:14 UTC</createdTime>
 <generatorID>9DD11DF5-01BD-8CCB-D649-8CDD2097689A</generatorID>

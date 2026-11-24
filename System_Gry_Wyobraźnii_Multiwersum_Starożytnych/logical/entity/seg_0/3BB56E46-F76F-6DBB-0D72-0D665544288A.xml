@@ -17,7 +17,7 @@
 <preferredAbbreviation>Klasy</preferredAbbreviation>
 <shortName>Klasa</shortName>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="nazwa" id="F10F2E4B-F463-52B2-7652-9A4F806271D6">
+<Attribute name="Nazwa" id="F10F2E4B-F463-52B2-7652-9A4F806271D6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:43:37 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -28,7 +28,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="premiowana_cecha1" id="31A9299B-E84C-3337-7458-E72E1D9B8C46">
+<Attribute name="Premiowana cecha pierwsza" id="31A9299B-E84C-3337-7458-E72E1D9B8C46">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 21:44:51 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -39,7 +39,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="premiowana_cecha2" id="A09B9209-4A6D-D7D5-E8C2-BB21D05D18FE">
+<Attribute name="Premiowana cecha druga" id="A09B9209-4A6D-D7D5-E8C2-BB21D05D18FE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:58:59 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -50,7 +50,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="premiowana_cecha3" id="BD678C24-6521-01AF-D9BC-4BB3A4EFE55C">
+<Attribute name="Premiowana cecha trzecia" id="BD678C24-6521-01AF-D9BC-4BB3A4EFE55C">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:58:59 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

@@ -26,7 +26,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data realna" id="61D32B29-BDD7-FBED-1493-0F4400C40FF6">
+<Attribute name="Data realna" id="61D32B29-BDD7-FBED-1493-0F4400C40FF6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 01:01:22 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -37,7 +37,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data początku" id="A54F8D64-7D42-C0FD-9804-4A83A831188C">
+<Attribute name="Data początku" id="A54F8D64-7D42-C0FD-9804-4A83A831188C">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 01:01:22 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -48,7 +48,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="data końca" id="1018E0BB-BAB2-3925-897F-FD9C76FA1F64">
+<Attribute name="Data końca" id="1018E0BB-BAB2-3925-897F-FD9C76FA1F64">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 01:01:22 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

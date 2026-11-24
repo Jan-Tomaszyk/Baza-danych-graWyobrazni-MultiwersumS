@@ -16,7 +16,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="rodzaj" id="D847E1EA-1770-E674-8513-D1674A48AA2A">
+<Attribute name="Rodzaj" id="D847E1EA-1770-E674-8513-D1674A48AA2A">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:23:36 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -27,7 +27,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="czas spożycia" id="CF9E91E5-70FD-664F-16A7-FFB0EAED3BB0">
+<Attribute name="Czas spożycia" id="CF9E91E5-70FD-664F-16A7-FFB0EAED3BB0">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:25:55 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -38,7 +38,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="przywracane punkty energii" id="A9EF9008-9515-994B-09A0-45257B3F917C">
+<Attribute name="Przywracane punkty energii" id="A9EF9008-9515-994B-09A0-45257B3F917C">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:23:36 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -49,7 +49,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="przywracane punkty życia" id="C3E88512-0577-32B6-3591-676C8F84EBE2">
+<Attribute name="Przywracane punkty życia" id="C3E88512-0577-32B6-3591-676C8F84EBE2">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:23:36 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -60,7 +60,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="przywracana mana" id="22FD4C48-FBC6-E70D-2B9F-544BAABD4185">
+<Attribute name="Przywracana mana" id="22FD4C48-FBC6-E70D-2B9F-544BAABD4185">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:23:36 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -71,7 +71,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bonusy i efekty" id="6922CA17-3DE2-6648-800D-999632030DB4">
+<Attribute name="Bonusy i efekty" id="6922CA17-3DE2-6648-800D-999632030DB4">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:26:03 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -82,7 +82,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="czas trwania bonusów i efektów" id="2AE1F351-B7B5-8166-8F88-91B899116D52">
+<Attribute name="Czas trwania bonusów i efektów" id="2AE1F351-B7B5-8166-8F88-91B899116D52">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 17:26:05 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

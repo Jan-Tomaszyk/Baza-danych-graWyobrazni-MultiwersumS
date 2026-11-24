@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="06BB782E-F304-7BC6-C47A-11D041950CAB" name="Klasa_przeciwnika">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="06BB782E-F304-7BC6-C47A-11D041950CAB" name="Klasa przeciwnika">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-04 15:04:24 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -17,7 +17,7 @@
 <preferredAbbreviation>Klasy_Przeciwników</preferredAbbreviation>
 <shortName>KP</shortName>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="nazwa" id="6FE59279-712D-BA23-DC8B-2428EE63BB1E">
+<Attribute name="Nazwa" id="6FE59279-712D-BA23-DC8B-2428EE63BB1E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:19:25 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -28,7 +28,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="minimalny poziom" id="459C10B0-7F40-DB05-DA4A-68D9D9926B1E">
+<Attribute name="Minimalny poziom" id="459C10B0-7F40-DB05-DA4A-68D9D9926B1E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:10:31 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -39,7 +39,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="maksymalny poziom" id="A4E739D2-5914-AA5C-A311-4752525EB2C1">
+<Attribute name="Maksymalny poziom" id="A4E739D2-5914-AA5C-A311-4752525EB2C1">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:11:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -50,7 +50,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Siła poziom_1" id="A881D94C-D5EC-E7CF-820C-8EFF8FA9431D">
+<Attribute name="Siła poziom 1" id="A881D94C-D5EC-E7CF-820C-8EFF8FA9431D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -61,7 +61,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wytrzymałość poziom_1" id="B1CE7CCD-ECF9-7752-F695-4BADE91D71B2">
+<Attribute name="Wytrzymałość poziom 1" id="B1CE7CCD-ECF9-7752-F695-4BADE91D71B2">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -72,7 +72,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Kondycja poziom_1" id="CDC133B2-F403-A081-624F-265B09550EFE">
+<Attribute name="Kondycja poziom 1" id="CDC133B2-F403-A081-624F-265B09550EFE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -83,7 +83,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Zręczność poziom_1" id="0235D621-B6A7-CE20-EB87-C9D424943E34">
+<Attribute name="Zręczność poziom 1" id="0235D621-B6A7-CE20-EB87-C9D424943E34">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -94,7 +94,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Zwinność poziom_1" id="8F05B058-9626-3FB9-E329-ECE1AEF5EDEC">
+<Attribute name="Zwinność poziom 1" id="8F05B058-9626-3FB9-E329-ECE1AEF5EDEC">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -105,7 +105,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Mądrość poziom_1" id="ADEB03B4-C17E-E863-F72E-4E7FB62F4488">
+<Attribute name="Mądrość poziom 1" id="ADEB03B4-C17E-E863-F72E-4E7FB62F4488">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -116,7 +116,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Inteligencja poziom_1" id="9AE2BD9D-F75F-B24B-6917-28D88717D9CD">
+<Attribute name="Inteligencja poziom 1" id="9AE2BD9D-F75F-B24B-6917-28D88717D9CD">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -127,7 +127,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Charyzma poziom_1" id="C710DD08-50C8-590D-C535-69F30A483D68">
+<Attribute name="Charyzma poziom 1" id="C710DD08-50C8-590D-C535-69F30A483D68">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -138,7 +138,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Pobożność poziom_1" id="0FD3FCBF-CC85-EB68-09D1-3CF501B50276">
+<Attribute name="Pobożność poziom 1" id="0FD3FCBF-CC85-EB68-09D1-3CF501B50276">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -149,7 +149,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wola poziom_1" id="918AEB76-6F29-D235-9F47-CADAFFC006BE">
+<Attribute name="Wola poziom 1" id="918AEB76-6F29-D235-9F47-CADAFFC006BE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -270,7 +270,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="opis" id="4573389A-D256-70A2-EAB3-19FE1014EDCA">
+<Attribute name="Opis" id="4573389A-D256-70A2-EAB3-19FE1014EDCA">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-20 00:49:45 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
