@@ -52,7 +52,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="cena domyślna[główna waluta]" id="7747183D-A7B4-B1AF-B115-165B47A3DB6E">
+<Attribute name="cena domyślna w głównej walucie" id="7747183D-A7B4-B1AF-B115-165B47A3DB6E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 19:09:28 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

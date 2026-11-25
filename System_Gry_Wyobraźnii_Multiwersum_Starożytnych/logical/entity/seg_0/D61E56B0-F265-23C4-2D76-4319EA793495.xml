@@ -186,7 +186,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="długość[cm]" id="863BE816-F367-B44F-91CF-01EBA0C2D0E6">
+<Attribute name="długość cm" id="863BE816-F367-B44F-91CF-01EBA0C2D0E6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 16:55:44 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -197,7 +197,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="długość uchwytu[cm]" id="F6CB0A53-28D9-C471-4663-2753E37F0E8D">
+<Attribute name="długość uchwytu cm" id="F6CB0A53-28D9-C471-4663-2753E37F0E8D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 16:55:45 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
