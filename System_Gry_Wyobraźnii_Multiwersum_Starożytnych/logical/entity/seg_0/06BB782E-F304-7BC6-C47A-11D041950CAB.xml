@@ -50,7 +50,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Siła poziom 1" id="A881D94C-D5EC-E7CF-820C-8EFF8FA9431D">
+<Attribute name="Siła poziom pierwszy" id="A881D94C-D5EC-E7CF-820C-8EFF8FA9431D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -61,7 +61,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wytrzymałość poziom 1" id="B1CE7CCD-ECF9-7752-F695-4BADE91D71B2">
+<Attribute name="Wytrzymałość poziom pierwszy" id="B1CE7CCD-ECF9-7752-F695-4BADE91D71B2">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -72,7 +72,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Kondycja poziom 1" id="CDC133B2-F403-A081-624F-265B09550EFE">
+<Attribute name="Kondycja poziom pierwszy" id="CDC133B2-F403-A081-624F-265B09550EFE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -83,7 +83,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Zręczność poziom 1" id="0235D621-B6A7-CE20-EB87-C9D424943E34">
+<Attribute name="Zręczność poziom pierwszy" id="0235D621-B6A7-CE20-EB87-C9D424943E34">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -94,7 +94,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Zwinność poziom 1" id="8F05B058-9626-3FB9-E329-ECE1AEF5EDEC">
+<Attribute name="Zwinność poziom pierwszy" id="8F05B058-9626-3FB9-E329-ECE1AEF5EDEC">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -105,7 +105,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Mądrość poziom 1" id="ADEB03B4-C17E-E863-F72E-4E7FB62F4488">
+<Attribute name="Mądrość poziom pierwszy" id="ADEB03B4-C17E-E863-F72E-4E7FB62F4488">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -116,7 +116,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Inteligencja poziom 1" id="9AE2BD9D-F75F-B24B-6917-28D88717D9CD">
+<Attribute name="Inteligencja poziom pierwszy" id="9AE2BD9D-F75F-B24B-6917-28D88717D9CD">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -127,7 +127,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Charyzma poziom 1" id="C710DD08-50C8-590D-C535-69F30A483D68">
+<Attribute name="Charyzma poziom pierwszy" id="C710DD08-50C8-590D-C535-69F30A483D68">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -138,7 +138,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Pobożność poziom 1" id="0FD3FCBF-CC85-EB68-09D1-3CF501B50276">
+<Attribute name="Pobożność poziom pierwszy" id="0FD3FCBF-CC85-EB68-09D1-3CF501B50276">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -149,7 +149,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wola poziom 1" id="918AEB76-6F29-D235-9F47-CADAFFC006BE">
+<Attribute name="Wola poziom pierwszy" id="918AEB76-6F29-D235-9F47-CADAFFC006BE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:03:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

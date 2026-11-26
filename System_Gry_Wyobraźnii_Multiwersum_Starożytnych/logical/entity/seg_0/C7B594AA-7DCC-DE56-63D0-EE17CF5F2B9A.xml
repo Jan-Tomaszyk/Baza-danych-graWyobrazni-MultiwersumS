@@ -119,18 +119,6 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Test/Testy obrażeń" id="DB3BFF37-1384-7F6E-8CB7-AD713D68AEC9">
-<createdBy>Jasiu</createdBy>
-<createdTime>2026-06-05 20:36:21 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="Test na zniszczenie" id="2EE3C608-8D7F-5E45-FAE6-0331153E25F6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:36:22 UTC</createdTime>

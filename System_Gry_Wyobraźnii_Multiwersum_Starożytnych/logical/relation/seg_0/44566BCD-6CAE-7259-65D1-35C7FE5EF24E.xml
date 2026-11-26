@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_39" directorySegmentName="seg_0" id="44566BCD-6CAE-7259-65D1-35C7FE5EF24E">
+<createdBy>macie</createdBy>
+<createdTime>2026-11-25 21:30:55 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<engineerTo>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+</engineerTo>
+<sourcePk>7DFCD5F3-1196-D0D8-8773-8A7B70F3B65A</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>zawera</nameOnSource>
+<nameOnTarget>należy do</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C7B594AA-7DCC-DE56-63D0-EE17CF5F2B9A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0FFAD6B2-042F-5F17-48B8-5403C32BABA9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
