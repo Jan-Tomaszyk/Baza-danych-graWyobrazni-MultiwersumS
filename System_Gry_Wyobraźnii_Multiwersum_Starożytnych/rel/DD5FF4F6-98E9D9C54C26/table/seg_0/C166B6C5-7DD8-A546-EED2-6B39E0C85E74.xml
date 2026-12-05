@@ -1,0 +1,269 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C166B6C5-7DD8-A546-EED2-6B39E0C85E74" name="Bronie">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D61E56B0-F265-23C4-2D76-4319EA793495</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<abbreviation>Broń</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Przed_Nazwa" id="6C764346-8F89-0AD4-595B-26CD8CE00B54">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>66242D26-5B07-370A-7B57-EF3D2B3C993E</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D5333A0-9553-CDA1-C8EF-1533AAB2AE66" referredColumn="82F702E1-545C-1376-AEE1-4910E063D300"/>
+</associations>
+</Column>
+<Column name="Broń_Kategoria_Obrażeń" id="8E309A90-E226-662E-7CD0-496DFA440631">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>29E690E5-0561-63C2-7B7C-A0B76A6EA717</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Wpływy" id="EAECC691-268F-C956-0E68-EDE76EC2F0F4">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>0A77A824-4DE9-398F-4A24-1EA9C8E35D27</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Dwuręczność" id="3E5B3C51-C22C-0CE3-530F-8F8D2FAB4DE2">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>A1212239-0A4F-7A2C-8977-DFC57D4898F7</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Minimalny_poziom_Umiejętności" id="7F78A0AF-FEB7-48DE-B646-35ECD5426E34">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7AD4BE84-E4C5-D793-3B30-C49D21922712</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Minimalna_siła" id="F8B5FF6A-7E6F-FDAB-BC4E-E152175191DA">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>C9A58FE5-341C-56FC-8A49-ADA0333C2C20</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_długość_cm" id="38190127-E69D-AB23-3A8F-6746F6FCB121">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>863BE816-F367-B44F-91CF-01EBA0C2D0E6</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_długość_uchwytu_cm" id="0E3B006D-DE02-7769-A776-A07508C8F6CF">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>F6CB0A53-28D9-C471-4663-2753E37F0E8D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_zasięg" id="20F4FCCA-734F-E9DF-5101-891B1317AC64">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7460CB23-C661-A85A-7985-D2751F4B3524</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_siły" id="0A5E7637-4762-7D5A-B6FD-FDAFD25C75E0">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7BB62021-E8A0-BDA3-5CE4-CEC2320C341A</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_wytrzymałości" id="66755844-4632-9434-E5D2-09CB990DA628">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>4D173529-AC13-0294-5C59-0D70C4869DD1</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_kondycji" id="E349D458-1248-3C1E-88BF-DB38590DCC08">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>9A83C55F-CF7B-E204-263C-9D4EDBEF6C9C</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_zręczności" id="C29E6268-F062-9957-DC25-06D616BCF815">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>8D43B7B9-B53C-3AE8-28CB-C2778AE68CD8</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_zwinności" id="1E30DDDD-36A4-DB19-4DD7-121F7871AA4C">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>4849ED58-C6F0-2499-2A20-1142FB77FB07</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_mądrości" id="18AC0519-9F9B-60E6-8079-3AE205276074">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>DC507CAF-50B8-C2B1-3254-1320D57FD971</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_inteligencji" id="A124E58E-AED0-FFEB-DDB8-B2D69472A2FE">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>35FE6DA2-6CFB-AC28-E362-40512308CAF0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_charyzmy" id="32EE8F2E-44DB-B693-33F6-67774704E3F4">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>79DF8415-353B-D29D-0943-19992FDA4D08</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_pobożności" id="8F8CAE71-18FA-5B51-5EB3-116FEFD3E242">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>4D683933-F55D-4D37-2796-3E858A3DA22C</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Broń_Bonus_do_woli" id="0C5D3CAF-8713-E6B7-8F92-2C967B0A3117">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D1FF6398-7D24-E80C-4607-E27F4660FD51</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Umiejętności_Nazwa" id="73DFDE70-FEDF-AB69-4C45-195D4306AA48">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3DC1EE03-7B7F-5971-2D59-5EE96CA56A54</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2CD268B4-0186-603E-5CB9-1EA01583B1CB" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8D149D19-0FDB-71A0-E1D6-CE782B3CD822" name="Bronie_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>891293CD-8750-3751-976C-7CA458C33636</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6C764346-8F89-0AD4-595B-26CD8CE00B54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4E428513-39EC-4846-CE48-5AF82F948FBE" name="Bronie_PKv1">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>4F9D44BC-04A0-C243-D182-CC85AC48234F</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="73DFDE70-FEDF-AB69-4C45-195D4306AA48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3C4796C8-B689-F3DF-A919-762661032B1D" name="Bronie_Przedmioty_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D1ED188A-5F7D-1A0A-8080-B77EC404DC2D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6C764346-8F89-0AD4-595B-26CD8CE00B54"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44C97F22-8B34-1146-E8A2-D0590B7CDC9F" name="Bronie_Umiejętności_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7E8E5383-0CC0-9617-FEDF-9145474770A0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="73DFDE70-FEDF-AB69-4C45-195D4306AA48"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

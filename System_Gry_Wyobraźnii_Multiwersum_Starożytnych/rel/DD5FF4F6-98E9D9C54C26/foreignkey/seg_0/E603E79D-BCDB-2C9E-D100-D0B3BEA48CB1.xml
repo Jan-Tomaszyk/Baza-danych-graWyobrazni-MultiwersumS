@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E603E79D-BCDB-2C9E-D100-D0B3BEA48CB1" containerWithKeyObject="4CF7A442-23E9-AF82-CB3C-071DFAEB8209" localFKIndex="01A64AB5-09DE-AF74-0179-C6053CD88EE5" name="umiejętności_uczone_z_ksiąg_Umiejętności_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7CDB8F9D-C9EB-3424-24A9-928FF91A2499</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Umiejętności</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9A3C3BD0-95C9-35C1-0BF4-BBE8CD2DC86D</referredTableID>
+<keyObject>133AEDD1-DCD9-265D-D18E-6BC744255DEC</keyObject>
+<referredKeyID>133AEDD1-DCD9-265D-D18E-6BC744255DEC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

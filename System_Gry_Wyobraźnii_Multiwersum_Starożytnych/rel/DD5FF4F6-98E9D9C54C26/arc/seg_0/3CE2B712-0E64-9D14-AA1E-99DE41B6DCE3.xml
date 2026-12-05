@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="3CE2B712-0E64-9D14-AA1E-99DE41B6DCE3" name="FKArc_1">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>8DE99EA3-218C-B74C-77AA-9FC32F125565</table>
+<fkeys>
+<fkeyID>D2C29F7D-BDC3-3380-A786-6A2429F40352</fkeyID>
+<fkeyID>2FA93FD4-7D14-3F5A-B36C-05AC9DAB3205</fkeyID>
+<fkeyID>C0E87487-5106-11AD-D373-22F6D29277B8</fkeyID>
+<fkeyID>AAAD8538-F1C5-463C-C538-67666468AEC4</fkeyID>
+<fkeyID>3D5333A0-9553-CDA1-C8EF-1533AAB2AE66</fkeyID>
+</fkeys>
+</FKArc>

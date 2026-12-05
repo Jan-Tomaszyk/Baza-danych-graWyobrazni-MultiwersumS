@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BB1307D6-C4E1-A80E-A132-42DE0ABC0E44" containerWithKeyObject="66E03CEE-3546-871A-CBFE-F944D459A103" localFKIndex="72304FA5-C374-E503-1277-C9C2D5782835" name="Podległość_Umiejętności_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>8F81E72E-2FF2-FFDD-14D5-A2F01947C32D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Umiejętności</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>9A3C3BD0-95C9-35C1-0BF4-BBE8CD2DC86D</referredTableID>
+<keyObject>133AEDD1-DCD9-265D-D18E-6BC744255DEC</keyObject>
+<referredKeyID>133AEDD1-DCD9-265D-D18E-6BC744255DEC</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

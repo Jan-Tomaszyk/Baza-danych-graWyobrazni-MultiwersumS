@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E98A9F26-9336-4020-A8CF-7693DC43077E" name="Pieniądze">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>18F0A761-4FEF-1F78-AE61-CCBE27166FE4</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<abbreviation>Piendz</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Ilość" id="DEC11155-2151-5AFF-97CC-2874CFDCCC11">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>EDE9A6E5-FF5A-5DE8-EB91-44B9C915EFA2</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Postacie_Nazwisko" id="68B59477-3B32-C136-3738-6A3C6E236716">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>AAE845D8-5DAC-6BAE-C258-059D42DBB51F</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
+</associations>
+</Column>
+<Column name="Postacie_Imię" id="7AF08497-0E2B-6712-A833-0EC22E9172A1">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>5973C770-467F-A541-2BF7-E288E6D31408</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
+</associations>
+</Column>
+<Column name="Waluta_Nazwa" id="4307F26B-0CDD-45E5-1582-2312C9608BCB">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>F5B749A0-EF39-F3F9-C966-81FAB3385FE0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A014EE45-F4EC-B150-5766-012886276D84" referredColumn="FFBB8DF1-943F-6BDD-A044-73874D2B8145"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="696BC17F-9D5A-3E19-9AD3-2CC4F2F9F05C" name="Pieniądze_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>1301C70B-6B8E-55F6-1900-5AF27C31C6AF</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="68B59477-3B32-C136-3738-6A3C6E236716"/>
+<colUsage columnID="7AF08497-0E2B-6712-A833-0EC22E9172A1"/>
+<colUsage columnID="4307F26B-0CDD-45E5-1582-2312C9608BCB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="18080972-7C6C-CDB2-D059-20DF01BF1EE1" name="Pieniądze_Postacie_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>AC63B8F0-2FF2-E8B0-1E27-0C53BC20CBEF</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="68B59477-3B32-C136-3738-6A3C6E236716"/>
+<colUsage columnID="7AF08497-0E2B-6712-A833-0EC22E9172A1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16AF917F-0DF5-E950-DE09-388B0A61F10F" name="Pieniądze_Waluta_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>25B809A3-4B1E-4990-73AC-04F4C332CF24</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4307F26B-0CDD-45E5-1582-2312C9608BCB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

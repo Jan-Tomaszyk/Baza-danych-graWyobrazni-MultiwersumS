@@ -1,0 +1,161 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F90B6133-A604-1FD8-EB26-5C71B3BF7820" name="Klasa_postaci">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>94053176-682A-F51E-F1A6-78128AA79216</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Ilość_punktów_klasowych" id="A0CA0012-EAFC-D149-F3C5-034B2EAC1FA9">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>E766F937-0791-1488-797B-3017263E6E80</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Ilość_punktów_klasowych_z_cech" id="6C5FF575-A3FD-5B0F-FE8D-D0DA35AFA8A1">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>98774667-59C5-2629-0D7F-7B698C9A3704</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Aktywna" id="013A8E2D-8DE0-4DE7-1D89-D2FD2A69F655">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>2A1E557C-47E1-0E85-4871-C85AE8BDC8C1</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Postacie_Nazwisko" id="23E34E12-5DE4-36FB-BE11-3DCE7F60586A">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D7B588E9-0A31-B2E1-695F-73713E604DBE</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="16C1F547-8445-09C5-3047-E0C6E6B381D2" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
+</associations>
+</Column>
+<Column name="Klasy_Nazwa" id="003917F8-A66E-42A1-6C18-15362122F932">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>287B244C-C76D-0508-2CE0-A6C1704748CD</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C28F5099-10CB-A86C-E656-79774F7F3B53" referredColumn="920B7A1B-406E-00E0-160C-5F32479DF730"/>
+</associations>
+</Column>
+<Column name="Rangi klasowe_Nazwa" id="08881A55-6B27-D8CA-E3B5-06282DBC94BB">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D3A2DBEB-2217-EA74-6050-90E84C283FC0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
+</associations>
+</Column>
+<Column name="Rangi klasowe_Nazwa3" id="E4BB99BE-D870-57CD-9293-0698A61B7E9C">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>D151F7B4-5EAA-6076-693F-872E9D93B686</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
+</associations>
+</Column>
+<Column name="Postacie_Imię" id="DD434F52-7997-A833-3EE6-9D143BC9D370">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3917B29C-C709-934B-C2E1-D31CC5467ACE</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="16C1F547-8445-09C5-3047-E0C6E6B381D2" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EC21E5B0-FB81-4234-2EDB-3703797BCB91" name="Klasa_postaci_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>89A47047-D883-3843-C361-820497364819</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23E34E12-5DE4-36FB-BE11-3DCE7F60586A"/>
+<colUsage columnID="DD434F52-7997-A833-3EE6-9D143BC9D370"/>
+<colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="62EBB767-DFA5-98AB-CC94-3ABD5DFDF822" name="Klasa_postaci_Postacie_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>A9B16455-D155-B95A-14BA-AD0C966F75DC</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23E34E12-5DE4-36FB-BE11-3DCE7F60586A"/>
+<colUsage columnID="DD434F52-7997-A833-3EE6-9D143BC9D370"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1EAC2E94-F8B3-1988-374E-E4CAD3E2C1EB" name="Klasa_postaci_Klasy_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>BFFC364D-9E86-5283-5121-C3C236CA64D2</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6B2C2980-AF4E-D735-5B72-D6AACA25D8BC" name="Klasa_postaci_Rangi_klasowe_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>2BE06E2D-8B03-FC0F-C8FE-47716BF7DAC0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08881A55-6B27-D8CA-E3B5-06282DBC94BB"/>
+<colUsage columnID="E4BB99BE-D870-57CD-9293-0698A61B7E9C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

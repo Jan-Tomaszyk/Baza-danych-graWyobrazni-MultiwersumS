@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" containerWithKeyObject="E98A9F26-9336-4020-A8CF-7693DC43077E" localFKIndex="18080972-7C6C-CDB2-D059-20DF01BF1EE1" name="Pieniądze_Postacie_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>AC63B8F0-2FF2-E8B0-1E27-0C53BC20CBEF</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Postacie</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</referredTableID>
+<keyObject>23A4E8C3-4B7B-81AB-5A8D-144FB1632608</keyObject>
+<referredKeyID>23A4E8C3-4B7B-81AB-5A8D-144FB1632608</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwisko,Imię</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

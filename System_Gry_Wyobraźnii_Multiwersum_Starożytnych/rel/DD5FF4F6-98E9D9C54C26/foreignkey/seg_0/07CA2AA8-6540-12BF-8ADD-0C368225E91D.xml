@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="07CA2AA8-6540-12BF-8ADD-0C368225E91D" containerWithKeyObject="2942F476-B574-FBD6-F738-E06911594B18" localFKIndex="01007B5D-A208-E457-F8F5-8CB352A70D74" name="Techniki_Bronie_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>262F86E1-3475-02F0-C315-D1EB5707C3BA</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Bronie</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C166B6C5-7DD8-A546-EED2-6B39E0C85E74</referredTableID>
+<keyObject>4E428513-39EC-4846-CE48-5AF82F948FBE</keyObject>
+<referredKeyID>4E428513-39EC-4846-CE48-5AF82F948FBE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Umiejętności_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="71209F75-AA71-7A12-302D-F94BA7DB4EAE" containerWithKeyObject="87BBDB19-3768-BF6C-9B59-CF9549401111" localFKIndex="1922B1B1-92FC-2F0D-B3F0-C6A7A5F993A8" name="przeciwnicy_znają_Klasy_Przeciwników_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3D8614BE-428E-7776-A2E4-A0D08C6425B6</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Klasy_Przeciwników</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3FB85D82-3D23-A80B-AA18-23510175A010</referredTableID>
+<keyObject>5D9A1358-E416-5424-A286-FE483A5D5A1C</keyObject>
+<referredKeyID>5D9A1358-E416-5424-A286-FE483A5D5A1C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

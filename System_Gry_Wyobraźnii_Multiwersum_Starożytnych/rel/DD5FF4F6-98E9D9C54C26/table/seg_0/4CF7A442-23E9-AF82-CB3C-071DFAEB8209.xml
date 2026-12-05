@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4CF7A442-23E9-AF82-CB3C-071DFAEB8209" name="umiejętności_uczone_z_ksiąg">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Umiejętności_Nazwa" id="3800BEAB-7CBA-A966-1F05-F92EE0B5B691">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E603E79D-BCDB-2C9E-D100-D0B3BEA48CB1" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
+</associations>
+</Column>
+<Column name="Księgi i Pisma_Przed_Nazwa" id="6CF15901-1385-FDB3-E55E-F6062221A0B3">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1ECBE302-4996-8060-41ED-49EA791EE33A" referredColumn="49A97188-F3E9-E8E1-63AC-358DCFC0D648"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0758DED1-7AEB-B945-EB61-66F4A150329D" name="umiejętności_uczone_z_ksiąg_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3800BEAB-7CBA-A966-1F05-F92EE0B5B691"/>
+<colUsage columnID="6CF15901-1385-FDB3-E55E-F6062221A0B3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="01A64AB5-09DE-AF74-0179-C6053CD88EE5" name="umiejętności_uczone_z_ksiąg_Umiejętności_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7CDB8F9D-C9EB-3424-24A9-928FF91A2499</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3800BEAB-7CBA-A966-1F05-F92EE0B5B691"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BC0DB8C3-0D53-7909-BCBC-1FF35E557D38" name="umiejętności_uczone_z_ksiąg_Księgi i Pisma_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>7CDB8F9D-C9EB-3424-24A9-928FF91A2499</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6CF15901-1385-FDB3-E55E-F6062221A0B3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
