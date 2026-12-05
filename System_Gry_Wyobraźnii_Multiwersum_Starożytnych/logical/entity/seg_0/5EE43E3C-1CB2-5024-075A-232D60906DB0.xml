@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="gracz_obecny" id="D795FAA6-B935-BFF4-B1A4-95B3991CA0A2">
+<Attribute name="Gracz_obecny" id="D795FAA6-B935-BFF4-B1A4-95B3991CA0A2">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-11-22 19:58:10 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

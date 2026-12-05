@@ -52,7 +52,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="cena domyślna[główna waluta]" id="7747183D-A7B4-B1AF-B115-165B47A3DB6E">
+<Attribute name="Cena domyślna w głównej walucie" id="7747183D-A7B4-B1AF-B115-165B47A3DB6E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 19:09:28 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -64,7 +64,18 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nazwa1" id="3DAD05BA-8606-19B5-C83E-646432FEB153">
+<Attribute name="Masa" id="270DD66D-2D78-F9BB-F7BD-E699D43FBCB8">
+<createdBy>macie</createdBy>
+<createdTime>2026-11-25 20:15:49 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<engineerTo>
+<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nazwa2" id="3DAD05BA-8606-19B5-C83E-646432FEB153">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 23:19:50 UTC</createdTime>
 <generatorID>28118F81-1E29-11FB-54F4-04BE9A78BA73</generatorID>

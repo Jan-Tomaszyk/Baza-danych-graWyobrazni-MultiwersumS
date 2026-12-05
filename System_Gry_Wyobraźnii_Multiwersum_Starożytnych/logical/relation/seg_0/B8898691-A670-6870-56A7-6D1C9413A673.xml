@@ -9,7 +9,7 @@
 <sourcePk>891293CD-8750-3751-976C-7CA458C33636</sourcePk>
 <identifying>true</identifying>
 <nameOnSource>definiuje</nameOnSource>
-<nameOnTarget>należy</nameOnTarget>
+<nameOnTarget>jest instancją</nameOnTarget>
 <optionalSource>true</optionalSource>
 <optionalTarget>false</optionalTarget>
 <sourceCardinality>1</sourceCardinality>

@@ -27,7 +27,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="minimalne punkty" id="42315ED9-B23E-3BC5-05CA-73C1F9E25923">
+<Attribute name="Minimalne punkty" id="42315ED9-B23E-3BC5-05CA-73C1F9E25923">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 22:00:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -38,7 +38,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="maksymalne punkty" id="38932C37-092E-3771-E287-30264D0848EE">
+<Attribute name="Maksymalne punkty" id="38932C37-092E-3771-E287-30264D0848EE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 22:00:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -49,7 +49,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nazwa" id="B3F57138-5B22-26CF-506E-37DDB2503906">
+<Attribute name="Nazwa" id="B3F57138-5B22-26CF-506E-37DDB2503906">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-06 22:01:11 UTC</createdTime>
 <generatorID>A07E2824-0B60-249E-864D-E306DD2D9D6F</generatorID>

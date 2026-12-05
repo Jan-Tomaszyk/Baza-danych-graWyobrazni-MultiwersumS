@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="66E03CEE-3546-871A-CBFE-F944D459A103" name="Podległość">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Umiejętności_Nazwa" id="CA98E160-42F6-4393-188E-A61832B734E3">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BB1307D6-C4E1-A80E-A132-42DE0ABC0E44" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
+</associations>
+</Column>
+<Column name="Umiejętności_Nazwa1" id="36EF977B-FB46-25A4-F57A-13CE85B8D7F0">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BA74D3DE-3C29-134B-E3A0-E9582B201186" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="17280CB2-5575-82F9-13D1-0AFF3CD9C813" name="Podległość_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA98E160-42F6-4393-188E-A61832B734E3"/>
+<colUsage columnID="36EF977B-FB46-25A4-F57A-13CE85B8D7F0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="72304FA5-C374-E503-1277-C9C2D5782835" name="Podległość_Umiejętności_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>8F81E72E-2FF2-FFDD-14D5-A2F01947C32D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA98E160-42F6-4393-188E-A61832B734E3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9267EEA1-410F-7581-E68A-248608910F5D" name="Podległość_Umiejętności_FKv1">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>8F81E72E-2FF2-FFDD-14D5-A2F01947C32D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="36EF977B-FB46-25A4-F57A-13CE85B8D7F0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

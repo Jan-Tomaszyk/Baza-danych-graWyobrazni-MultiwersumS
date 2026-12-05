@@ -360,7 +360,7 @@ CREATE TABLE Pieniądze (
 CREATE TABLE Techniki
 (
     nazwa VARCHAR(255) PRIMARY KEY,
-    typ VARCHAR(255) NOT NULL CONSTRAINT Techniki_typ_CHECK CHECK(typ IN ('bazowa', 'ogólna', 'konkretna')),
+    typ VARCHAR(255) NOT NULL CONSTRAINT Techniki_typ_CHECK CHECK(typ IN ('bazowa', 'ogólna', 'konkretna')),--bazowa - dostępna be umiejek
     --kategoria_funkcjonalna VARCHAR(255),--wydzielono jako tabele
     bazowy_koszt_w_manie INTEGER NOT NULL CONSTRAINT naturalne_bazowy_koszt_w_manie CHECK(bazowy_koszt_w_manie>=0),
     modyfikatory_kosztu_w_manie VARCHAR(255),

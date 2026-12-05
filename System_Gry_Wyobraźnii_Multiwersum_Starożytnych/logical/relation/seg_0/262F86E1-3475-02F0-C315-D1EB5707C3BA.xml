@@ -10,7 +10,7 @@
 <identifying>false</identifying>
 <nameOnSource>jest wymagana</nameOnSource>
 <nameOnTarget>wymaga</nameOnTarget>
-<optionalSource>true</optionalSource>
+<optionalSource>false</optionalSource>
 <optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>D61E56B0-F265-23C4-2D76-4319EA793495</sourceEntity>

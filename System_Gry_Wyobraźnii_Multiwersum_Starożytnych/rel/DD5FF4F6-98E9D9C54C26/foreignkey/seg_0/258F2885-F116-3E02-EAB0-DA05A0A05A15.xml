@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="258F2885-F116-3E02-EAB0-DA05A0A05A15" containerWithKeyObject="5228B1D0-14B6-5743-CF73-BCEA390DCE9F" localFKIndex="2D7C5EBA-05E7-C2E8-ED8D-4C529CFDF3FA" name="Egzemplarze_przedmiotów_Przedmioty_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>B8898691-A670-6870-56A7-6D1C9413A673</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Przedmioty</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8DE99EA3-218C-B74C-77AA-9FC32F125565</referredTableID>
+<keyObject>7AFCF0A0-516B-E0AE-5A0B-6E3065040DA5</keyObject>
+<referredKeyID>7AFCF0A0-516B-E0AE-5A0B-6E3065040DA5</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Przed_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

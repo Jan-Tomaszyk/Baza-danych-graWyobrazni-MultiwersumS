@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AAAD8538-F1C5-463C-C538-67666468AEC4" containerWithKeyObject="7EACAF01-131B-110A-B89C-CADEF2175B08" localFKIndex="C35EFB65-5443-32B8-59E2-9AB3E63E8B67" name="Prowiant_Przedmioty_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>8E53FD75-161C-5E80-3115-C73A2AB4EB17</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Przedmioty</referredTableLongName>
+<arc>3CE2B712-0E64-9D14-AA1E-99DE41B6DCE3</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8DE99EA3-218C-B74C-77AA-9FC32F125565</referredTableID>
+<keyObject>7AFCF0A0-516B-E0AE-5A0B-6E3065040DA5</keyObject>
+<referredKeyID>7AFCF0A0-516B-E0AE-5A0B-6E3065040DA5</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Przed_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

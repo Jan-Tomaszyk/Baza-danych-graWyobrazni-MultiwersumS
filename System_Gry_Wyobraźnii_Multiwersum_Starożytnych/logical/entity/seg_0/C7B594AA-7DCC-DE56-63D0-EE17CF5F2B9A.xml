@@ -17,7 +17,7 @@
 <preferredAbbreviation>Techniki</preferredAbbreviation>
 <shortName>Technika</shortName>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="nazwa" id="BF56A06E-81BA-BB9D-6BA6-77CA2890FBF9">
+<Attribute name="Nazwa" id="BF56A06E-81BA-BB9D-6BA6-77CA2890FBF9">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:25:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -28,7 +28,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="typ" id="18CDD6C1-F98A-3EDB-814D-B1BB179563E7">
+<Attribute name="Typ" id="18CDD6C1-F98A-3EDB-814D-B1BB179563E7">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:27:52 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -39,7 +39,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bazowy koszt w manie" id="C1C14EC1-732F-857E-2E4B-DED395FF5968">
+<Attribute name="Bazowy koszt w manie" id="C1C14EC1-732F-857E-2E4B-DED395FF5968">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:30:59 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -50,7 +50,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="modyfikatory kosztu w manie" id="D68271A3-8A3A-D8F8-E206-145BC192A5A3">
+<Attribute name="Modyfikatory kosztu w manie" id="D68271A3-8A3A-D8F8-E206-145BC192A5A3">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:28:11 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -62,7 +62,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="bazowy koszt w energii" id="E0C02647-5C89-1C42-2B59-31D31FFC18CE">
+<Attribute name="Bazowy koszt w energii" id="E0C02647-5C89-1C42-2B59-31D31FFC18CE">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:33:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -73,7 +73,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="modyfikatory kosztu w energii" id="612939DF-A041-C357-DCB2-664F30759F70">
+<Attribute name="Modyfikatory kosztu w energii" id="612939DF-A041-C357-DCB2-664F30759F70">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -85,7 +85,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="efekt" id="FF6FFB4A-6475-11F1-6BC9-AD9CDEE5264D">
+<Attribute name="Efekt" id="FF6FFB4A-6475-11F1-6BC9-AD9CDEE5264D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -96,7 +96,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="test sukcesu" id="84469FB9-6346-F56C-0D28-87DED90965F0">
+<Attribute name="Test sukcesu" id="84469FB9-6346-F56C-0D28-87DED90965F0">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -107,7 +107,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="test trafienia" id="620DFF5F-227D-0070-D879-D71EB9463BCA">
+<Attribute name="Test trafienia" id="620DFF5F-227D-0070-D879-D71EB9463BCA">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:36:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -119,19 +119,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="test/testy obrażeń" id="DB3BFF37-1384-7F6E-8CB7-AD713D68AEC9">
-<createdBy>Jasiu</createdBy>
-<createdTime>2026-06-05 20:36:21 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="test na zniszczenie" id="2EE3C608-8D7F-5E45-FAE6-0331153E25F6">
+<Attribute name="Test na zniszczenie" id="2EE3C608-8D7F-5E45-FAE6-0331153E25F6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-05 20:36:22 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -143,19 +131,7 @@
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="ew. inne testy" id="08FFD9CA-4D4E-67A8-C37D-9D26ABDA2A3F">
-<createdBy>Jasiu</createdBy>
-<createdTime>2026-06-05 20:43:01 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="wymagania_specjalne" id="BCA1C94E-A2B4-FACD-B209-7FEB430737B9">
+<Attribute name="Wymagania specjalne" id="BCA1C94E-A2B4-FACD-B209-7FEB430737B9">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:26:18 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -166,7 +142,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="minimalny_poziom_nauki" id="5B1B193A-416C-8E8F-A13C-5E786FCD1E42">
+<Attribute name="Minimalny poziom nauki" id="5B1B193A-416C-8E8F-A13C-5E786FCD1E42">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:26:49 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -176,7 +152,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="stopień_zaawansowania" id="6723652B-87F2-6933-877B-B2FF960AAB86">
+<Attribute name="Stopień zaawansowania" id="6723652B-87F2-6933-877B-B2FF960AAB86">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:26:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -186,7 +162,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wymaga_nauczyciela" id="93D791A6-5404-8ABE-9A76-D4E9BD3FEF6C">
+<Attribute name="Wymaga nauczyciela" id="93D791A6-5404-8ABE-9A76-D4E9BD3FEF6C">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:27:05 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -197,7 +173,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wymaga_dodatkowego_treningu" id="DA87CA7F-54F5-4560-2C1B-EA9F157F6C6F">
+<Attribute name="Wymaga dodatkowego treningu" id="DA87CA7F-54F5-4560-2C1B-EA9F157F6C6F">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:27:16 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -208,7 +184,7 @@
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="Wymaga_nauki_z_księgii" id="E230468F-F5C1-F29B-435A-1A63E9133E30">
+<Attribute name="Wymaga nauki z księgii" id="E230468F-F5C1-F29B-435A-1A63E9133E30">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-11-19 23:27:25 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

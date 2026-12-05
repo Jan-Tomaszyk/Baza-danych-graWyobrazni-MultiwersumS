@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A014EE45-F4EC-B150-5766-012886276D84" containerWithKeyObject="E98A9F26-9336-4020-A8CF-7693DC43077E" localFKIndex="16AF917F-0DF5-E950-DE09-388B0A61F10F" name="Pieniądze_Waluta_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>25B809A3-4B1E-4990-73AC-04F4C332CF24</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Waluta</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4C96DA92-B567-E4DD-342F-8157161EFCFE</referredTableID>
+<keyObject>F4DE35B8-1B3B-C8D5-4700-D3617D0AEF7D</keyObject>
+<referredKeyID>F4DE35B8-1B3B-C8D5-4700-D3617D0AEF7D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

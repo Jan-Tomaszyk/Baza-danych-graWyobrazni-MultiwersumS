@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B2E6D8F9-25B0-A02D-E182-992CEB409BF3" containerWithKeyObject="678E7553-84E8-4209-CCBC-9EFEAA5B52B9" localFKIndex="00EF5F1F-3EB0-4C87-DA6A-6AECDFCA57FD" name="Kategorie_Technik_Kategoria_techniki_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3068C608-3847-5000-2007-6270B84297C4</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Kategoria_techniki</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C8A1ABE6-0980-668C-25B1-C1BA49866635</referredTableID>
+<keyObject>42A91FD7-3B11-8C43-561D-0D91A5469C59</keyObject>
+<referredKeyID>42A91FD7-3B11-8C43-561D-0D91A5469C59</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

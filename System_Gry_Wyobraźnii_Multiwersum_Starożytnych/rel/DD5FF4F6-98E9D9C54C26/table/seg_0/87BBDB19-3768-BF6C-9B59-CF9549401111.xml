@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="87BBDB19-3768-BF6C-9B59-CF9549401111" name="przeciwnicy_znają">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Klasy_Przeciwników_Nazwa" id="90F78DE9-E367-2F98-CA16-98B6E024D0EA">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="71209F75-AA71-7A12-302D-F94BA7DB4EAE" referredColumn="6F58E1E6-1AC4-06F9-2C0A-F413F3C35CF5"/>
+</associations>
+</Column>
+<Column name="Techniki_Nazwa" id="D6D7D3CC-DD64-C9C6-2A7C-E246CA7E71BB">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="85BF5CD4-529E-6B8A-D562-AA18D151D6CB" referredColumn="80C14932-0C15-9E4F-148A-78528AF52D6D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E15DE246-F876-5562-255E-6DC1EAF9BABF" name="przeciwnicy_znają_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="90F78DE9-E367-2F98-CA16-98B6E024D0EA"/>
+<colUsage columnID="D6D7D3CC-DD64-C9C6-2A7C-E246CA7E71BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1922B1B1-92FC-2F0D-B3F0-C6A7A5F993A8" name="przeciwnicy_znają_Klasy_Przeciwników_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3D8614BE-428E-7776-A2E4-A0D08C6425B6</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="90F78DE9-E367-2F98-CA16-98B6E024D0EA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2815BF63-2FB7-EB45-637B-1A5D1B8857BA" name="przeciwnicy_znają_Techniki_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 17:01:04 UTC</createdTime>
+<generatorID>3D8614BE-428E-7776-A2E4-A0D08C6425B6</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D6D7D3CC-DD64-C9C6-2A7C-E246CA7E71BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
