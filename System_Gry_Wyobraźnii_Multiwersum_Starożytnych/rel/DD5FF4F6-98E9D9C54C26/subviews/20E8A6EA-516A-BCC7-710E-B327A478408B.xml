@@ -24,7 +24,7 @@
 </OView>
 <OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="119F29C5-4203-B36B-934F-638197061047" otype="Table" vid="95DF16A1-2EEB-B4C6-29F0-304FD37A2742">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="1013" y="62" width="124" height="63"/>
+<bounds x="1013" y="62" width="163" height="63"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="1381C70E-1738-D936-49BB-E8D6232970F4" otype="Table" vid="B02B0876-D77A-4087-A4F5-330093484BC6">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
@@ -524,8 +524,8 @@
 <backgroundColor>-16777216</backgroundColor>
 <lineWidth>1</lineWidth>
 <points>
-<point x="1075" y="125"/>
-<point x="1075" y="278"/>
+<point x="1094" y="125"/>
+<point x="1094" y="278"/>
 <point x="1239" y="278"/>
 <point x="1239" y="452"/>
 </points>
