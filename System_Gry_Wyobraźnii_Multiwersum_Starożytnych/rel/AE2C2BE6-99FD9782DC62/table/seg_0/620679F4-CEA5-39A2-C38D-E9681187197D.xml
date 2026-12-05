@@ -9,26 +9,24 @@
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="nazwa" id="14247CED-9E55-A0DD-1331-BA0718A72241">
+<Column name="Nazwa" id="14247CED-9E55-A0DD-1331-BA0718A72241">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>BF56A06E-81BA-BB9D-6BA6-77CA2890FBF9</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_nazwa</notNullConstraintName>
 </Column>
-<Column name="typ" id="FC824AB7-3EE5-E47F-18A0-252D57000134">
+<Column name="Typ" id="FC824AB7-3EE5-E47F-18A0-252D57000134">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>18CDD6C1-F98A-3EDB-814D-B1BB179563E7</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_typ</notNullConstraintName>
@@ -45,19 +43,18 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="bazowy_koszt_w_manie" id="A40226DF-0A7F-52C8-08B1-2C4E8425831A">
+<Column name="Bazowy_koszt_w_manie" id="A40226DF-0A7F-52C8-08B1-2C4E8425831A">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>C1C14EC1-732F-857E-2E4B-DED395FF5968</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_bazowy_koszt_w_manie</notNullConstraintName>
 </Column>
-<Column name="modyfikatory_kosztu_w_manie" id="5F4B6E37-95F8-B1A9-E49A-2C87DD89F194">
+<Column name="Modyfikatory_kosztu_w_manie" id="5F4B6E37-95F8-B1A9-E49A-2C87DD89F194">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>D68271A3-8A3A-D8F8-E206-145BC192A5A3</generatorID>
@@ -65,23 +62,21 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="bazowy_koszt_w_energii" id="4B9C7781-CCE6-E681-567D-C959CC3A28F8">
+<Column name="Bazowy_koszt_w_energii" id="4B9C7781-CCE6-E681-567D-C959CC3A28F8">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>E0C02647-5C89-1C42-2B59-31D31FFC18CE</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_bazowy_koszt_w_energii</notNullConstraintName>
 </Column>
-<Column name="modyfikatory_kosztu_w_energii" id="D86668EB-812B-4D96-A701-54807642912F">
+<Column name="Modyfikatory_kosztu_w_energii" id="D86668EB-812B-4D96-A701-54807642912F">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>612939DF-A041-C357-DCB2-664F30759F70</generatorID>
@@ -89,35 +84,32 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="efekt" id="3FBB480A-2B80-063C-D537-BCCDCF003F59">
+<Column name="Efekt" id="3FBB480A-2B80-063C-D537-BCCDCF003F59">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>FF6FFB4A-6475-11F1-6BC9-AD9CDEE5264D</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT040</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_efekt</notNullConstraintName>
 </Column>
-<Column name="test_sukcesu" id="34200372-FAFB-BC6C-8910-5AC2A743CE66">
+<Column name="Test_sukcesu" id="34200372-FAFB-BC6C-8910-5AC2A743CE66">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>84469FB9-6346-F56C-0D28-87DED90965F0</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Technika_test_sukcesu</notNullConstraintName>
 </Column>
-<Column name="test_trafienia" id="65E5D382-B3A4-C792-C476-B08B4F1BE39D">
+<Column name="Test_trafienia" id="65E5D382-B3A4-C792-C476-B08B4F1BE39D">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>620DFF5F-227D-0070-D879-D71EB9463BCA</generatorID>
@@ -125,7 +117,6 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -141,7 +132,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="test_na_zniszczenie" id="FD4AF9EF-5193-4CA1-D293-D5DC0C847137">
+<Column name="Test_na_zniszczenie" id="FD4AF9EF-5193-4CA1-D293-D5DC0C847137">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>2EE3C608-8D7F-5E45-FAE6-0331153E25F6</generatorID>
@@ -149,7 +140,6 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -173,7 +163,6 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -189,7 +178,6 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -197,7 +185,7 @@
 <colAssociation fkAssociation="EC1E656C-AC78-738D-4859-206D523EDD97" referredColumn="E742AEAA-087B-281D-2AEB-764FAA459988"/>
 </associations>
 </Column>
-<Column name="minimalny_poziom_nauki" id="C15EC24C-3726-1D2D-3BD5-C68179833107">
+<Column name="minimalny_poziom_(nauki)" id="C15EC24C-3726-1D2D-3BD5-C68179833107">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>04C07689-B5FD-BE3D-116E-C762E14DCEA7</generatorID>
@@ -211,7 +199,7 @@
 <isRelationshipColumn>true</isRelationshipColumn>
 <dependOnForeignKeyID>CE9ED366-A2CE-B7BF-C644-2140A263C844</dependOnForeignKeyID>
 </Column>
-<Column name="stopień_zaawansowania" id="DCFBAC97-5BD2-FA08-9460-19A80F6C7390">
+<Column name="stopień_zaawansowania_(przedział_poziomów)" id="DCFBAC97-5BD2-FA08-9460-19A80F6C7390">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>A319F1F5-D9D0-022A-AF9C-2F6AAFCD26CB</generatorID>
@@ -239,7 +227,7 @@
 <isRelationshipColumn>true</isRelationshipColumn>
 <dependOnForeignKeyID>CE9ED366-A2CE-B7BF-C644-2140A263C844</dependOnForeignKeyID>
 </Column>
-<Column name="Wymaga_nauki_z_księgii" id="0898A5F8-B5BF-9838-7C72-2A14ACB99346">
+<Column name="Wymaga_nauki_z_księgii?" id="0898A5F8-B5BF-9838-7C72-2A14ACB99346">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>5AC2138D-EF30-0888-1032-4984373286A8</generatorID>
@@ -253,7 +241,7 @@
 <isRelationshipColumn>true</isRelationshipColumn>
 <dependOnForeignKeyID>CE9ED366-A2CE-B7BF-C644-2140A263C844</dependOnForeignKeyID>
 </Column>
-<Column name="Wymaga_nauczyciela" id="F8EBA907-1A4B-DDA2-5859-97FE528993FD">
+<Column name="Wymaga_nauczyciela?" id="F8EBA907-1A4B-DDA2-5859-97FE528993FD">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>8F728D42-C029-DA9A-D7FB-FD67DA8D44D5</generatorID>
@@ -267,7 +255,7 @@
 <isRelationshipColumn>true</isRelationshipColumn>
 <dependOnForeignKeyID>CE9ED366-A2CE-B7BF-C644-2140A263C844</dependOnForeignKeyID>
 </Column>
-<Column name="Wymaga_dodatkowego_treningu" id="1F6A0C01-13C5-A20D-7925-EC3933FCC1A1">
+<Column name="Wymaga_dodatkowego_treningu?" id="1F6A0C01-13C5-A20D-7925-EC3933FCC1A1">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>5B5AFC3A-D68F-A2D0-74EF-8A9BAF34EFEF</generatorID>
@@ -280,6 +268,64 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <isRelationshipColumn>true</isRelationshipColumn>
 <dependOnForeignKeyID>CE9ED366-A2CE-B7BF-C644-2140A263C844</dependOnForeignKeyID>
+</Column>
+<Column name="Wymagania_specjalne" id="39507F4B-5770-8651-93FD-F6B5BD51A119">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>BCA1C94E-A2B4-FACD-B209-7FEB430737B9</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Minimalny_poziom_nauki1" id="9657D30F-6D99-E971-615B-23116ECF83A3">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>5B1B193A-416C-8E8F-A13C-5E786FCD1E42</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Stopień_zaawansowania1" id="9A10819B-226E-2D49-F9EF-2817BC5174B6">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>6723652B-87F2-6933-877B-B2FF960AAB86</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wymaga_nauczyciela1" id="27B48CC7-772E-3FB0-F0D7-56DF620FBCE7">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>93D791A6-5404-8ABE-9A76-D4E9BD3FEF6C</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wymaga_dodatkowego_treningu1" id="20E287BF-E17D-1BA4-00A8-413C39F21B95">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>DA87CA7F-54F5-4560-2C1B-EA9F157F6C6F</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wymaga_nauki_z_księgii1" id="696E7EAD-F699-35C1-BDE1-BD4BD659F73B">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>E230468F-F5C1-F29B-435A-1A63E9133E30</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">

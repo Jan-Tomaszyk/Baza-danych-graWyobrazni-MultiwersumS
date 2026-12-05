@@ -15,7 +15,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_Przedmioty_Przed_Nazwa</notNullConstraintName>
@@ -23,67 +22,62 @@
 <colAssociation fkAssociation="AF585868-A2F9-96CF-D9CF-DB9726815817" referredColumn="C812CFA9-B18C-5CC8-1B1F-8BFF5B7D5EBB"/>
 </associations>
 </Column>
-<Column name="rodzaj" id="A83AB2FA-4A8B-BEC9-A70D-A032CF5D99A5">
+<Column name="Rodzaj" id="A83AB2FA-4A8B-BEC9-A70D-A032CF5D99A5">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>D847E1EA-1770-E674-8513-D1674A48AA2A</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_rodzaj</notNullConstraintName>
 </Column>
-<Column name="czas_spożycia" id="B5CB12B7-8DAA-86D2-965B-C3B05D8F2AAB">
+<Column name="Czas_spożycia" id="B5CB12B7-8DAA-86D2-965B-C3B05D8F2AAB">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>CF9E91E5-70FD-664F-16A7-FFB0EAED3BB0</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_czas_spożycia</notNullConstraintName>
 </Column>
-<Column name="przywracane_punkty_energii" id="A77ED6A1-1810-DFF7-7D97-F167C0B7B7C0">
+<Column name="Przywracane_punkty_energii" id="A77ED6A1-1810-DFF7-7D97-F167C0B7B7C0">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>A9EF9008-9515-994B-09A0-45257B3F917C</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_przywracane_punkty_energii</notNullConstraintName>
 </Column>
-<Column name="przywracane_punkty_życia" id="D185BD1C-9618-3892-9444-E9C331958C06">
+<Column name="Przywracane_punkty_życia" id="D185BD1C-9618-3892-9444-E9C331958C06">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>C3E88512-0577-32B6-3591-676C8F84EBE2</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_przywracane_punkty_życia</notNullConstraintName>
 </Column>
-<Column name="przywracana_mana" id="7F295EBB-CA2B-F552-5B26-4C1834C1B3C6">
+<Column name="Przywracana_mana" id="7F295EBB-CA2B-F552-5B26-4C1834C1B3C6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>22FD4C48-FBC6-E70D-2B9F-544BAABD4185</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Prowiant_przywracana_mana</notNullConstraintName>
 </Column>
-<Column name="czas_trwania_bonusów_i_efektów" id="0BCFF36A-B113-42A7-CD2D-61D474DA1A76">
+<Column name="Czas_trwania_bonusów_i_efektów" id="0BCFF36A-B113-42A7-CD2D-61D474DA1A76">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>2AE1F351-B7B5-8166-8F88-91B899116D52</generatorID>
@@ -91,7 +85,16 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Bonusy_i_efekty" id="EE210F01-D458-DBC6-3B31-B50F8A0ADDA9">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>6922CA17-3DE2-6648-800D-999632030DB4</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

@@ -10,158 +10,143 @@
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="nazwa" id="3003CC10-B524-E823-8B35-918265421D06">
+<Column name="Nazwa" id="3003CC10-B524-E823-8B35-918265421D06">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>6FE59279-712D-BA23-DC8B-2428EE63BB1E</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_nazwa</notNullConstraintName>
 </Column>
-<Column name="minimalny_poziom" id="F5481BA6-1BB1-43FA-E301-1EAA84927392">
+<Column name="Minimalny_poziom" id="F5481BA6-1BB1-43FA-E301-1EAA84927392">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>459C10B0-7F40-DB05-DA4A-68D9D9926B1E</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="maksymalny_poziom" id="609268B9-2D4C-80E8-A849-12FBB396EC84">
+<Column name="Maksymalny_poziom" id="609268B9-2D4C-80E8-A849-12FBB396EC84">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>A4E739D2-5914-AA5C-A311-4752525EB2C1</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Siła_z_poziom_1" id="86DC16F9-9EF4-2B60-4F0D-8551A52DF825">
+<Column name="Siła_poziom_pierwszy" id="86DC16F9-9EF4-2B60-4F0D-8551A52DF825">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>A881D94C-D5EC-E7CF-820C-8EFF8FA9431D</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Siła_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Wytrzymałość_poziom_1" id="88479FA0-C63A-FB70-4D6B-AFF106B2BCE1">
+<Column name="Wytrzymałość_poziom_pierwszy" id="88479FA0-C63A-FB70-4D6B-AFF106B2BCE1">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>B1CE7CCD-ECF9-7752-F695-4BADE91D71B2</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Wytrzymałość_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Kondycja_poziom_1" id="60C1B76D-E2A2-1213-E554-6C0944CF1952">
+<Column name="Kondycja_poziom_pierwszy" id="60C1B76D-E2A2-1213-E554-6C0944CF1952">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>CDC133B2-F403-A081-624F-265B09550EFE</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Kondycja_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Zręczność_poziom_1" id="F2211D20-7BA4-6FB1-E9C8-F1450E091853">
+<Column name="Zręczność_poziom_pierwszy" id="F2211D20-7BA4-6FB1-E9C8-F1450E091853">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>0235D621-B6A7-CE20-EB87-C9D424943E34</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Zręczność_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Zwinność_poziom_1" id="7FF2A461-C3A8-013D-2FA4-C4CF6C902D7E">
+<Column name="Zwinność_poziom_pierwszy" id="7FF2A461-C3A8-013D-2FA4-C4CF6C902D7E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>8F05B058-9626-3FB9-E329-ECE1AEF5EDEC</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Zwinność_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Mądrość_poziom_1" id="2AE2AEE3-9B0E-4488-6294-9DF6E1A53B00">
+<Column name="Mądrość_poziom_pierwszy" id="2AE2AEE3-9B0E-4488-6294-9DF6E1A53B00">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>ADEB03B4-C17E-E863-F72E-4E7FB62F4488</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Mądrość_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Inteligencja_poziom_1" id="4BC61609-A6CC-3EF1-0EBE-A1B783381084">
+<Column name="Inteligencja_poziom_pierwszy" id="4BC61609-A6CC-3EF1-0EBE-A1B783381084">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>9AE2BD9D-F75F-B24B-6917-28D88717D9CD</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Inteligencja_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Charyzma_poziom_1" id="74F604E7-6056-7211-843F-DFA6CB031ADB">
+<Column name="Charyzma_poziom_pierwszy" id="74F604E7-6056-7211-843F-DFA6CB031ADB">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>C710DD08-50C8-590D-C535-69F30A483D68</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Charyzma_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Pobożność_poziom_1" id="3D36C770-3941-896F-3A86-FB1797745218">
+<Column name="Pobożność_poziom_pierwszy" id="3D36C770-3941-896F-3A86-FB1797745218">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>0FD3FCBF-CC85-EB68-09D1-3CF501B50276</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Pobożność_z_pierwszego_poziomu</notNullConstraintName>
 </Column>
-<Column name="Wola_poziom_1" id="16F98C1C-A245-FA5A-1033-FBBBE8DA2DE6">
+<Column name="Wola_poziom_pierwszy" id="16F98C1C-A245-FA5A-1033-FBBBE8DA2DE6">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>918AEB76-6F29-D235-9F47-CADAFFC006BE</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Wola_z_pierwszego_poziomu</notNullConstraintName>
@@ -173,7 +158,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Siła_na_awans</notNullConstraintName>
@@ -185,7 +169,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Wytrzymałość_na_awans</notNullConstraintName>
@@ -197,7 +180,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Kondycja_na_awans</notNullConstraintName>
@@ -209,7 +191,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Zręczność_na_awans</notNullConstraintName>
@@ -221,7 +202,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Zwinność_na_awans</notNullConstraintName>
@@ -233,7 +213,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Mądrość_na_awans</notNullConstraintName>
@@ -245,7 +224,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Inteligencja_na_awans</notNullConstraintName>
@@ -257,7 +235,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Charyzma_na_awans</notNullConstraintName>
@@ -269,7 +246,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Pobożność_na_awans</notNullConstraintName>
@@ -281,7 +257,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_KP_Wola_na_awans</notNullConstraintName>
@@ -293,7 +268,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT035</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -301,6 +275,16 @@
 <associations>
 <colAssociation fkAssociation="3825ACF4-1714-04C6-9AD4-F8BE3B0767F7" referredColumn="187164EF-0E4F-C69D-6032-1EF8E28A28CA"/>
 </associations>
+</Column>
+<Column name="Opis" id="40CE6CD3-7BE9-FF72-B275-BA8BACBD48D9">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>4573389A-D256-70A2-EAB3-19FE1014EDCA</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">

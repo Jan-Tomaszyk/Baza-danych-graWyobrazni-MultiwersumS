@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="58DC8D98-2BC4-DD74-8F5F-39CD4B6FA9B6" name="Kampania">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>2C169C72-DCD4-C586-6BE4-0E8F75F5D9AE</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Nazwa" id="CCDEDD90-CFE1-25BC-C3A6-2845D2408F61">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>775195EE-962D-D052-409A-EB68AB8963B4</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_początku" id="9F8FC365-07D5-942D-666E-3CC28946DCC7">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>CA05D102-9E36-1566-FFFE-B092C554A4C4</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_obecna" id="703AAB37-DD80-D5B1-E989-125A1831556D">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>9B6C9125-8573-D5C7-14CA-4D0CD0B884F2</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_końca" id="A42846CC-B9EB-756D-6A95-48113363EC74">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>14ABDE97-59CD-750C-57CD-9EC33540CCDA</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_rozpoczęcia" id="C55B91FE-5ED1-C5B4-74B5-BE87CD787399">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>01F22DD1-43C5-881A-2891-4B07B17C72A3</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Data_zakończenia" id="17A44093-C3BF-F167-0892-CDF2DB062A33">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>D139058B-8452-2000-C79B-793A656DFF0D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4A3C33A7-BF47-B060-C459-3E8F696A3650" name="Kampania_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>73C0572E-3FA7-B2C7-5CD7-22277FCF78D0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CCDEDD90-CFE1-25BC-C3A6-2845D2408F61"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

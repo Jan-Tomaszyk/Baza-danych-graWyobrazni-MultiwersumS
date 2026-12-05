@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4DC5017C-5016-6B1E-6697-370107B0F55B" name="Test_obrażeń">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>0FFAD6B2-042F-5F17-48B8-5403C32BABA9</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="nr" id="CB5AFDA5-73D1-265F-67F0-A95CC91E923A">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>500DE7BB-6858-A26F-D329-3F8430A8C5E0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="stałe_obrażenia" id="0A07AA90-8179-342B-4969-8CCF93097370">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>4D1F074D-7467-6C24-AEE3-7BF2B8022B3D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rzut_obrażeń" id="74C73946-A822-15A3-D902-8717C47FE9F0">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>92333594-2D2D-90BC-6FC1-05D47DC2997E</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="typ_obrażeń" id="E1654BF1-96E0-3539-8432-5AED9330B780">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>97805E9A-AE8D-7918-DCB7-58C1572BCE9C</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Techniki_Nazwa" id="A61A2429-B777-2CD8-0769-E111068D6DBD">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>0D3B64CC-C17B-DB34-0EA2-EFF0934793DD</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E499081C-D2C7-25E4-41E3-314CA48CBB09" referredColumn="14247CED-9E55-A0DD-1331-BA0718A72241"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="37B0BD12-5D57-1515-0DE7-45B0D10D2566" name="Test_obrażeń_PK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>357A136E-5EF1-9ACB-F0FD-606D018E9190</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A61A2429-B777-2CD8-0769-E111068D6DBD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="51683A22-CE98-EDC1-EB08-B2D784C6DB74" name="Test_obrażeń_Techniki_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>44566BCD-6CAE-7259-65D1-35C7FE5EF24E</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A61A2429-B777-2CD8-0769-E111068D6DBD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

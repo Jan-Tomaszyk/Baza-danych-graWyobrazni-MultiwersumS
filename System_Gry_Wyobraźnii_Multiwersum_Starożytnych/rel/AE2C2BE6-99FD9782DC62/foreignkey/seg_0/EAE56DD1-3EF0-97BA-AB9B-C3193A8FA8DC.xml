@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EAE56DD1-3EF0-97BA-AB9B-C3193A8FA8DC" containerWithKeyObject="E330E3A8-F405-E7A1-0913-8B059BCBC91E" localFKIndex="48B639E1-EF7D-3317-637F-4376EC691FF3" name="Postacie_Gracz_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>5FA4A31A-0DB6-3E2D-FA6C-E22E4EEA854D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Gracz</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DE93E425-8CBB-2197-FCA3-CD467E8679D4</referredTableID>
+<keyObject>2D2D99DE-3B5A-3F1A-0A34-3341E83A715F</keyObject>
+<referredKeyID>2D2D99DE-3B5A-3F1A-0A34-3341E83A715F</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Nick</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

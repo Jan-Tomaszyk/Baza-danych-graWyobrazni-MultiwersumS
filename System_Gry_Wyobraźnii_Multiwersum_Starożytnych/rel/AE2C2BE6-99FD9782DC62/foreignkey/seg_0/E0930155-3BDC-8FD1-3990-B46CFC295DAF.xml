@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E0930155-3BDC-8FD1-3990-B46CFC295DAF" containerWithKeyObject="DC674636-D249-0507-2957-9ACA6412BC34" localFKIndex="464C134C-061D-AA57-95C1-7493C9D9FE7D" name="Obecność_Sesja_FK">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>01592E50-57F7-DF73-A058-BF6C141C34BF</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Sesja</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>37A7AD39-13CE-6E99-B03E-828517117D22</referredTableID>
+<keyObject>D89DA991-501B-22E0-7629-89A18F280E9D</keyObject>
+<referredKeyID>D89DA991-501B-22E0-7629-89A18F280E9D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa,Kampania_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

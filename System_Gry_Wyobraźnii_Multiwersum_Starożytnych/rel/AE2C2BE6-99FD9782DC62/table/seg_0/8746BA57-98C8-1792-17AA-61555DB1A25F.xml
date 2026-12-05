@@ -9,26 +9,44 @@
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="nazwa" id="BB7D0B7E-EAE9-E924-2DF8-556FD49D383E">
+<Column name="Nazwa" id="BB7D0B7E-EAE9-E924-2DF8-556FD49D383E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>F10F2E4B-F463-52B2-7652-9A4F806271D6</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="premiowane_cechy" id="41169927-A622-2366-9E16-7F2E2C58E06E">
+<Column name="Premiowana_cecha_pierwsza" id="41169927-A622-2366-9E16-7F2E2C58E06E">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:05 UTC</createdTime>
 <generatorID>31A9299B-E84C-3337-7458-E72E1D9B8C46</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Premiowana_cecha_druga" id="039A8195-9145-99B1-09F7-CBA66AE7D98C">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>A09B9209-4A6D-D7D5-E8C2-BB21D05D18FE</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Premiowana_cecha_trzecia" id="B87FD0EE-3265-CBC6-6AB6-E3022E432309">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-05 16:46:10 UTC</createdTime>
+<generatorID>BD678C24-6521-01AF-D9BC-4BB3A4EFE55C</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

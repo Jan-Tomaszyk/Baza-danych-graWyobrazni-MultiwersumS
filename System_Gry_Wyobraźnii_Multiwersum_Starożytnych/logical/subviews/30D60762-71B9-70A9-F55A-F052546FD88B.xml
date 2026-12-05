@@ -657,7 +657,7 @@
 </sourceLabel>
 <targetLabel class="oracle.dbtools.crest.model.design.Label">
 <site>2</site>
-<labelBounds x="385" y="1509" width="61" height="25"/>
+<labelBounds x="385" y="1501" width="61" height="25"/>
 <noBackgroundColor>true</noBackgroundColor>
 <noForegroundColor>true</noForegroundColor>
 </targetLabel>

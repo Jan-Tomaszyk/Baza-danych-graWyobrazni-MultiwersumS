@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="57DE0E9F-80CD-D569-094F-F4C712467235" name="Punkty_Klasowe">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="57DE0E9F-80CD-D569-094F-F4C712467235" name="Punkty Klasowe">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>D6520E5C-12E0-AFC0-00DA-FEC0B8650945</generatorID>
@@ -15,32 +15,27 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <notNullConstraintName>NNC_Punkty Klasowe_Warunek</notNullConstraintName>
 </Column>
-<Column name="minimalne_punkty" id="0D71D670-6729-FCC0-4B36-F4180139CF9A">
+<Column name="Minimalne_punkty" id="0D71D670-6729-FCC0-4B36-F4180139CF9A">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>42315ED9-B23E-3BC5-05CA-73C1F9E25923</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="maksymalne_punkty" id="04751943-44CC-7154-68D6-2B9A9F4E6B30">
+<Column name="Maksymalne_punkty" id="04751943-44CC-7154-68D6-2B9A9F4E6B30">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>38932C37-092E-3771-E287-30264D0848EE</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -51,7 +46,6 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -62,7 +56,7 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="B3609C53-1651-3CCF-DAFA-51EF7B4158B6" name="Punkty Klasowe_PK">
+<ind_PK_UK id="B3609C53-1651-3CCF-DAFA-51EF7B4158B6" name="Punkty_Klasowe_PK">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>66061001-DC0A-49E6-19EC-E2093E4EDC9D</generatorID>
@@ -72,10 +66,9 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="0D64C704-AC4B-BF07-01AB-0FC2596ABF5A"/>
-<colUsage columnID="37FD52DE-A7DB-AF06-8C8C-10DC34AE6945"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="95598044-1C70-D177-BEEC-821A34B4D99B" name="Punkty Klasowe_Klasy_FK">
+<ind_PK_UK id="95598044-1C70-D177-BEEC-821A34B4D99B" name="Punkty_Klasowe_Klasy_FK">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-06-07 21:28:06 UTC</createdTime>
 <generatorID>A07E2824-0B60-249E-864D-E306DD2D9D6F</generatorID>
