@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Przedmioty" directorySegmentName="seg_0" id="8DE99EA3-218C-B74C-77AA-9FC32F125565">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Przed_Masa" id="15887DDD-0664-8AB4-524F-05F4643826CF">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Przed_Efekty" id="495508B5-AE35-68B8-616A-411883921CE9">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Przed_Cena_domyślna_w_głównej_walucie" id="5F2F6C15-B232-AE6D-1BCA-76B35E965CD2">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Przed_Nazwa" id="82F702E1-545C-1376-AEE1-4910E063D300">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Przed_Opis" id="855CA999-2C44-76B4-C377-ADB80B621814">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Klasy_Przeciwników_Nazwa" id="9638A0DE-D401-5C8C-356F-7F023372F7D0">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Przedmioty_Klasy_Przeciwników_FK" id="F5A94B21-BF37-ECCC-FC17-DA4FA68C1F34">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Przedmioty_PK" id="7AFCF0A0-516B-E0AE-5A0B-6E3065040DA5">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

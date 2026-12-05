@@ -13,7 +13,8 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>775195EE-962D-D052-409A-EB68AB8963B4</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

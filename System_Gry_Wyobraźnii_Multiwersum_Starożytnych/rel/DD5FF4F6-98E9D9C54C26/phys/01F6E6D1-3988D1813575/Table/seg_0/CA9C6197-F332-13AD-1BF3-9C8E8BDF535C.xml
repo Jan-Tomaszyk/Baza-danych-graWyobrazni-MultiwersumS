@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Rasy" directorySegmentName="seg_0" id="CA9C6197-F332-13AD-1BF3-9C8E8BDF535C">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Nazwa" id="08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pancerz_Ogólny" id="0F8CCB44-546F-FDBA-6062-8B8C65976528">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pobożność_OCENA" id="152939DE-1B5D-D5FC-D914-DF4B1505F318">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Biologia" id="181FCAB9-BBA3-FE30-9B89-48DC74CE10FD">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Siła_OCENA" id="1C0FE2B6-23B0-4666-35DA-273207741EE3">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wiek_starości" id="203BED04-B035-598E-AC9A-A67035FF981A">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Charyzma_OCENA" id="2A768670-9FA0-1278-2C50-980D2DF50772">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Rozumność" id="325A9BF5-C41F-646F-6781-400B5F1A8294">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Typ_przejęcia" id="582E5C9C-8C9E-E75E-E2CF-913FD7AAFFD4">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wola_OCENA" id="8C61CAD6-6C99-9D2C-3A6E-B7E327F45C97">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wytrzymałość_OCENA" id="8D1004E2-8C58-8E26-3BEF-9922E92344C8">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Inteligencja_OCENA" id="9772F3B1-0C10-6A11-B146-B5AE22A55E46">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Średnia_długość_życia" id="9B7B00DC-07B4-2B57-6DFF-022C8972EE9B">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pancerz_miękki" id="9F4BB028-019E-EA9F-D9E6-99EC69CD8D5E">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAGICZNOŚĆ" id="AF7A0602-76C8-3267-1CD3-5E4A877CB0C6">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Mądrość_OCENA" id="B4D93E7A-1A65-4CAD-F0C2-4EF5B8657E0A">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zwinność_OCENA" id="C0F4746E-7695-BAFC-F852-EB5EA9B1A9A9">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pancerz_twardy" id="C40CFE08-4C9D-2E4E-52B5-26D0BF189574">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Kondycja_OCENA" id="C81E249C-01DD-7491-F7D8-01C5AD7B63F3">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zdolności_rasowe" id="DE3CF1D0-5DC0-FF38-7346-1BE669187F9F">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Ochrona_przed_zimnem" id="E01C34B3-D059-3390-A0BA-6DCC9C8197B1">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zręczność_OCENA" id="F2790A26-FB9C-ED6B-2D93-E67554B2AD43">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Występowanie_i_powszechność" id="FC1E1000-69D0-7041-73BC-F9253517A1D8">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Rasy_PK" id="A0692190-6372-ACE8-4E43-59DF74423DB2">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

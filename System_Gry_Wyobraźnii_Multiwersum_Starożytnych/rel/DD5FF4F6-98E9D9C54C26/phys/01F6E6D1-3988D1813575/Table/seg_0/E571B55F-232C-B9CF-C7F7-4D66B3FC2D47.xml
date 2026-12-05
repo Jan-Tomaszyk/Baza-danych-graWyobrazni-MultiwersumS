@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="zna" directorySegmentName="seg_0" id="E571B55F-232C-B9CF-C7F7-4D66B3FC2D47">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Postacie_Nazwisko" id="1066B7F6-ED18-C955-DD28-4F7567139231">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Techniki_Nazwa" id="6CCE3394-8338-6B49-F2EA-482FCA321C4D">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="poziom_umiejętności" id="844FA195-0F4D-BBD4-7676-AAA5D5877E63">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Postacie_Imię" id="874E8B88-D8B4-383E-35C9-DB9F46403DE9">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="zna_Postacie_FK" id="1A14A694-C32C-37E2-9843-0F0437BE7667">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="zna_Techniki_FK" id="6A85F610-2D87-9041-8494-BA9AC19EAEAE">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="zna_PK" id="62FF67F5-9F15-D2C1-1DC6-ADAB5140A8D3">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>

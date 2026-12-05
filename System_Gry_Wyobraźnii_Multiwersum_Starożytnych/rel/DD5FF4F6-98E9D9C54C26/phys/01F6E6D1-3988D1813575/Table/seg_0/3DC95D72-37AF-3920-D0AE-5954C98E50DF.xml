@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev11g class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Sesja" directorySegmentName="seg_0" id="3DC95D72-37AF-3920-D0AE-5954C98E50DF">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Data_realna" id="1D7431FA-F7A9-B06B-CEDC-1C7392E0C946">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Kampania_Nazwa" id="42E657DC-DACA-4DBD-0F11-D0A900855167">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="liczbaZdarzeń" id="45CF450F-3133-DD31-8743-C8352C4BE7F5">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Data_końca" id="5572778C-CE7B-4DD1-F754-BD359AE60E0B">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Data_początku" id="791D8E30-6763-3FFD-7FE8-51BDA5D668A3">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nazwa" id="9637103E-7CA5-AB9B-D0ED-490D7D2E56DC">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Sesja_Kampania_FK" id="7A58B9D6-2140-60E1-BCC7-1A4CFAB56DDD">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Sesja_PK" id="8590771C-07C5-C3F8-2774-DC60AE53379F">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-05 21:17:17 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev11g>
