@@ -53,11 +53,12 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Broń_Minimalny_poziom_Umiejętności" id="7F78A0AF-FEB7-48DE-B646-35ECD5426E34">
+<Column name="Broń_Minimalny_poziom_Umiej" id="7F78A0AF-FEB7-48DE-B646-35ECD5426E34">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>7AD4BE84-E4C5-D793-3B30-C49D21922712</generatorID>

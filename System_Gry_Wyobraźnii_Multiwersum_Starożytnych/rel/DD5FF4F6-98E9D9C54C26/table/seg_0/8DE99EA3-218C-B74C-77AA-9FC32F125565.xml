@@ -44,7 +44,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Przed_Cena_domyślna_w_głównej_walucie" id="5F2F6C15-B232-AE6D-1BCA-76B35E965CD2">
+<Column name="Przed_Cena_domyślna_główna_waluta" id="5F2F6C15-B232-AE6D-1BCA-76B35E965CD2">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>7747183D-A7B4-B1AF-B115-165B47A3DB6E</generatorID>
@@ -64,8 +64,12 @@
 <generatorID>270DD66D-2D78-F9BB-F7BD-E699D43FBCB8</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>8</dataTypeScale>
+<ownDataTypeParameters>,3,8</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Klasy_Przeciwników_Nazwa" id="9638A0DE-D401-5C8C-356F-7F023372F7D0">

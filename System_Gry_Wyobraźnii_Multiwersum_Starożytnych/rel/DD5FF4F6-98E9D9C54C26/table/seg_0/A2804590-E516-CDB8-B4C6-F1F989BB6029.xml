@@ -48,7 +48,6 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>6959254A-4E32-B871-4695-486229791C3D</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -81,8 +80,6 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="86A98219-65CD-FC6F-EEB6-93E63998CC4A"/>
-<colUsage columnID="8892C3A9-7B2C-8D91-BB4D-BA821E40AF34"/>
-<colUsage columnID="1815F2E1-22F1-55B8-06F8-24C6C6A02110"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="C901F6B3-8BF8-7E57-DBD4-459CB13B0661" name="Opanowane_Umiejętności_FK">

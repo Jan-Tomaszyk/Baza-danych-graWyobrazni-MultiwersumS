@@ -22,30 +22,6 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Postacie_Nazwisko" id="68B59477-3B32-C136-3738-6A3C6E236716">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>AAE845D8-5DAC-6BAE-C258-059D42DBB51F</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
-<Column name="Postacie_Imię" id="7AF08497-0E2B-6712-A833-0EC22E9172A1">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>5973C770-467F-A541-2BF7-E288E6D31408</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
 <Column name="Waluta_Nazwa" id="4307F26B-0CDD-45E5-1582-2312C9608BCB">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -86,8 +62,6 @@
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="68B59477-3B32-C136-3738-6A3C6E236716"/>
-<colUsage columnID="7AF08497-0E2B-6712-A833-0EC22E9172A1"/>
 <colUsage columnID="4307F26B-0CDD-45E5-1582-2312C9608BCB"/>
 </indexColumnUsage>
 </ind_PK_UK>

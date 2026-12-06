@@ -209,7 +209,7 @@
 <colAssociation fkAssociation="9A11C0C4-B65D-2498-1D31-5505E44FDFD0" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
 </associations>
 </Column>
-<Column name="Bronie_Umiejętności_Nazwa" id="88617F49-6D0C-2C81-B43C-2E3B9DBA4A5E">
+<Column name="Bronie_Nazwa" id="88617F49-6D0C-2C81-B43C-2E3B9DBA4A5E">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>7843ECAF-DD21-4352-8CE4-62E0CAA4DBB3</generatorID>
@@ -222,36 +222,8 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="07CA2AA8-6540-12BF-8ADD-0C368225E91D" referredColumn="73DFDE70-FEDF-AB69-4C45-195D4306AA48"/>
+<colAssociation fkAssociation="07CA2AA8-6540-12BF-8ADD-0C368225E91D" referredColumn="6C764346-8F89-0AD4-595B-26CD8CE00B54"/>
 </associations>
-</Column>
-<Column name="minimalny_poziom_(nauki)" id="8D367227-0AB2-DA06-0A7D-A5A828B0D0DE">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>04C07689-B5FD-BE3D-116E-C762E14DCEA7</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<autoIncrementCycle>false</autoIncrementCycle>
-<isRelationshipColumn>true</isRelationshipColumn>
-<dependOnForeignKeyID>9A11C0C4-B65D-2498-1D31-5505E44FDFD0</dependOnForeignKeyID>
-</Column>
-<Column name="stopień_zaawansowania_(przedział_poziomów)" id="B3EA1BFD-BFBC-A410-70FE-366C373F3AC2">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>A319F1F5-D9D0-022A-AF9C-2F6AAFCD26CB</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<autoIncrementCycle>false</autoIncrementCycle>
-<isRelationshipColumn>true</isRelationshipColumn>
-<dependOnForeignKeyID>9A11C0C4-B65D-2498-1D31-5505E44FDFD0</dependOnForeignKeyID>
 </Column>
 <Column name="Księgi_do_nauki" id="8BECC5A7-5CAB-E0EB-9F4A-029F9D5B4A6C">
 <createdBy>jeroj</createdBy>

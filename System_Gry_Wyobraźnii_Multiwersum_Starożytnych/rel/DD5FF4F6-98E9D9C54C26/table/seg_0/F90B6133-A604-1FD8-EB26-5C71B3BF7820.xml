@@ -42,18 +42,6 @@
 <ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Postacie_Nazwisko" id="23E34E12-5DE4-36FB-BE11-3DCE7F60586A">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>D7B588E9-0A31-B2E1-695F-73713E604DBE</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
 <Column name="Klasy_Nazwa" id="003917F8-A66E-42A1-6C18-15362122F932">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -67,6 +55,7 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="C28F5099-10CB-A86C-E656-79774F7F3B53" referredColumn="920B7A1B-406E-00E0-160C-5F32479DF730"/>
+<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
 </associations>
 </Column>
 <Column name="Rangi klasowe_Nazwa" id="08881A55-6B27-D8CA-E3B5-06282DBC94BB">
@@ -83,33 +72,6 @@
 <associations>
 <colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
 </associations>
-</Column>
-<Column name="Rangi klasowe_Nazwa3" id="E4BB99BE-D870-57CD-9293-0698A61B7E9C">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>D151F7B4-5EAA-6076-693F-872E9D93B686</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
-</associations>
-</Column>
-<Column name="Postacie_Imię" id="DD434F52-7997-A833-3EE6-9D143BC9D370">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>3917B29C-C709-934B-C2E1-D31CC5467ACE</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Postacie_Id_postaci" id="2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5">
 <createdBy>jeroj</createdBy>
@@ -136,8 +98,6 @@
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="23E34E12-5DE4-36FB-BE11-3DCE7F60586A"/>
-<colUsage columnID="DD434F52-7997-A833-3EE6-9D143BC9D370"/>
 <colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
 </indexColumnUsage>
 </ind_PK_UK>
@@ -172,7 +132,7 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="08881A55-6B27-D8CA-E3B5-06282DBC94BB"/>
-<colUsage columnID="E4BB99BE-D870-57CD-9293-0698A61B7E9C"/>
+<colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

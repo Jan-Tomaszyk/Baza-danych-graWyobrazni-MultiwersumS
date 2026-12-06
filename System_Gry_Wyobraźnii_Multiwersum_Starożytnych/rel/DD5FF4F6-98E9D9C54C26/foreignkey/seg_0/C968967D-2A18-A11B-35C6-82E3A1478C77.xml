@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C968967D-2A18-A11B-35C6-82E3A1478C77" containerWithKeyObject="5E72A7D2-EA0A-81B7-3D7B-4A2EBC4289FC" localFKIndex="D362BF3C-6B99-8E57-4B7A-375B2CAA7987" name="Rangi klasowe_Rangi klasowe_FK">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-06 21:22:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<referredTableLongName>Rangi klasowe</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5E72A7D2-EA0A-81B7-3D7B-4A2EBC4289FC</referredTableID>
+<keyObject>E3DF8750-0B8D-A8E6-CD6A-2E444CDD196C</keyObject>
+<referredKeyID>E3DF8750-0B8D-A8E6-CD6A-2E444CDD196C</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Nazwa,Klasy_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

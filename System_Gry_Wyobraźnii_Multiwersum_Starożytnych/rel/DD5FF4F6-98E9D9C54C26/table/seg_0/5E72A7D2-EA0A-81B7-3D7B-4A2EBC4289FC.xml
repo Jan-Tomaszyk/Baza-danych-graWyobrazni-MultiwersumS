@@ -91,10 +91,12 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
+<colAssociation fkAssociation="1B185886-C9A0-4C5F-A780-A75C71917FE2" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
 <colAssociation fkAssociation="592EA0C0-14DD-F58D-627D-02A441A6B0E4" referredColumn="920B7A1B-406E-00E0-160C-5F32479DF730"/>
+<colAssociation fkAssociation="C968967D-2A18-A11B-35C6-82E3A1478C77" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
 </associations>
 </Column>
-<Column name="Rangi klasowe_Nazwa" id="496172D1-426C-5258-5749-F5C6F0438B67">
+<Column name="Poprzednia_ranga" id="496172D1-426C-5258-5749-F5C6F0438B67">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>3A1C987E-BECE-5844-EB22-79A5738A99A9</generatorID>
@@ -110,10 +112,10 @@
 <colAssociation fkAssociation="1B185886-C9A0-4C5F-A780-A75C71917FE2" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
 </associations>
 </Column>
-<Column name="Rangi klasowe_Nazwa3" id="4918BD53-9A1A-368F-16C0-32E7DCA8CD33">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>C7811218-3FC4-CF0A-D7EE-79C10453108D</generatorID>
+<Column name="Nastepna_ranga" id="9777A6A9-3939-6598-DB9F-868183DEA151">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-06 21:21:09 UTC</createdTime>
+<generatorID>3A1C987E-BECE-5844-EB22-79A5738A99A9</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -123,7 +125,7 @@
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="1B185886-C9A0-4C5F-A780-A75C71917FE2" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
+<colAssociation fkAssociation="C968967D-2A18-A11B-35C6-82E3A1478C77" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
 </associations>
 </Column>
 </columns>
@@ -150,10 +152,9 @@
 <relationGeneratorID>9DD11DF5-01BD-8CCB-D649-8CDD2097689A</relationGeneratorID>
 <indexColumnUsage>
 <colUsage columnID="496172D1-426C-5258-5749-F5C6F0438B67"/>
-<colUsage columnID="4918BD53-9A1A-368F-16C0-32E7DCA8CD33"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="0232DA0E-0DDB-5FB4-94F0-2EE1A1336D12" name="Rangi_klasowe_Rangi_klasowe_FK">
+<ind_PK_UK id="0232DA0E-0DDB-5FB4-94F0-2EE1A1336D12" name="Rangi klasowe_Poprzednia_Ranga_FK">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>9DD11DF5-01BD-8CCB-D649-8CDD2097689A</generatorID>
@@ -162,7 +163,7 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="496172D1-426C-5258-5749-F5C6F0438B67"/>
-<colUsage columnID="4918BD53-9A1A-368F-16C0-32E7DCA8CD33"/>
+<colUsage columnID="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="10CD1731-850F-F4CB-B6F1-22BB0E2CEAEA" name="Rangi_klasowe_Klasy_FK">
@@ -173,6 +174,17 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
+<colUsage columnID="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D362BF3C-6B99-8E57-4B7A-375B2CAA7987" name="Rangi klasowe_Rangi klasowe_FK">
+<createdBy>macie</createdBy>
+<createdTime>2026-12-06 21:22:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9777A6A9-3939-6598-DB9F-868183DEA151"/>
 <colUsage columnID="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
 </indexColumnUsage>
 </ind_PK_UK>

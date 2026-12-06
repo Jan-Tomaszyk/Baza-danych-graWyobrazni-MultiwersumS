@@ -81,8 +81,6 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="6CCE3394-8338-6B49-F2EA-482FCA321C4D"/>
-<colUsage columnID="1066B7F6-ED18-C955-DD28-4F7567139231"/>
-<colUsage columnID="874E8B88-D8B4-383E-35C9-DB9F46403DE9"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="6A85F610-2D87-9041-8494-BA9AC19EAEAE" name="zna_Techniki_FK">

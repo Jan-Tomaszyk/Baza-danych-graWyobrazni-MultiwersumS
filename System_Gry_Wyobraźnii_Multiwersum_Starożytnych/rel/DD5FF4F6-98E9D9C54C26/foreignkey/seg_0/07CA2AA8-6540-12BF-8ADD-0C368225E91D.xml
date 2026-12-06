@@ -7,10 +7,10 @@
 <referredTableLongName>Bronie</referredTableLongName>
 <deleteRule>NO ACTION</deleteRule>
 <referredTableID>C166B6C5-7DD8-A546-EED2-6B39E0C85E74</referredTableID>
-<keyObject>4E428513-39EC-4846-CE48-5AF82F948FBE</keyObject>
-<referredKeyID>4E428513-39EC-4846-CE48-5AF82F948FBE</referredKeyID>
+<keyObject>8D149D19-0FDB-71A0-E1D6-CE782B3CD822</keyObject>
+<referredKeyID>8D149D19-0FDB-71A0-E1D6-CE782B3CD822</referredKeyID>
 <mandatory>false</mandatory>
-<refColNames>Umiejętności_Nazwa</refColNames>
+<refColNames>Przed_Nazwa</refColNames>
 <transferable>true</transferable>
 <rely>false</rely>
 <columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
