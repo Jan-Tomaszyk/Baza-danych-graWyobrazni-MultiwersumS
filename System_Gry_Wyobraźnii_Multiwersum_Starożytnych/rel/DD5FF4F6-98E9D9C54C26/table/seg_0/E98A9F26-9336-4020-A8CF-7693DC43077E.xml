@@ -4,6 +4,7 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>18F0A761-4FEF-1F78-AE61-CCBE27166FE4</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<ordsAlias>pieniadze</ordsAlias>
 <abbreviation>Piendz</abbreviation>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
@@ -17,6 +18,7 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -27,12 +29,10 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
-</associations>
 </Column>
 <Column name="Postacie_Imię" id="7AF08497-0E2B-6712-A833-0EC22E9172A1">
 <createdBy>jeroj</createdBy>
@@ -41,24 +41,38 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
-</associations>
 </Column>
 <Column name="Waluta_Nazwa" id="4307F26B-0CDD-45E5-1582-2312C9608BCB">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>F5B749A0-EF39-F3F9-C966-81FAB3385FE0</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="A014EE45-F4EC-B150-5766-012886276D84" referredColumn="FFBB8DF1-943F-6BDD-A044-73874D2B8145"/>
+</associations>
+</Column>
+<Column name="Postacie_Id_postaci" id="E0ADBDD6-921D-26D5-5014-32F30A35D4B0">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-06 19:23:44 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4AA884A6-E426-7193-8BFD-D99E5EDF7CB0" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
 </associations>
 </Column>
 </columns>
@@ -85,8 +99,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="68B59477-3B32-C136-3738-6A3C6E236716"/>
-<colUsage columnID="7AF08497-0E2B-6712-A833-0EC22E9172A1"/>
+<colUsage columnID="E0ADBDD6-921D-26D5-5014-32F30A35D4B0"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="16AF917F-0DF5-E950-DE09-388B0A61F10F" name="Pieniądze_Waluta_FK">

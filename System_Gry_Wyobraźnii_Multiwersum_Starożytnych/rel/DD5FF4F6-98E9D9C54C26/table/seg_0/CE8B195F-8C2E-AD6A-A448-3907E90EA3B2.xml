@@ -4,6 +4,7 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>5EE43E3C-1CB2-5024-075A-232D60906DB0</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<ordsAlias>obecnosc</ordsAlias>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
@@ -27,11 +28,13 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="764FA3BE-F80C-807D-C8D5-D14ACFC56858" referredColumn="9637103E-7CA5-AB9B-D0ED-490D7D2E56DC"/>
+<colAssociation fkAssociation="764FA3BE-F80C-807D-C8D5-D14ACFC56858" referredColumn="42E657DC-DACA-4DBD-0F11-D0A900855167"/>
 </associations>
 </Column>
 <Column name="Sesja_Nazwa1" id="5C82B867-19C2-0718-9604-853BCC88FCF6">
@@ -39,12 +42,15 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>3F9FB2EC-2C49-09F6-A424-65C4E1CB7FF6</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="764FA3BE-F80C-807D-C8D5-D14ACFC56858" referredColumn="42E657DC-DACA-4DBD-0F11-D0A900855167"/>
+<colAssociation fkAssociation="764FA3BE-F80C-807D-C8D5-D14ACFC56858" referredColumn="9637103E-7CA5-AB9B-D0ED-490D7D2E56DC"/>
 </associations>
 </Column>
 <Column name="Postacie_Nazwisko" id="FEA5D8CD-336A-449E-1B1C-DFE6ECA91C6F">
@@ -54,12 +60,10 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="36360EB6-D813-7BAF-B55E-C799F9D72CD1" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
-</associations>
 </Column>
 <Column name="Postacie_Imię" id="B2D3893C-AD71-B286-77BB-772E49A1388E">
 <createdBy>jeroj</createdBy>
@@ -68,11 +72,23 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Postacie_Id_postaci" id="977D81B4-3C37-380F-9000-FC49B655E17C">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-06 19:23:44 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="36360EB6-D813-7BAF-B55E-C799F9D72CD1" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
+<colAssociation fkAssociation="36360EB6-D813-7BAF-B55E-C799F9D72CD1" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
 </associations>
 </Column>
 </columns>
@@ -112,8 +128,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="FEA5D8CD-336A-449E-1B1C-DFE6ECA91C6F"/>
-<colUsage columnID="B2D3893C-AD71-B286-77BB-772E49A1388E"/>
+<colUsage columnID="977D81B4-3C37-380F-9000-FC49B655E17C"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

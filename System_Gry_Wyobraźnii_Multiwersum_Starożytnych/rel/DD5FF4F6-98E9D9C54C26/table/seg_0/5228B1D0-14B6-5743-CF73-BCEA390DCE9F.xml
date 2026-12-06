@@ -4,6 +4,7 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>10259B8C-1B17-AEB4-4E2F-50FF1201519C</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<ordsAlias>egzemplarze_przedmiotow</ordsAlias>
 <abbreviation>Egzemplarze</abbreviation>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
@@ -14,7 +15,9 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>09952657-51E6-47C8-6AA2-9D923B1CF863</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -23,8 +26,11 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>347626BB-85A9-8DE0-3882-3906BEAD293A</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Stan" id="1FEB51A5-F936-F176-5821-A320370212A2">
@@ -33,7 +39,9 @@
 <generatorID>6C8CD057-BC42-2C7A-A58C-2383148B61B6</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -45,12 +53,9 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="87890011-CED9-0ACC-9D7B-38A03981B732" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
-</associations>
 </Column>
 <Column name="Postacie_Imię" id="836D2C96-9CC3-42C6-DE98-E1B4426E14E9">
 <createdBy>jeroj</createdBy>
@@ -60,12 +65,9 @@
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="87890011-CED9-0ACC-9D7B-38A03981B732" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
-</associations>
 </Column>
 <Column name="Przedmioty_Przed_Nazwa" id="1B31F5C7-C5F5-96E0-4EA3-06E3D1E2F684">
 <createdBy>jeroj</createdBy>
@@ -74,6 +76,7 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -86,12 +89,30 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>8D36F7D9-CB19-8AF0-C275-A7E1A211543F</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<use>0</use>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="6E1495CA-490C-5207-5A03-43F1A98BFE7C" referredColumn="FB5BA657-F422-F4FB-5771-128AB85408EE"/>
+</associations>
+</Column>
+<Column name="Postacie_Id_postaci" id="A60A9226-02C3-53F6-80B7-19461A271A8A">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-06 19:23:44 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="87890011-CED9-0ACC-9D7B-38A03981B732" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
 </associations>
 </Column>
 </columns>
@@ -117,8 +138,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="3399EBA9-47DA-D6CF-B432-06D780E7F8FC"/>
-<colUsage columnID="836D2C96-9CC3-42C6-DE98-E1B4426E14E9"/>
+<colUsage columnID="A60A9226-02C3-53F6-80B7-19461A271A8A"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="2B9D5613-9325-3DC2-ADAC-0EA7E8259195" name="Egzemplarze_przedmiotów_Kampania_FK">

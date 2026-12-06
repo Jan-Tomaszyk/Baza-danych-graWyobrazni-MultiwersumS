@@ -13,6 +13,7 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -26,12 +27,10 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="8786EF79-0596-3B0C-2719-5E3BA1A39C18" referredColumn="8013AA1C-E383-C4B5-7166-EA08D5FE1D58"/>
-</associations>
 </Column>
 <Column name="Postacie_Imię" id="1815F2E1-22F1-55B8-06F8-24C6C6A02110">
 <createdBy>jeroj</createdBy>
@@ -39,12 +38,10 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="8786EF79-0596-3B0C-2719-5E3BA1A39C18" referredColumn="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80"/>
-</associations>
 </Column>
 <Column name="poziom" id="9F252C53-895B-4CA8-2CFF-4387B7CF63F0">
 <createdBy>jeroj</createdBy>
@@ -58,6 +55,20 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <isRelationshipColumn>true</isRelationshipColumn>
+</Column>
+<Column name="Postacie_Id_postaci" id="87F177D0-1832-6692-C722-01952CC4C326">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-06 19:23:44 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8786EF79-0596-3B0C-2719-5E3BA1A39C18" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
+</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -93,8 +104,7 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="8892C3A9-7B2C-8D91-BB4D-BA821E40AF34"/>
-<colUsage columnID="1815F2E1-22F1-55B8-06F8-24C6C6A02110"/>
+<colUsage columnID="87F177D0-1832-6692-C722-01952CC4C326"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
