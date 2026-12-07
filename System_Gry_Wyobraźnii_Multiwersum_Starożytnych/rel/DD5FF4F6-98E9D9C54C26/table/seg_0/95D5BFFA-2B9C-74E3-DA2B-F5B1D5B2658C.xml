@@ -109,7 +109,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Siła_z_pierwszego_poziomu" id="3DF55205-D413-D492-8CE5-30DBFC8E0E6E">
+<Column name="Siła_poziom_1" id="3DF55205-D413-D492-8CE5-30DBFC8E0E6E">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>CF318D2A-2ADA-139C-7B82-4F780DDD3344</generatorID>
@@ -120,7 +120,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Wytrzymałość_z_pierwszego_poziomu" id="FBF9D7AB-9CF6-AEB7-F1AD-6E1366639739">
+<Column name="Wytrzymałość_poziom_1" id="FBF9D7AB-9CF6-AEB7-F1AD-6E1366639739">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>E34274DB-CCD1-DCED-611C-38A0C96992BE</generatorID>
@@ -131,7 +131,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Kondycja_z_pierwszego_poziomu" id="EE809554-EDB8-4781-1636-8438AB34D522">
+<Column name="Kondycja_poziom_1" id="EE809554-EDB8-4781-1636-8438AB34D522">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>921F0FD2-F841-CD86-4E0B-F5F5A4D864D5</generatorID>
@@ -142,7 +142,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Zręczność_z_pierwszego_poziomu" id="7D266CA1-104C-B7DE-A5C5-91FE49BFE1F0">
+<Column name="Zręczność_poziom_1" id="7D266CA1-104C-B7DE-A5C5-91FE49BFE1F0">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>6DD95BBF-9332-5560-2BD9-DA8954152BF5</generatorID>
@@ -153,7 +153,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Zwinność_z_pierwszego_poziomu" id="87A0E5F5-FCB6-96CE-1424-96B50256231B">
+<Column name="Zwinność_poziom_1" id="87A0E5F5-FCB6-96CE-1424-96B50256231B">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>4CC305F5-F63C-2690-C3B2-4E633959B62D</generatorID>
@@ -164,7 +164,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Mądrość_z_pierwszego_poziomu" id="49DB5DD0-1CCA-194C-2978-D378886A711E">
+<Column name="Mądrość_poziom_1" id="49DB5DD0-1CCA-194C-2978-D378886A711E">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>E9BB0A2D-6608-4265-FEDE-84A075F59AD8</generatorID>
@@ -175,7 +175,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Inteligencja_z_pierwszego_poziomu" id="878C9104-E048-DAFF-767E-75CBA9BA1542">
+<Column name="Inteligencja_poziom_1" id="878C9104-E048-DAFF-767E-75CBA9BA1542">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>83324956-7B2F-872F-191E-1EFC72A13671</generatorID>
@@ -186,7 +186,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Charyzma_z_pierwszego_poziomu" id="7B575B20-B990-1B16-E476-436B3829C17D">
+<Column name="Charyzma_poziom_1" id="7B575B20-B990-1B16-E476-436B3829C17D">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>6278C258-7A85-20C1-867B-7A1C4984168C</generatorID>
@@ -197,7 +197,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Pobożność_z_pierwszego_poziomu" id="EA73135B-BB25-03DF-43CC-361842AC2449">
+<Column name="Pobożność_poziom_1" id="EA73135B-BB25-03DF-43CC-361842AC2449">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>F32C4308-873D-D0F7-8BA5-398014D36652</generatorID>
@@ -208,7 +208,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Wola_z_pierwszego_poziomu" id="D8430D90-08B7-7335-F5A4-9493E73BFDE8">
+<Column name="Wola_poziom_1" id="D8430D90-08B7-7335-F5A4-9493E73BFDE8">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>2CC83DE0-4CDD-3C68-8FA6-97779EB3CC45</generatorID>
