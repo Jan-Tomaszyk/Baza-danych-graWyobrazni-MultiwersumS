@@ -27,7 +27,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Nazwisko" id="8013AA1C-E383-C4B5-7166-EA08D5FE1D58">
@@ -38,7 +39,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Poziom" id="8BD73829-F69D-8A60-9504-D6021DF65824">
@@ -46,11 +48,18 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>454C2FFB-C9FD-747B-566C-105B335A16D5</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>dodatnie_Poziom_Postacie</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>0</beginValue>
+<description>dodatnie_Poziom_Postacie</description>
+</rangeDef>
+</listOfRanges>
 </Column>
 <Column name="PD" id="F24FFB2E-29FD-B78E-125E-DA3EA4D921EF">
 <createdBy>jeroj</createdBy>
@@ -60,19 +69,33 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT027</logicalDatatype>
+<defaultValue>0</defaultValue>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>0</beginValue>
+<description>naturalne_PD_Postacie</description>
+</rangeDef>
+</listOfRanges>
 </Column>
 <Column name="Wiek" id="6BF3B792-9099-42BC-FFA2-E094AACC494D">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>3D6A9D0C-442E-57C8-3765-8A7127ADC176</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>dodatnie_Wiek_Postacie</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>0</beginValue>
+<description>dodatnie_Wiek_Postacie</description>
+</rangeDef>
+</listOfRanges>
 </Column>
 <Column name="Rok_urodzenia" id="0DE120F9-7A43-5382-099F-CE71D4E679A8">
 <createdBy>jeroj</createdBy>
