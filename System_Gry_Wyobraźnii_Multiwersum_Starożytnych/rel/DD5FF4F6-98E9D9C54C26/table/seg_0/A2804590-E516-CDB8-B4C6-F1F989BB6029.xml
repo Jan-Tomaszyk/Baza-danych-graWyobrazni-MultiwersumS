@@ -14,34 +14,13 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="D51CAA76-4556-07F6-F839-F2A569E45952" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
 </associations>
-</Column>
-<Column name="Postacie_Nazwisko" id="8892C3A9-7B2C-8D91-BB4D-BA821E40AF34">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
-<Column name="Postacie_Imię" id="1815F2E1-22F1-55B8-06F8-24C6C6A02110">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="poziom" id="9F252C53-895B-4CA8-2CFF-4387B7CF63F0">
 <createdBy>jeroj</createdBy>

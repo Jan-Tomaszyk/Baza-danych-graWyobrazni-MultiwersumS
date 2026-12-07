@@ -21,28 +21,6 @@
 <colAssociation fkAssociation="BEF97323-B21B-D525-AF6F-BAD85A57A59E" referredColumn="80C14932-0C15-9E4F-148A-78528AF52D6D"/>
 </associations>
 </Column>
-<Column name="Postacie_Nazwisko" id="1066B7F6-ED18-C955-DD28-4F7567139231">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
-<Column name="Postacie_Imię" id="874E8B88-D8B4-383E-35C9-DB9F46403DE9">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-</Column>
 <Column name="poziom_umiejętności" id="844FA195-0F4D-BBD4-7676-AAA5D5877E63">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
