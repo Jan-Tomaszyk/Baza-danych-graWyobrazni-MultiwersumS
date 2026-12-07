@@ -18,7 +18,8 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Poboczna" id="348FC416-8E48-D3C8-4162-A72BA41831DC">
@@ -41,7 +42,14 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;Błogosławieństwa&apos;" description=""/>
+<valueDef value="&apos;Fizyczna&apos;" description=""/>
+<valueDef value="&apos;Klątwy&apos;" description=""/>
+<valueDef value="&apos;Magia&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Rodzaj" id="D6A2F7FA-B8D7-4957-4524-5E46B9A76EF4">
@@ -53,7 +61,14 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;atrybut&apos;" description=""/>
+<valueDef value="&apos;specjalizacja&apos;" description=""/>
+<valueDef value="&apos;typ&apos;" description=""/>
+<valueDef value="&apos;umiejętność szczegółowa&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Samodzielność" id="DFB4E433-F1BF-8339-2EDD-9E26E8824968">
@@ -64,7 +79,13 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;kategoria&apos;" description=""/>
+<valueDef value="&apos;kategoria(+1)&apos;" description=""/>
+<valueDef value="&apos;umiejętność&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Dostępność" id="6571672D-B995-A90C-3F0D-C4124167C266">
@@ -75,7 +96,13 @@
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<dataTypeSize>255</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;powszechna&apos;" description=""/>
+<valueDef value="&apos;rzadka&apos;" description=""/>
+<valueDef value="&apos;zaginiona&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Opis_fabularny" id="7328A557-F0FA-CFC4-7DA7-AAD701575465">
