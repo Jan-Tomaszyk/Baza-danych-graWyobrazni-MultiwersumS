@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4CFF0044-49B5-8DAB-832D-7AE19994A8D9" containerWithKeyObject="E88120D6-B7D1-0460-FBD2-A141AC2568CF" localFKIndex="003EB644-2E87-8950-21D2-0DD70C086DD9" name="Egzemplarze_przedmiotow_Kampania_FK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>73C0572E-3FA7-B2C7-5CD7-22277FCF78D0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>FF66C39C-4500-BAD9-BA21-760D7746762C</importedID>
+<referredTableLongName>Kampania</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>59663468-8BA9-B297-DE08-FBD9F9261A25</referredTableID>
+<keyObject>F619432D-ECCB-6CE6-B856-19D0B41975D1</keyObject>
+<referredKeyID>F619432D-ECCB-6CE6-B856-19D0B41975D1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

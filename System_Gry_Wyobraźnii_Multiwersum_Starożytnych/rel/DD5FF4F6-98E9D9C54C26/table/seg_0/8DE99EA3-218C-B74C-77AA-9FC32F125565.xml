@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8DE99EA3-218C-B74C-77AA-9FC32F125565" name="Przedmioty">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>4EF04BDD-97D1-58AB-FD7E-C8A0767AC96B</generatorID>
@@ -10,67 +11,97 @@
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
 <Column name="Przed_Nazwa" id="82F702E1-545C-1376-AEE1-4910E063D300">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>66242D26-5B07-370A-7B57-EF3D2B3C993E</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Przed_Efekty" id="495508B5-AE35-68B8-616A-411883921CE9">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>5AF4ECF8-B624-80AC-7041-CB898FC93AB2</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Przed_Opis" id="855CA999-2C44-76B4-C377-ADB80B621814">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>4A116EFA-3B52-D785-E35B-92AD201D54B6</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Przed_Cena_domyślna_główna_waluta" id="5F2F6C15-B232-AE6D-1BCA-76B35E965CD2">
+<Column name="Przed_Cena_domyslna_glowna_waluta" id="5F2F6C15-B232-AE6D-1BCA-76B35E965CD2">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>7747183D-A7B4-B1AF-B115-165B47A3DB6E</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Naturalne_Przed_Cena_domyslna_glowna_waluta</constraintName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
 <dataTypePrecision>21</dataTypePrecision>
 <dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Przed_Cena_domyslna_glowna_waluta&gt;=0"/>
+</checkConstraint>
 <ownDataTypeParameters>,21,2</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Przed_Masa" id="15887DDD-0664-8AB4-524F-05F4643826CF">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>270DD66D-2D78-F9BB-F7BD-E699D43FBCB8</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Naturalne_Przed_Masa</constraintName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>3</dataTypePrecision>
-<dataTypeScale>8</dataTypeScale>
-<ownDataTypeParameters>,3,8</ownDataTypeParameters>
+<domain>A180BB7F-3923-6877-6F01-A5889FA09F56</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Przed_Masa&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Klasy_Przeciwnikow_Nazwa" id="DEC04A52-CDDF-51BC-9F05-439A38D65C6E">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>399414CA-D275-2566-492C-D59ABCB14D23</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F827DFF3-E80C-8134-B50B-D513D8C560F9" referredColumn="CC74757B-629D-CBDE-ACEF-E4E7EE859FA4"/>
+</associations>
 </Column>
 <Column name="Klasy_Przeciwników_Nazwa" id="9638A0DE-D401-5C8C-356F-7F023372F7D0">
 <createdBy>jeroj</createdBy>
@@ -111,6 +142,16 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="9638A0DE-D401-5C8C-356F-7F023372F7D0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EFCBD5AF-51FA-C81E-BFE0-E581F7E81C1B" name="Przedmioty_Klasy_Przeciwnikow_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DEC04A52-CDDF-51BC-9F05-439A38D65C6E"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

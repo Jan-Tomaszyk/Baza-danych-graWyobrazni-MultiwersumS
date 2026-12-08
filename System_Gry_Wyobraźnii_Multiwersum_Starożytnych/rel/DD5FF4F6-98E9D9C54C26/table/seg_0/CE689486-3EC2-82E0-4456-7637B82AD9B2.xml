@@ -1,0 +1,423 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CE689486-3EC2-82E0-4456-7637B82AD9B2" name="Klasy_Przeciwnikow">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>42846CC9-A902-4222-51A4-41E57848585D</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Nazwa" id="CC74757B-629D-CBDE-ACEF-E4E7EE859FA4">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>139D024E-1F30-D720-0146-A5E7BFE30B2C</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Minimalny_poziom" id="FC65A79D-1825-1FB3-9C00-760B29B50FB7">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>B9757798-4BCD-FF3A-EA76-DA3ED1AAA733</importedID>
+<constraintName>Dodatnie_minimalny_poziom_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Minimalny_poziom&gt;0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Maksymalny_poziom" id="E085365A-33CC-A61F-3445-D7B74E9D08AB">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>A27B04FA-1838-D20C-F3D0-0E1E8A721041</importedID>
+<constraintName>Dodatnie_maksymalny_poziom_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Maksymalny_poziom&gt;0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sila_poziom_1" id="6D536889-3B6B-A1A7-3D07-DB93E02AB397">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>78CE69F6-B198-4BF5-FFB7-26D2B344F995</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wytrzymalosc_poziom_1" id="D12CB072-36D5-2654-7404-2B7667A88FA7">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>15BEEFD9-671F-8DBD-8840-7B6AB5A0E995</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kondycja_poziom_1" id="481F1D9E-B101-2364-6CBA-AE706EE6664A">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>8E2D6DE8-2264-84C3-BAF0-1E4A708FB885</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Zrecznosc_poziom_1" id="3E02015C-FF34-10B7-AAC1-FE9FA121C5C4">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>AA3CBB57-F6D8-54F2-05F0-C0485648490A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Zwinnosc_poziom_1" id="5D668658-8F37-7FB4-6AE8-DB4EAF816794">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>C5047BAD-145E-C81D-BC87-729230BD99B3</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Madrosc_poziom_1" id="E94296AE-713E-1443-0FDA-2B6805AAAC6F">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>24AEE81C-A241-ECEE-E2A9-98A9FC0995F6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Inteligencja_poziom_1" id="7A64E5EB-E7EA-5EEB-556C-3C8DDB5E1E9E">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>34F0E30D-4DFE-72E6-BAE9-338657FD9880</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Charyzma_poziom_1" id="B81839FD-A210-15D5-4B05-8FE945200E81">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>9015C29E-4F63-D838-8BD1-08C925980578</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Poboznosc_poziom_1" id="66FF993E-837A-6CA9-A782-161A1D1B0F27">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>E0FDBB8D-B869-C95C-E747-FA2ADED84B82</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wola_poziom_1" id="325B9A49-FD68-49E4-50A5-1DD146CAF882">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>20A792B2-1A2A-3F76-C794-DC81EEE445B9</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sila_na_awans" id="DED467C5-5019-24D8-DB8A-5D9115828E6C">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>B2DDABE8-B37E-EC27-91EC-1924790D89F5</importedID>
+<constraintName>Naturalne_Sila_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Sila_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wytrzymalosc_na_awans" id="3C059107-C03C-BCC3-A384-B8B341BEA9B6">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>2262911E-375D-BCD9-747C-27A567B2D3A9</importedID>
+<constraintName>Naturalne_Wytrzymalosc_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Wytrzymalosc_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kondycja_na_awans" id="41126D2A-CBAE-922A-898F-13722F8C7DBF">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>D62A64AC-90B7-291E-D424-13ABDBA814B9</importedID>
+<constraintName>Naturalne_Kondycja_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Kondycja_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Zrecznosc_na_awans" id="6B2E8C03-D2E4-B53E-45E4-310D57B8A6F0">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>10A6E436-2ABE-D047-C22C-B54FBE6BB214</importedID>
+<constraintName>Naturalne_Zrecznosc_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Zrecznosc_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Zwinnosc_na_awans" id="700003E7-C3AC-C753-2F23-3740614D17EE">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>521F87C7-304D-E124-32B0-7C14149BBBFA</importedID>
+<constraintName>Naturalne_Zwinnosc_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Zwinnosc_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Madrosc_na_awans" id="D9C6050F-CF98-7683-BD22-8505C9F88EA6">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>8C7BF9A7-1994-70E1-88E0-E75E00C22B4C</importedID>
+<constraintName>Naturalne_Madrosc_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Madrosc_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Inteligencja_na_awans" id="E16CC97B-3FDD-E846-983D-BC64B71A6EA9">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>532CA8F4-45DD-1355-03A0-16D33C7C7317</importedID>
+<constraintName>Naturalne_Inteligencja_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Inteligencja_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Charyzma_na_awans" id="936E3EE3-F294-D3E4-1F9B-23BACB712E29">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>DF8AF0BD-883A-24A0-6E86-D37BD43CC5FE</importedID>
+<constraintName>Naturalne_Charyzma_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Charyzma_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Poboznosc_na_awans" id="2D103ECB-235B-7DA3-7989-F92F2450C026">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>744E1259-DB47-7E91-D1BB-AE53E154E24F</importedID>
+<constraintName>Naturalne_Poboznosc_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Poboznosc_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Wola_na_awans" id="36BBBE63-0FD7-4FF4-880E-F3EA40094FCA">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>4DDF1322-A77D-4CE3-BB19-478ED910C7D1</importedID>
+<constraintName>Naturalne_Wola_na_awans_Klasy_Przeciwnikow</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Wola_na_awans&gt;=0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Opis" id="6749577F-FD52-855F-02BA-59D883A4BFE1">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>46EAE1B3-136F-A961-0228-8B51D3812364</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<domain>092A828F-1904-2999-D822-5CA14705191F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Rasy_Nazwa" id="8BF36F74-DC28-2D90-5D1D-97A4FF1B5A7D">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>5845F824-7262-0FC7-66E0-D810AC767850</importedID>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="78A0967A-9C2F-A420-2997-19BDAF4B3051" referredColumn="08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FC93C8BF-BA15-A0FE-72CC-EB5812189920" name="Klasy_Przeciwnikow_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>C15F8CCC-24FB-E5AF-DE9C-D9C657D75990</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CC74757B-629D-CBDE-ACEF-E4E7EE859FA4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="52285571-6FF8-3BAA-DDCA-FEE76F884EBF" name="Klasy_Przeciwnikow_Rasy_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>9FDE8CF9-EB6C-AC35-D2E7-EA203581076D</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8BF36F74-DC28-2D90-5D1D-97A4FF1B5A7D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="Klasy_Przeciwnikow_zakres_poziomow" directorySegmentName="seg_0" id="C5AEB2E1-BAD0-21B5-8A71-35909D338DED">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>F91F5A96-58BF-D9F5-5E2C-6926C42014E5</importedID>
+<rule><![CDATA[Minimalny_poziom <= Maksymalny_poziom]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

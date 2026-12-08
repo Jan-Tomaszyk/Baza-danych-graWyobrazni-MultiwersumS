@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C8A1ABE6-0980-668C-25B1-C1BA49866635" name="Kategoria_techniki">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>079E161D-FC8D-40F0-568D-9687F76CE1F2</generatorID>
@@ -9,13 +10,15 @@
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
 <Column name="Nazwa" id="9D9363C4-ABC8-CFFA-61BE-9228042604AF">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>90CC39C5-0428-6172-4854-F837DB502D38</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

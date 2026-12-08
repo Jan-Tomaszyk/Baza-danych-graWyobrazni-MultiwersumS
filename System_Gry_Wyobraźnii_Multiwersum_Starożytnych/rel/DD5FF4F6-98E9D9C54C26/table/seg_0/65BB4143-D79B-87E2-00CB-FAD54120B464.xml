@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="65BB4143-D79B-87E2-00CB-FAD54120B464" name="Podleglosc">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>9407FA08-A3BA-C87A-8681-0870FD8EA3D6</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Umiejetnosci_Nazwa" id="432FCBB6-9F8D-C816-75C4-32BAE6E6B84C">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>7388C1BF-56E0-9E12-9355-5BBCC7754192</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8124CFE5-DEDF-6138-24E4-0FA02DDE794F" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+</associations>
+</Column>
+<Column name="Umiejetnosci_Nazwa1" id="0CB9D5DF-2461-EA09-2384-8E0E89227BB5">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>7E413DD8-6953-585C-034A-D5C6006FEDA6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1A40D9FE-2574-0B2B-1B22-05D7AE91F028" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+</associations>
+</Column>
+<Column name="Minimalny_poziom" id="386F86A4-AB1D-0FD0-1F0A-3E37F44240CC">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>E180534A-904A-223F-7AE5-8791DEFB4DDB</importedID>
+<constraintName>Naturalne_Minimalny_poziom_Podleglosc</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Minimalny_poziom&gt;=0"/>
+</checkConstraint>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8A0CB409-9FA3-7FB0-1EC6-F77C1157F353" name="Podleglosc_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>F8331B2D-FC00-3FEF-98F1-BC40A46FA025</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="432FCBB6-9F8D-C816-75C4-32BAE6E6B84C"/>
+<colUsage columnID="0CB9D5DF-2461-EA09-2384-8E0E89227BB5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="069E895B-633D-DD31-ECA8-DAC004EA5BB6" name="Podleglosc_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="432FCBB6-9F8D-C816-75C4-32BAE6E6B84C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="215709B2-6036-7FE4-9913-35C9BA40E089" name="Podleglosc_Umiejetnosci_FKv1">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0CB9D5DF-2461-EA09-2384-8E0E89227BB5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

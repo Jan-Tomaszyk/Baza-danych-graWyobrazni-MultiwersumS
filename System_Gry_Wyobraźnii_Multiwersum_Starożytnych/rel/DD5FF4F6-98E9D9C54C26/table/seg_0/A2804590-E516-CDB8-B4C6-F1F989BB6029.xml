@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A2804590-E516-CDB8-B4C6-F1F989BB6029" name="Opanowane">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -7,7 +8,7 @@
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="Umiejętności_Nazwa" id="86A98219-65CD-FC6F-EEB6-93E63998CC4A">
+<Column name="Umiejetnosci_Nazwa" id="86A98219-65CD-FC6F-EEB6-93E63998CC4A">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -15,11 +16,11 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="D51CAA76-4556-07F6-F839-F2A569E45952" referredColumn="AC18238F-85A9-209F-0BD6-B7FC7C28E950"/>
+<colAssociation fkAssociation="D51CAA76-4556-07F6-F839-F2A569E45952" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
 </associations>
 </Column>
 <Column name="poziom" id="9F252C53-895B-4CA8-2CFF-4387B7CF63F0">
@@ -27,9 +28,13 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>6959254A-4E32-B871-4695-486229791C3D</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Dodatnie_poziom_Opanowane</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Poziom&gt;0"/>
+</checkConstraint>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <isRelationshipColumn>true</isRelationshipColumn>
@@ -58,10 +63,11 @@
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
+<colUsage columnID="87F177D0-1832-6692-C722-01952CC4C326"/>
 <colUsage columnID="86A98219-65CD-FC6F-EEB6-93E63998CC4A"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="C901F6B3-8BF8-7E57-DBD4-459CB13B0661" name="Opanowane_Umiejętności_FK">
+<ind_PK_UK id="C901F6B3-8BF8-7E57-DBD4-459CB13B0661" name="Opanowane_Umiejetnosci_FK">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>C6C8F078-DDCE-283E-01F1-F7DF612F4C75</generatorID>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="16119989-2D20-4D46-751C-A84F51DBC077" containerWithKeyObject="66E86A35-1854-B372-1202-F2AB700D846C" localFKIndex="5B529FE0-9A9E-3BA8-4D1D-540B7D887887" name="Techniki_uczone_z_ksiag_Ksiegi_i_Pisma_FK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>34A657BC-49A7-2DD8-F7EB-CE11D581474A</importedID>
+<referredTableLongName>Ksiegi_i_Pisma</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0F53ED2D-9A7B-E31C-11A5-D692B9BCDFE7</referredTableID>
+<keyObject>24D973BA-C947-6BC5-1742-BA6CB3A4C9FB</keyObject>
+<referredKeyID>24D973BA-C947-6BC5-1742-BA6CB3A4C9FB</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Przed_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

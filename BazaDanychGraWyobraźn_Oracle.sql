@@ -1196,3 +1196,121 @@ ALTER TABLE Waluta
 ALTER TABLE Zna
     ADD CONSTRAINT Naturalne_Poziom_umiejetnosci_Zna
     CHECK (Poziom_umiejetnosci>=0);
+
+
+-- ==========================================
+-- 4. TRIGGERy - Ograniczenia złożone 
+-- ==========================================
+
+-- ==========================================
+-- 5. PERSPEKTYWY
+-- ==========================================
+
+CREATE OR REPLACE VIEW Cechy_Rasowe AS
+WITH r AS (
+    SELECT 
+        Nazwa,
+        MAGICZNOŚĆ,
+        Mądrość_OCENA,
+        Inteligencja_OCENA,
+        Wola_OCENA,
+        Pobożność_OCENA,
+        Charyzma_OCENA,
+        Wytrzymałość_OCENA,
+        Siła_OCENA,
+        Zręczność_OCENA,
+        Zwinność_OCENA,
+        Kondycja_OCENA,
+        wiek_starości,
+        CASE
+            WHEN Rozumność THEN 10
+            WHEN Rozumność IS NULL THEN 5
+            ELSE 0 END
+        AS premia
+    FROM Rasy
+)
+SELECT 
+    Nazwa,
+    1+Mądrość_OCENA + MAGICZNOŚĆ + premia       AS Mądrość,
+    1+Inteligencja_OCENA + MAGICZNOŚĆ + premia  AS Inteligencja,
+    1+Wola_OCENA + premia                       AS Wola,
+    1+Pobożność_OCENA + premia                  AS Pobożność,
+    1+Charyzma_OCENA + premia                   AS Charyzma,
+    1+Wytrzymałość_OCENA                        AS Wytrzymałość,
+    1+Siła_OCENA                                AS Siła,
+    1+Zręczność_OCENA                           AS Zręczność,
+    1+Zwinność_OCENA                            AS Zwinność,
+    1+Kondycja_OCENA                            AS Kondycja,
+    wiek_starości
+FROM r;
+---Statystyki Bazowe
+-----Życie	Mana	Energia
+CREATE OR REPLACE VIEW Statystyki_Rasowe AS
+SELECT
+    RASY.Nazwa,
+    100+Mądrość*5             AS Mana,
+    Inteligencja*2            AS Regeneracja_many,
+    50+Wytrzymałość*5         AS Życie,
+    100+Kondycja*5            AS Energia,
+    Kondycja/10.0             AS Regeneracja_Energii,
+    Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
+    --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
+    Pancerz_Ogólny,
+    Pancerz_miękki,
+    Pancerz_twardy,
+    Ochrona_przed_zimnem
+FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa;
+
+
+--POSTACIE I
+
+---Cechy Bazowe
+CREATE OR REPLACE VIEW Postacie_Cechy_Bazowe AS
+WITH r AS (
+    SELECT *,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości>0 THEN ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/3)
+            ELSE 0--ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/10)
+        END AS Mod_wiekowy_starczy,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości<0 THEN ROUND((Postacie.Wiek)/20)
+            ELSE 0
+        END AS Mod_wiekowy_młodzieńczy
+    FROM Cechy_Rasowe INNER JOIN POSTACIE ON Cechy_Rasowe.Nazwa=Postacie.Rasy_Nazwa--!INDEKSUJ!
+)
+SELECT 
+    ID_postaci,
+    Imię,
+    Nazwisko,
+    Mądrość_poziom_1+Mądrość_z_awansów+Mądrość+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_młodzieńczy,0)  AS Mądrość,
+    Inteligencja_poziom_1 + Inteligencja_z_awansów + Inteligencja                                       AS Inteligencja,
+    Wola_poziom_1 + Wola_z_awansów + Wola                                                               AS Wola,
+    Pobożność_poziom_1 + Pobożność_z_awansów + Pobożność                                                AS Pobożność,
+    Charyzma_poziom_1 + Charyzma_z_awansów + Charyzma                                                   AS Charyzma,
+    Wytrzymałość_poziom_1 + Wytrzymałość_z_awansów + Wytrzymałość                                       AS Wytrzymałość,
+    Siła_poziom_1 + Siła_z_awansów + Siła                                                               AS Siła,
+    Zręczność_poziom_1 + Zręczność_z_awansów + Zręczność                                                AS Zręczność,
+    Zwinność_poziom_1 + Zwinność_z_awansów + Zwinność                                                   AS Zwinność,
+    Kondycja_poziom_1 + Kondycja_z_awansów + Kondycja - COALESCE(Mod_wiekowy_starczy,0)                 AS Kondycja,
+    Rasy_Nazwa                                                                                          AS Nazwa_Rasy 
+FROM r;
+
+---Statystyki Bazowe
+-----Życie	Mana	Energia
+CREATE OR REPLACE VIEW Statystyki_Bazowe_Postaci AS
+SELECT
+    ID_postaci,
+    Imię,
+    Nazwisko,
+    100+Mądrość*5             AS Mana,
+    Inteligencja*2            AS Regeneracja_many,
+    50+Wytrzymałość*5         AS Życie,
+    100+Kondycja*5            AS Energia,
+    Kondycja/10.0               AS Regeneracja_Energii,
+    Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
+    --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
+    Pancerz_Ogólny,
+    Pancerz_miękki,
+    Pancerz_twardy,
+    Ochrona_przed_zimnem
+FROM Postacie_Cechy_Bazowe INNER JOIN Rasy ON Postacie_Cechy_Bazowe.Nazwa_Rasy=RASY.Nazwa--?INDEKSUJ?;

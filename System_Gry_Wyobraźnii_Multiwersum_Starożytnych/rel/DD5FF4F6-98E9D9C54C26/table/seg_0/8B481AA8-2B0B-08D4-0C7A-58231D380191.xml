@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8B481AA8-2B0B-08D4-0C7A-58231D380191" name="Pieniadze">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>BF8EE3CC-2D7E-0F46-0D1F-D81A11A31EA1</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Ilosc" id="3520DA78-1C08-35DE-E8CE-81674BA33EBF">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>94127013-E1AB-5F60-BE7D-C9132E4127E3</importedID>
+<constraintName>Naturalne_Ilosc_Pieniadze</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<domain>56570582-AF2B-97E0-4BDE-C3CFA888ADC3</domain>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Ilosc &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Waluta_Nazwa" id="DDA87C33-146A-DEC7-9C15-A1CB286B5E2E">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>7509062C-DD9E-1C76-50D1-B7D582853F3D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B51B184A-DFB2-E3E6-F1D1-FBC5997755DD" referredColumn="FFBB8DF1-943F-6BDD-A044-73874D2B8145"/>
+</associations>
+</Column>
+<Column name="Postacie_Id_postaci" id="8C362FF6-5420-3AE9-715A-47976A2C9FD3">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>94FA37B7-5D84-E620-26D2-7361631599FA</importedID>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="90A9B01E-98F4-1C6A-8D9C-020A4AA2675F" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A6495E08-0A38-87F4-0C17-14E5D20D686F" name="Pieniadze_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>A4BF7575-903C-7280-473D-0EC3086CD712</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C362FF6-5420-3AE9-715A-47976A2C9FD3"/>
+<colUsage columnID="DDA87C33-146A-DEC7-9C15-A1CB286B5E2E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5C4F5699-3FF6-1F26-0B47-96E80BB15524" name="Pieniadze_Postacie_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>A6417DC0-CB09-A72C-AD74-DD1561F2ED73</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C362FF6-5420-3AE9-715A-47976A2C9FD3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5E5F2EB4-CBB4-8725-D031-D39CF06AA3D9" name="Pieniadze_Waluta_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>AA62C970-15AA-9C13-490C-288FE7F6D8A0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DDA87C33-146A-DEC7-9C15-A1CB286B5E2E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

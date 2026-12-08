@@ -5,4 +5,9 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <capitalNames>false</capitalNames>
 <designId>BE6274B0-88B6-72EB-FCC0-BE4A9A95A6E9</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6AF69812-4E10-416E-06A9-5B3324D6D3C0">
+<designStoragePath>C:\BazaDanychGraWyobraźn_Oracle</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
 </OSDM_Design>

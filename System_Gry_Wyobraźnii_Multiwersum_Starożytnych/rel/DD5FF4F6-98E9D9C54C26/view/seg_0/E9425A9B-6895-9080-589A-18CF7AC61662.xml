@@ -1,0 +1,214 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="E9425A9B-6895-9080-589A-18CF7AC61662" name="Postacie_Cechy_Bazowe">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>CD30D67E-8083-79B9-DAEE-FC52D8DA67C4</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[WITH r AS (
+    SELECT *,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości>0 THEN ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/3)
+            ELSE 0--ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/10)
+        END AS Mod_wiekowy_starczy,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości<0 THEN ROUND((Postacie.Wiek)/20)
+            ELSE 0
+        END AS Mod_wiekowy_młodzieńczy
+    FROM Cechy_Rasowe INNER JOIN POSTACIE ON Cechy_Rasowe.Nazwa=Postacie.Rasy_Nazwa--!INDEKSUJ!
+)
+SELECT 
+    ID_postaci,
+    Imię,
+    Nazwisko,
+    Mądrość_poziom_1+Mądrość_z_awansów+Mądrość+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_młodzieńczy,0)  AS Mądrość,
+    Inteligencja_poziom_1 + Inteligencja_z_awansów + Inteligencja                                       AS Inteligencja,
+    Wola_poziom_1 + Wola_z_awansów + Wola                                                               AS Wola,
+    Pobożność_poziom_1 + Pobożność_z_awansów + Pobożność                                                AS Pobożność,
+    Charyzma_poziom_1 + Charyzma_z_awansów + Charyzma                                                   AS Charyzma,
+    Wytrzymałość_poziom_1 + Wytrzymałość_z_awansów + Wytrzymałość                                       AS Wytrzymałość,
+    Siła_poziom_1 + Siła_z_awansów + Siła                                                               AS Siła,
+    Zręczność_poziom_1 + Zręczność_z_awansów + Zręczność                                                AS Zręczność,
+    Zwinność_poziom_1 + Zwinność_z_awansów + Zwinność                                                   AS Zwinność,
+    Kondycja_poziom_1 + Kondycja_z_awansów + Kondycja - COALESCE(Mod_wiekowy_starczy,0)                 AS Kondycja,
+    Rasy_Nazwa                                                                                          AS Nazwa_Rasy 
+FROM r]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ID_postaci" id="0AB2036A-05B3-976A-229F-71D2B5E4818E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>ID_postaci</headerAlias>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Imię" id="2C7596C8-03BD-9316-8BBA-380F73A8A1BD">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Imię</headerAlias>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwisko" id="EF8A1893-99F7-3D1D-8D10-13F16A79386A">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Nazwisko</headerAlias>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Mądrość" id="FC36A6FD-146A-47F3-E759-3F7950AE5F5E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Mądrość</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Mądrość</headerAlias>
+<expression>Mądrość_poziom_1+Mądrość_z_awansów+Mądrość+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_młodzieńczy,0)</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Inteligencja" id="B2D0666E-8A4E-28E4-6F05-CFFD11333EF5">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Inteligencja</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Inteligencja</headerAlias>
+<expression>Inteligencja_poziom_1+Inteligencja_z_awansów+Inteligencja</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wola" id="960CC895-48D5-C190-E493-A6CCC3855FAE">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wola</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wola</headerAlias>
+<expression>Wola_poziom_1+Wola_z_awansów+Wola</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pobożność" id="B2C9EB28-C5E8-9813-BE3C-CDE4C37D7426">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Pobożność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Pobożność</headerAlias>
+<expression>Pobożność_poziom_1+Pobożność_z_awansów+Pobożność</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Charyzma" id="1EAA27FA-891B-3EAA-3396-759B70B2F5D4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Charyzma</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Charyzma</headerAlias>
+<expression>Charyzma_poziom_1+Charyzma_z_awansów+Charyzma</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wytrzymałość" id="38D98910-F4D7-F0E6-C639-E7775F7BA3E2">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wytrzymałość</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wytrzymałość</headerAlias>
+<expression>Wytrzymałość_poziom_1+Wytrzymałość_z_awansów+Wytrzymałość</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Siła" id="5453A445-AD28-1323-9754-9E020EB06522">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Siła</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Siła</headerAlias>
+<expression>Siła_poziom_1+Siła_z_awansów+Siła</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zręczność" id="55CCBEEF-C1B6-BE95-41ED-BA4305AFA6D4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zręczność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zręczność</headerAlias>
+<expression>Zręczność_poziom_1+Zręczność_z_awansów+Zręczność</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zwinność" id="534C12C7-9D99-E713-B713-8382B3626FC9">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zwinność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zwinność</headerAlias>
+<expression>Zwinność_poziom_1+Zwinność_z_awansów+Zwinność</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Kondycja" id="1F1CF25C-0C62-295F-D774-5EB1938E0355">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Kondycja</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Kondycja</headerAlias>
+<expression>Kondycja_poziom_1+Kondycja_z_awansów+Kondycja-COALESCE(Mod_wiekowy_starczy,0)</expression>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwa_Rasy" id="4731AD31-DE4D-E9C6-6FBE-DBF1041086A9">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Nazwa_Rasy</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Nazwa_Rasy</headerAlias>
+<reference>false</reference>
+<viewID>E9425A9B-6895-9080-589A-18CF7AC61662</viewID>
+</viewElement>
+</viewElements>
+</TableView>

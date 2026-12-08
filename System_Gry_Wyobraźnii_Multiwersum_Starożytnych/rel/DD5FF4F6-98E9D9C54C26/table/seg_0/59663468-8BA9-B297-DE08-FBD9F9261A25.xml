@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="59663468-8BA9-B297-DE08-FBD9F9261A25" name="Kampania">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>2C169C72-DCD4-C586-6BE4-0E8F75F5D9AE</generatorID>
@@ -20,7 +21,7 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_początku" id="48DBB826-5D8F-CC31-AA2D-A94EFD69D341">
+<Column name="Data_poczatku" id="48DBB826-5D8F-CC31-AA2D-A94EFD69D341">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>CA05D102-9E36-1566-FFFE-B092C554A4C4</generatorID>
@@ -44,7 +45,7 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_końca" id="D6300175-5B84-4A51-2AF5-BE5C4EB0D0BD">
+<Column name="Data_konca" id="D6300175-5B84-4A51-2AF5-BE5C4EB0D0BD">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>14ABDE97-59CD-750C-57CD-9EC33540CCDA</generatorID>
@@ -57,7 +58,7 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_rozpoczęcia" id="1577ADE6-3D00-45D7-4432-8707B27AE136">
+<Column name="Data_rozpoczecia" id="1577ADE6-3D00-45D7-4432-8707B27AE136">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>01F22DD1-43C5-881A-2891-4B07B17C72A3</generatorID>
@@ -69,7 +70,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_zakończenia" id="5E87A6A5-1417-5828-B82F-662B718516A1">
+<Column name="Data_zakonczenia" id="5E87A6A5-1417-5828-B82F-662B718516A1">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>D139058B-8452-2000-C79B-793A656DFF0D</generatorID>
@@ -96,4 +97,14 @@
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="Kampania_Kolejnosc_dat" directorySegmentName="seg_0" id="8D22628D-F07B-9D13-FA3D-CD7636E634FE">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>4D21AE5D-30F8-1566-098D-B0CF9B010489</importedID>
+<rule><![CDATA[Data_zakonczenia>=Data_rozpoczecia]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
 </Table>

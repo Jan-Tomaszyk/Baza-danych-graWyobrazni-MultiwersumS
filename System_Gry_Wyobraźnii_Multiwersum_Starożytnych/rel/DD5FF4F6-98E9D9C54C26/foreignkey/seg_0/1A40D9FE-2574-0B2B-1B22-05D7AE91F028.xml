@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1A40D9FE-2574-0B2B-1B22-05D7AE91F028" containerWithKeyObject="65BB4143-D79B-87E2-00CB-FAD54120B464" localFKIndex="215709B2-6036-7FE4-9913-35C9BA40E089" name="Podleglosc_Umiejetnosci_FKv1">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>740F7F91-F58D-97A4-2444-0B8AEEAA6BF4</importedID>
+<referredTableLongName>Umiejetnosci</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2FBA7DD2-D949-8322-E532-B07EAF6B17E9</referredTableID>
+<keyObject>41584475-0779-CCEB-F0F5-8015EA357900</keyObject>
+<referredKeyID>41584475-0779-CCEB-F0F5-8015EA357900</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

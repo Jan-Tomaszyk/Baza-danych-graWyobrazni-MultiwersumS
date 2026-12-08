@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F90B6133-A604-1FD8-EB26-5C71B3BF7820" name="Klasa_postaci">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>94053176-682A-F51E-F1A6-78128AA79216</generatorID>
@@ -8,18 +9,22 @@
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="Ilość_punktów_klasowych" id="A0CA0012-EAFC-D149-F3C5-034B2EAC1FA9">
+<Column name="Ilosc_punktow_klasowych" id="A0CA0012-EAFC-D149-F3C5-034B2EAC1FA9">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>E766F937-0791-1488-797B-3017263E6E80</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Naturalne_ilosc_punktow_klasowych_klasa_postaci</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Ilosc_punktow_klasowych&gt;=0"/>
+</checkConstraint>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Ilość_punktów_klasowych_z_cech" id="6C5FF575-A3FD-5B0F-FE8D-D0DA35AFA8A1">
+<Column name="Ilosc_punktow_klasowych_z_cech" id="6C5FF575-A3FD-5B0F-FE8D-D0DA35AFA8A1">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>98774667-59C5-2629-0D7F-7B698C9A3704</generatorID>
@@ -31,31 +36,61 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Aktywna" id="013A8E2D-8DE0-4DE7-1D89-D2FD2A69F655">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>2A1E557C-47E1-0E85-4871-C85AE8BDC8C1</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT006</logicalDatatype>
-<dataTypeSize>1</dataTypeSize>
-<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Klasy_Nazwa" id="003917F8-A66E-42A1-6C18-15362122F932">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>287B244C-C76D-0508-2CE0-A6C1704748CD</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="C28F5099-10CB-A86C-E656-79774F7F3B53" referredColumn="920B7A1B-406E-00E0-160C-5F32479DF730"/>
-<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="D35E7630-2695-D135-FC66-D865EEBD16A9"/>
+<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="8C0EE595-AA5D-8698-11D8-723F3E8B9200"/>
+</associations>
+</Column>
+<Column name="Rangi_klasowe_Nazwa" id="9A8E03DC-258F-2D26-AB1E-ED51B08E428B">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>64D06D1D-F125-32CC-6285-0A19B5548133</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="C3BD0ABD-4053-016F-0ED5-3B333EA93718"/>
+</associations>
+</Column>
+<Column name="Postacie_Id_postaci" id="2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5">
+<createdBy>jeroj</createdBy>
+<createdTime>2026-12-06 19:23:44 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="16C1F547-8445-09C5-3047-E0C6E6B381D2" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
 </associations>
 </Column>
 <Column name="Rangi klasowe_Nazwa" id="08881A55-6B27-D8CA-E3B5-06282DBC94BB">
@@ -73,20 +108,6 @@
 <colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
 </associations>
 </Column>
-<Column name="Postacie_Id_postaci" id="2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-06 19:23:44 UTC</createdTime>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT011</logicalDatatype>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-<previousColumn>false</previousColumn>
-<autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="16C1F547-8445-09C5-3047-E0C6E6B381D2" referredColumn="993BC05F-1133-B37C-D2D8-8E53E2D764C1"/>
-</associations>
-</Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
 <ind_PK_UK id="EC21E5B0-FB81-4234-2EDB-3703797BCB91" name="Klasa_postaci_PK">
@@ -98,6 +119,7 @@
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
+<colUsage columnID="2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5"/>
 <colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
 </indexColumnUsage>
 </ind_PK_UK>
@@ -131,9 +153,19 @@
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="08881A55-6B27-D8CA-E3B5-06282DBC94BB"/>
+<colUsage columnID="9A8E03DC-258F-2D26-AB1E-ED51B08E428B"/>
 <colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="Naturalne_ilosc_punktow_klasowych_z_cech_klasa_postaci" directorySegmentName="seg_0" id="FF49BC53-D08D-9D75-F42A-235CBDD0DE0C">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>693D1BAD-F397-541E-E52D-ABAB22A35733</importedID>
+<rule><![CDATA[Ilosc_punktow_klasowych_z_cech>=0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
 </Table>

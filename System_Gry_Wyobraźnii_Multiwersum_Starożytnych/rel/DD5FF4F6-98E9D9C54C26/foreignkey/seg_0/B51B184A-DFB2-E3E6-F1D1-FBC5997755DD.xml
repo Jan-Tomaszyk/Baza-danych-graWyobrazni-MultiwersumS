@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B51B184A-DFB2-E3E6-F1D1-FBC5997755DD" containerWithKeyObject="8B481AA8-2B0B-08D4-0C7A-58231D380191" localFKIndex="5E5F2EB4-CBB4-8725-D031-D39CF06AA3D9" name="Pieniadze_Waluta_FK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>AA62C970-15AA-9C13-490C-288FE7F6D8A0</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>ABC62DB6-A793-A6F4-0629-BA75EAD062B4</importedID>
+<referredTableLongName>Waluta</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4C96DA92-B567-E4DD-342F-8157161EFCFE</referredTableID>
+<keyObject>F4DE35B8-1B3B-C8D5-4700-D3617D0AEF7D</keyObject>
+<referredKeyID>F4DE35B8-1B3B-C8D5-4700-D3617D0AEF7D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

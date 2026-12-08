@@ -1,0 +1,164 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="997E37FD-A1D4-93B7-47AE-61C760271077" name="Statystyki_Rasowe">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>F3F14293-786D-21BC-AE4B-98ACD0248F39</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT
+    RASY.Nazwa,
+    100+Mądrość*5             AS Mana,
+    Inteligencja*2            AS Regeneracja_many,
+    50+Wytrzymałość*5         AS Życie,
+    100+Kondycja*5            AS Energia,
+    Kondycja/10.0             AS Regeneracja_Energii,
+    Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
+    --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
+    Pancerz_Ogólny,
+    Pancerz_miękki,
+    Pancerz_twardy,
+    Ochrona_przed_zimnem
+FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwa" id="9F3816CC-65BF-731B-06FC-F0D79403986D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (256)</dataType>
+<headerAlias>Nazwa</headerAlias>
+<reference>false</reference>
+<referencedColumn>08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0</referencedColumn>
+<tableAlias>RASY</tableAlias>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Mana" id="32D15C48-6459-DC76-D86C-1594282EA5F3">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Mana</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Mana</headerAlias>
+<expression>100+Mądrość*5</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_many" id="CBB49664-5313-B1D4-A71B-71C3CE25A864">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Regeneracja_many</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Regeneracja_many</headerAlias>
+<expression>Inteligencja*2</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Życie" id="EAB56B47-24A0-7B97-DB62-FC9585843826">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Życie</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Życie</headerAlias>
+<expression>50+Wytrzymałość*5</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Energia" id="21854389-0DB9-55B4-8A03-E0C281F5A083">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Energia</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Energia</headerAlias>
+<expression>100+Kondycja*5</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_Energii" id="D19A2C54-5484-C0C3-71A1-9284D366C5F0">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Regeneracja_Energii</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Regeneracja_Energii</headerAlias>
+<expression>Kondycja/10.0</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Koszt_Energetyczny_Regeneracji_many" id="CD8FDF94-6C4C-C6C4-C966-1A7AA3F18EB7">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Koszt_Energetyczny_Regeneracji_many</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>Koszt_Energetyczny_Regeneracji_many</headerAlias>
+<expression>Round(inteligencja/5)</expression>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_Ogólny" id="85DE9272-EC2C-16B7-7BFB-573554C07F64">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Pancerz_Ogólny</headerAlias>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_miękki" id="31A63138-34C2-96CF-1B4C-19A58C6A5368">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Pancerz_miękki</headerAlias>
+<reference>false</reference>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_twardy" id="F0493E13-7401-5C20-44E4-405F339C2269">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>Pancerz_twardy</headerAlias>
+<reference>false</reference>
+<referencedColumn>C40CFE08-4C9D-2E4E-52B5-26D0BF189574</referencedColumn>
+<table>CA9C6197-F332-13AD-1BF3-9C8E8BDF535C</table>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Ochrona_przed_zimnem" id="06D6D70B-4550-BC14-BA36-CC9EC4F2F002">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>Ochrona_przed_zimnem</headerAlias>
+<reference>false</reference>
+<referencedColumn>E01C34B3-D059-3390-A0BA-6DCC9C8197B1</referencedColumn>
+<table>CA9C6197-F332-13AD-1BF3-9C8E8BDF535C</table>
+<viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
+</viewElement>
+</viewElements>
+</TableView>

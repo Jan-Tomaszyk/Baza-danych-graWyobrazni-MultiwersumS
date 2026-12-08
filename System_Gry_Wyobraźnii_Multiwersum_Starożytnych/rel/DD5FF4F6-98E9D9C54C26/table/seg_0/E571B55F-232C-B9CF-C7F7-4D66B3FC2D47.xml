@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E571B55F-232C-B9CF-C7F7-4D66B3FC2D47" name="zna">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
@@ -8,12 +9,14 @@
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
 <Column name="Techniki_Nazwa" id="6CCE3394-8338-6B49-F2EA-482FCA321C4D">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -21,14 +24,18 @@
 <colAssociation fkAssociation="BEF97323-B21B-D525-AF6F-BAD85A57A59E" referredColumn="80C14932-0C15-9E4F-148A-78528AF52D6D"/>
 </associations>
 </Column>
-<Column name="poziom_umiejętności" id="844FA195-0F4D-BBD4-7676-AAA5D5877E63">
+<Column name="Poziom_umiejetnosci" id="844FA195-0F4D-BBD4-7676-AAA5D5877E63">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>0992D21B-9B52-DF26-5200-D6C02B4F6300</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Naturalne_Poziom_umiejetnosci_Zna</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="Poziom_umiejetnosci&gt;=0"/>
+</checkConstraint>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <isRelationshipColumn>true</isRelationshipColumn>
@@ -59,6 +66,7 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="6CCE3394-8338-6B49-F2EA-482FCA321C4D"/>
+<colUsage columnID="4C45B8EF-A4C6-CF6E-F28D-00BB47441E2A"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="6A85F610-2D87-9041-8494-BA9AC19EAEAE" name="zna_Techniki_FK">

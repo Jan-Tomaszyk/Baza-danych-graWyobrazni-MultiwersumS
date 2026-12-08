@@ -1,0 +1,153 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Klasy_Przeciwników" directorySegmentName="seg_0" id="3FB85D82-3D23-A80B-AA18-23510175A010">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Inteligencja_poziom_1" id="0393AD75-88C9-12B8-933E-AB57AB4239A3">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Charyzma_poziom_1" id="0F47A84A-28B1-7B34-35DC-529E5972AE2D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Siła_poziom_1" id="14E39E7B-7F2A-89AD-1AEF-B672618DD64C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Siła_na_awans" id="1C31AE53-8CC0-063E-6C16-B4DDC8B6F499">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wytrzymałość_poziom_1" id="1D4A2617-E795-2638-5B37-6AF077ED3B96">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Kondycja_na_awans" id="1D8738BF-2DDC-2444-D465-301E141C0E0F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pobożność_poziom_1" id="1FEDC469-5505-CA64-946B-8B3CF3AF19EA">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zręczność_na_awans" id="3B999F94-3AF1-3C30-68F9-6BF561F10677">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Inteligencja_na_awans" id="3C528BBF-10CC-CE2E-4721-0DDB0105DC16">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Rasy_Nazwa" id="5568C81A-6DD8-484C-C83C-CE4459F36B15">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Mądrość_poziom_1" id="6BD5F9D3-1289-89A4-1493-DC0CB9F84CA0">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Maksymalny_poziom" id="6D08E295-A939-CC24-964A-E7256B37F928">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nazwa" id="6F58E1E6-1AC4-06F9-2C0A-F413F3C35CF5">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zwinność_poziom_1" id="76AAFA80-751B-3836-D43E-3D8D00EAE572">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wytrzymałość_na_awans" id="8DE2BDD7-7A80-5295-DC93-C2E3E078776D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Opis" id="941A8E53-4F6B-CB99-BF96-F48DDE6A4D81">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Kondycja_poziom_1" id="983990A4-0888-74C9-D57A-DF666D4B18BF">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wola_poziom_1" id="9F2DAC18-0DD9-78D5-678E-7C35E2A26846">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Pobożność_na_awans" id="C64230E7-3EFA-6128-7CF2-1A3B12131793">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zwinność_na_awans" id="CEEA7E48-4F4C-BD58-093E-79176743807D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Mądrość_na_awans" id="D8C5093B-0F51-2F04-108B-4FCCF6B680E8">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Zręczność_poziom_1" id="E4C61C86-9B67-AD07-25E3-A8149A7A8E35">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Minimalny_poziom" id="ED559C34-8EE9-6CA8-D7E3-65FEA66CD7E1">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Charyzma_na_awans" id="EF903D0D-763A-EC73-6C16-635703B1E85A">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wola_na_awans" id="F353FC73-C009-C0C5-15DE-860829F8371E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Klasy_Przeciwników_Rasy_FK" id="E56CEF4E-C33E-5289-0600-9404EAD6DBD7">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Klasy_Przeciwników_PK" id="5D9A1358-E416-5424-A286-FE483A5D5A1C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

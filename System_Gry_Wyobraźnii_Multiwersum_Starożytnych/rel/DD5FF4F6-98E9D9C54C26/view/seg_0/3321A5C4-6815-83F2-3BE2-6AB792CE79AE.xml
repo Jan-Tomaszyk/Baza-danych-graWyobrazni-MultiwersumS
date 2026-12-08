@@ -1,0 +1,230 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="3321A5C4-6815-83F2-3BE2-6AB792CE79AE" name="Cechy_Rasowe">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>F0D6C10F-AA4A-776E-756F-EF5A9AFB00FB</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[WITH r AS (
+    SELECT 
+        Nazwa,
+        MAGICZNOŚĆ,
+        Mądrość_OCENA,
+        Inteligencja_OCENA,
+        Wola_OCENA,
+        Pobożność_OCENA,
+        Charyzma_OCENA,
+        Wytrzymałość_OCENA,
+        Siła_OCENA,
+        Zręczność_OCENA,
+        Zwinność_OCENA,
+        Kondycja_OCENA,
+        wiek_starości,
+        CASE
+            WHEN Rozumność THEN 10
+            WHEN Rozumność IS NULL THEN 5
+            ELSE 0 END
+        AS premia
+    FROM Rasy
+)
+SELECT 
+    Nazwa,
+    1+Mądrość_OCENA + MAGICZNOŚĆ + premia       AS Mądrość,
+    1+Inteligencja_OCENA + MAGICZNOŚĆ + premia  AS Inteligencja,
+    1+Wola_OCENA + premia                       AS Wola,
+    1+Pobożność_OCENA + premia                  AS Pobożność,
+    1+Charyzma_OCENA + premia                   AS Charyzma,
+    1+Wytrzymałość_OCENA                        AS Wytrzymałość,
+    1+Siła_OCENA                                AS Siła,
+    1+Zręczność_OCENA                           AS Zręczność,
+    1+Zwinność_OCENA                            AS Zwinność,
+    1+Kondycja_OCENA                            AS Kondycja,
+    wiek_starości
+FROM r]]></userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwa" id="2BF93F19-D48C-AB4C-5F74-59B0B9922FE4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Nazwa</headerAlias>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Mądrość" id="3DEA3A5E-4C72-0C32-AE72-71623B2A8A30">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Mądrość</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Mądrość</headerAlias>
+<expression>1+Mądrość_OCENA+MAGICZNOŚĆ+premia</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Inteligencja" id="AFBDF7EF-68F7-2B85-EDBD-0C485803A6F5">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Inteligencja</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Inteligencja</headerAlias>
+<expression>1+Inteligencja_OCENA+MAGICZNOŚĆ+premia</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wola" id="EC9D8DFC-1076-F0F2-9456-A793A61D22B0">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wola</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wola</headerAlias>
+<expression>1+Wola_OCENA+premia</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pobożność" id="EE434AC5-E09C-9A6D-66FE-4C946E54784F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Pobożność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Pobożność</headerAlias>
+<expression>1+Pobożność_OCENA+premia</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Charyzma" id="115463CE-2AF3-5DDC-18B5-42F7E02B19B1">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Charyzma</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Charyzma</headerAlias>
+<expression>1+Charyzma_OCENA+premia</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wytrzymałość" id="F0BE5259-650A-47A9-ED21-0B1B163C8685">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wytrzymałość</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wytrzymałość</headerAlias>
+<expression>1+Wytrzymałość_OCENA</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Siła" id="389603C4-E7C6-99DF-1E71-094F75EB3C46">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Siła</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Siła</headerAlias>
+<expression>1+Siła_OCENA</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zręczność" id="2BB4DD21-69D0-686A-55CC-E19CFBC459E0">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zręczność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zręczność</headerAlias>
+<expression>1+Zręczność_OCENA</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zwinność" id="D9046135-5557-262A-98C0-C3FBC19D3AD6">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zwinność</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zwinność</headerAlias>
+<expression>1+Zwinność_OCENA</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Kondycja" id="C3D02829-FB64-FA5C-44E9-9C208AB392C4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Kondycja</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Kondycja</headerAlias>
+<expression>1+Kondycja_OCENA</expression>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="wiek_starości" id="AA602F21-B53B-9719-0C9F-3E3D05E8FCD2">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>wiek_starości</headerAlias>
+<reference>false</reference>
+<viewID>3321A5C4-6815-83F2-3BE2-6AB792CE79AE</viewID>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CA9C6197-F332-13AD-1BF3-9C8E8BDF535C">
+<container>true</container>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="325A9BF5-C41F-646F-6781-400B5F1A8294">
+<columnName>Rozumność</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9772F3B1-0C10-6A11-B146-B5AE22A55E46">
+<columnName>Inteligencja_OCENA</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2A768670-9FA0-1278-2C50-980D2DF50772">
+<columnName>Charyzma_OCENA</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C81E249C-01DD-7491-F7D8-01C5AD7B63F3">
+<columnName>Kondycja_OCENA</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8C61CAD6-6C99-9D2C-3A6E-B7E327F45C97">
+<columnName>Wola_OCENA</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0">
+<columnName>Nazwa</columnName>
+<tableName>Rasy</tableName>
+</UsedObject>
+</usedObjects>
+</TableView>

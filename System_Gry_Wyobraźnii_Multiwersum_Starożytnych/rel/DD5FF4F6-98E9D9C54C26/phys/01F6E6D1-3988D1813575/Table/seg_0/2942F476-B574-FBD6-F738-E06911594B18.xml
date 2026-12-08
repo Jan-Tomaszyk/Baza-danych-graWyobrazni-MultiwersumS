@@ -1,0 +1,153 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="Techniki" directorySegmentName="seg_0" id="2942F476-B574-FBD6-F738-E06911594B18">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="Wymaga_nauczyciela?" id="0F855A31-9A5D-C712-3E15-2A89A052FE1C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymagania_specjalne" id="12F18D4F-CB76-3FC2-E8D3-2597E33119D4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Modyfikatory_kosztu_w_energii" id="38BB4D6A-4F43-E8B0-24C8-6F1E79B9D2E7">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_nauki_z_ksiegii" id="47436733-A588-6F5F-9879-3F5A69E159AA">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_dodatkowego_treningu" id="4F98661C-FABC-2326-2C23-D67FE25D244D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Minimalny_poziom_nauki" id="6D01042C-2ECE-9A81-DE24-FFACFAC20CED">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Test_na_zniszczenie" id="6D075985-1CF8-AD7A-6926-49E3C605B9BE">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_dodatkowego_treningu?" id="705575BE-E61E-E032-B5B0-8F03E9ACAA26">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Nazwa" id="80C14932-0C15-9E4F-148A-78528AF52D6D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Efekt" id="86DDA236-7780-351F-9782-1419018BAD29">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Bronie_Nazwa" id="88617F49-6D0C-2C81-B43C-2E3B9DBA4A5E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Księgi_do_nauki" id="8BECC5A7-5CAB-E0EB-9F4A-029F9D5B4A6C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Stopien_zaawansowania" id="95AA8BD7-4043-376C-9FBE-C0945A073D5F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Bazowy_koszt_w_energii" id="9F09F1AB-3A0C-96DB-A2B6-477430B9681A">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Test_trafienia" id="B577A952-B01C-951E-8EBD-2F2E3210745F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_nauczyciela" id="C0FE17EE-74DF-D5B2-343D-C2A2483A0246">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Bazowy_koszt_w_manie" id="C2108D47-7112-B335-DD89-25648B4EAE3C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Typ" id="CAF19C77-D723-9D12-B96F-03E27DE2CDA1">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Modyfikatory_kosztu_w_manie" id="D87C9B46-6313-E5EE-E8EA-0779BC97763D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_nauki_z_księgii" id="E4D4EA3E-C2D4-0006-B1D6-0F44E9FA8A84">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Test_sukcesu" id="ED875F09-0474-E343-5FB5-E1DB5D39C154">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Wymaga_nauki_z_księgii?" id="F40B9DE7-607E-53FB-FD4A-09C399E1994A">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Umiejetnosci_Nazwa" id="F4C57877-A6B6-9C9D-FE9F-6B689FB4BB4F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="Stopień_zaawansowania" id="FD9F8876-EDDE-8EF5-F203-8F30F971ED55">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Techniki_Bronie_FK" id="01007B5D-A208-E457-F8F5-8CB352A70D74">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="Techniki_Umiejetnosci_FK" id="F26F0A7E-8939-E808-2AF7-26CD04527D19">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="Techniki_PK" id="04A5C57C-60D3-669B-B6DE-1E283C3FA3AA">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:50 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

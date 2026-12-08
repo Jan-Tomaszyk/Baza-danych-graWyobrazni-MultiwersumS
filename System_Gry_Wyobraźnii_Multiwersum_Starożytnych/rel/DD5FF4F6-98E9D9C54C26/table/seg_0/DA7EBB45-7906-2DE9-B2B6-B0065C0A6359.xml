@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DA7EBB45-7906-2DE9-B2B6-B0065C0A6359" name="Umiejetnosci_uczone_z_ksiag">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>E21C7966-39C1-E715-E14F-450F4823C633</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Umiejetnosci_Nazwa" id="B2554999-973D-8B37-5B3C-C718449B7036">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>88D38017-B1B7-B591-C3F4-12784EA762E0</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A0AB8827-B3EE-B537-F78E-0C6D89DBD3F9" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+</associations>
+</Column>
+<Column name="Ksiegi_i_Pisma_Przed_Nazwa" id="53FF84C2-64C7-2EFD-F983-BEDB5F9276DD">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>0C03090C-68E3-C6A9-0DD0-83576805DD3D</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="970FB9B2-EFC9-8058-0161-BA69D6061F2C" referredColumn="27907D14-DABB-CE1B-B1EA-544874FFA22D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="15E9CDB1-918A-43CC-C542-E8E7E17AC3C8" name="Umiejetnosci_uczone_z_ksiag_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>7A4ED132-F994-2C4B-D7BE-19428BC605BB</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2554999-973D-8B37-5B3C-C718449B7036"/>
+<colUsage columnID="53FF84C2-64C7-2EFD-F983-BEDB5F9276DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9C62201C-3D1D-D8F6-6AE8-4146FA9AA488" name="Umiejetnosci_uczone_z_ksiag_Ksiegi_i_Pisma_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="53FF84C2-64C7-2EFD-F983-BEDB5F9276DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="19DA961A-FBFD-10CD-A4C9-F5B14D1E4508" name="Umiejetnosci_uczone_z_ksiag_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B2554999-973D-8B37-5B3C-C718449B7036"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

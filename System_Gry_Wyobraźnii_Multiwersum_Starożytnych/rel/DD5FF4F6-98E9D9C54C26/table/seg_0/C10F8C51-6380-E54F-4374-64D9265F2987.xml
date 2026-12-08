@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C10F8C51-6380-E54F-4374-64D9265F2987" name="Przeciwnicy_znaja">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>C008AFBA-FC70-3C87-B8DF-3778F20E4940</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Klasy_Przeciwnikow_Nazwa" id="8CBF2430-BD0B-75A2-95DC-F50D597F4994">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>0CF4E24F-615B-403E-0A6C-D88F973A0961</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="37635384-AE5A-12A6-7657-A12CCB0CC66A" referredColumn="CC74757B-629D-CBDE-ACEF-E4E7EE859FA4"/>
+</associations>
+</Column>
+<Column name="Techniki_Nazwa" id="60317D29-A266-D9CB-E80C-EE5792D0F88B">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>B3206992-0D99-94E2-6DC4-4191E4646ECF</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2695F3F6-C547-017D-FB88-CBA8E5B1862A" referredColumn="80C14932-0C15-9E4F-148A-78528AF52D6D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B20EF3EE-752A-D241-BC11-9673447CC935" name="Przeciwnicy_znaja_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>C30F8C8E-1AA6-740A-EE61-2BC4C12F7622</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8CBF2430-BD0B-75A2-95DC-F50D597F4994"/>
+<colUsage columnID="60317D29-A266-D9CB-E80C-EE5792D0F88B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="65E8818B-5E59-2D53-0EFA-7ACC2E6B5CB0" name="Przeciwnicy_znaja_Klasy_Przeciwnikow_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8CBF2430-BD0B-75A2-95DC-F50D597F4994"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BC6A61AC-DD8A-6A5C-AB48-A3ED20417F18" name="Przeciwnicy_znaja_Techniki_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>7DFCD5F3-1196-D0D8-8773-8A7B70F3B65A</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="60317D29-A266-D9CB-E80C-EE5792D0F88B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

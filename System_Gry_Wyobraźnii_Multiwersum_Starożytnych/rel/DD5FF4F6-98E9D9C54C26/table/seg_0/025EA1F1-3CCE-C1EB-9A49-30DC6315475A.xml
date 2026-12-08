@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="025EA1F1-3CCE-C1EB-9A49-30DC6315475A" name="Klasy">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>3BB56E46-F76F-6DBB-0D72-0D665544288A</generatorID>
@@ -10,47 +11,94 @@
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
 <Column name="Nazwa" id="920B7A1B-406E-00E0-160C-5F32479DF730">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>F10F2E4B-F463-52B2-7652-9A4F806271D6</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Premiowana_cecha_pierwsza" id="979C1F06-0424-8921-7350-F97B359D3AC3">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>31A9299B-E84C-3337-7458-E72E1D9B8C46</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Lista_Cech_premCecha1</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<listOfValues>
+<valueDef value="Charyzma" description=""/>
+<valueDef value="Inteligencja" description=""/>
+<valueDef value="Kondycja" description=""/>
+<valueDef value="Madrosc" description=""/>
+<valueDef value="Poboznosc" description=""/>
+<valueDef value="Sila" description=""/>
+<valueDef value="Wola" description=""/>
+<valueDef value="Wytrzymalosc" description=""/>
+<valueDef value="Zrecznosc" description=""/>
+<valueDef value="Zwinnosc" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Premiowana_cecha_druga" id="FE361BA4-D4C4-A764-816E-1C7A0D476796">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>A09B9209-4A6D-D7D5-E8C2-BB21D05D18FE</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Lista_Cech_premCecha2</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<listOfValues>
+<valueDef value="Charyzma" description=""/>
+<valueDef value="Inteligencja" description=""/>
+<valueDef value="Kondycja" description=""/>
+<valueDef value="Madrosc" description=""/>
+<valueDef value="Poboznosc" description=""/>
+<valueDef value="Sila" description=""/>
+<valueDef value="Wola" description=""/>
+<valueDef value="Wytrzymalosc" description=""/>
+<valueDef value="Zrecznosc" description=""/>
+<valueDef value="Zwinnosc" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Premiowana_cecha_trzecia" id="D0B5EC4C-06A9-594B-3952-8A3F2B7F8E64">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>BD678C24-6521-01AF-D9BC-4BB3A4EFE55C</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Lista_Cech_premCecha3</constraintName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<listOfValues>
+<valueDef value="Charyzma" description=""/>
+<valueDef value="Inteligencja" description=""/>
+<valueDef value="Kondycja" description=""/>
+<valueDef value="Madrosc" description=""/>
+<valueDef value="Poboznosc" description=""/>
+<valueDef value="Sila" description=""/>
+<valueDef value="Wola" description=""/>
+<valueDef value="Wytrzymalosc" description=""/>
+<valueDef value="Zrecznosc" description=""/>
+<valueDef value="Zwinnosc" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>

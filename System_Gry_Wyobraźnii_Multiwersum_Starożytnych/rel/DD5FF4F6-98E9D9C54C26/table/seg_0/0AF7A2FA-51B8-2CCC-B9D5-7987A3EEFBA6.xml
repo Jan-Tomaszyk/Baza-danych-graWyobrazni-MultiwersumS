@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0AF7A2FA-51B8-2CCC-B9D5-7987A3EEFBA6" name="Umiejetnosci_przeciwnikow">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>1A246C9C-7DA8-5F01-F885-764BC3DB29AE</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Klasy_Przeciwnikow_Nazwa" id="99E6D529-78D8-6970-6789-CAD060723418">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>FC535075-76E5-4633-4B39-5869307ADD8A</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9AC2B46A-531F-3FDF-912B-963897EDCD5B" referredColumn="CC74757B-629D-CBDE-ACEF-E4E7EE859FA4"/>
+</associations>
+</Column>
+<Column name="Umiejetnosci_Nazwa" id="DC4E413F-692E-29CC-5A78-1EF1F7D35255">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>DA88ECBA-CD78-98BB-6ACE-B2CB62643707</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AA0C50B7-67EB-2546-F14F-0E7EB7407A3D" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EA33F376-044A-57CE-F42D-42F3F20C4816" name="Umiejetnosci_przeciwnikow_PK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>845C5471-4F45-118F-9051-4FD7DC579272</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="99E6D529-78D8-6970-6789-CAD060723418"/>
+<colUsage columnID="DC4E413F-692E-29CC-5A78-1EF1F7D35255"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="476C1F6E-A1E9-90D2-EAFC-4359D6A064D0" name="Umiejetnosci_przeciwnikow_Klasy_Przeciwnikow_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="99E6D529-78D8-6970-6789-CAD060723418"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C3D0DD92-4DCA-5AC7-E27D-C9C961C84AC8" name="Umiejetnosci_przeciwnikow_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC4E413F-692E-29CC-5A78-1EF1F7D35255"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

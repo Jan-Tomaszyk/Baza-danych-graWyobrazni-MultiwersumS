@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="513C3347-9672-72CE-BC4A-30EEE1ECB113" containerWithKeyObject="E88120D6-B7D1-0460-FBD2-A141AC2568CF" localFKIndex="689AB907-28A7-CC40-241D-9A305AEEACFB" name="Egzemplarze_przedmiotow_Postacie_FK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<generatorID>A6417DC0-CB09-A72C-AD74-DD1561F2ED73</generatorID>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>844AF5E2-1C05-5929-F73E-1D6B43A57D1B</importedID>
+<referredTableLongName>Postacie</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</referredTableID>
+<keyObject>23A4E8C3-4B7B-81AB-5A8D-144FB1632608</keyObject>
+<referredKeyID>23A4E8C3-4B7B-81AB-5A8D-144FB1632608</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Id_postaci</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

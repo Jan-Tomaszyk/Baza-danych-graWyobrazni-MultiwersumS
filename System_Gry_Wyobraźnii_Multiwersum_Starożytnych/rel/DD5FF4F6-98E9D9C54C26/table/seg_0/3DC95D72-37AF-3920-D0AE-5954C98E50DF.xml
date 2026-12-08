@@ -1,5 +1,6 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3DC95D72-37AF-3920-D0AE-5954C98E50DF" name="Sesja">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>9BB19572-C1BF-9B3E-1369-7A0F935214C8</generatorID>
@@ -31,7 +32,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_początku" id="791D8E30-6763-3FFD-7FE8-51BDA5D668A3">
+<Column name="Data_poczatku" id="791D8E30-6763-3FFD-7FE8-51BDA5D668A3">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>A54F8D64-7D42-C0FD-9804-4A83A831188C</generatorID>
@@ -43,7 +44,7 @@
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Data_końca" id="5572778C-CE7B-4DD1-F754-BD359AE60E0B">
+<Column name="Data_konca" id="5572778C-CE7B-4DD1-F754-BD359AE60E0B">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>1018E0BB-BAB2-3925-897F-FD9C76FA1F64</generatorID>
@@ -65,22 +66,26 @@
 <use>1</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="3FFAC5CE-7786-888C-1207-9DC46C468E6D" referredColumn="FB5BA657-F422-F4FB-5771-128AB85408EE"/>
 </associations>
 </Column>
-<Column name="liczbaZdarzeń" id="45CF450F-3133-DD31-8743-C8352C4BE7F5">
+<Column name="LiczbaZdarzen" id="45CF450F-3133-DD31-8743-C8352C4BE7F5">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>620D735D-CA84-4ADD-C0D1-BFA064352A06</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Naturalne_LiczbaZdarzen_Sesja</constraintName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Oracle Database 21c" definition="LiczbaZdarzen&gt;=0"/>
+</checkConstraint>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
