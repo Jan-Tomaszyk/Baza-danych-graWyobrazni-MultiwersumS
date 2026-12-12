@@ -8,6 +8,39 @@
 -- 1. TABELE, KLUCZE GLOWNE I INDEKSY UNIKALNE
 -- ==========================================
 
+-- 1.1. Systemu gry wyobrazni
+
+CREATE TABLE Rasy
+(
+    Nazwa                        VARCHAR2(255)  NOT NULL,
+    Rozumnosc                    BOOLEAN        NOT NULL,
+    Sila_OCENA                   INTEGER        NOT NULL,
+    Wytrzymalosc_OCENA           INTEGER        NOT NULL,
+    Kondycja_OCENA               INTEGER        NOT NULL,
+    Zrecznosc_OCENA              INTEGER        NOT NULL,
+    Zwinnosc_OCENA               INTEGER        NOT NULL,
+    MAGICZNOSC                   INTEGER        NOT NULL,
+    Madrosc_OCENA                INTEGER        NOT NULL,
+    Inteligencja_OCENA           INTEGER        NOT NULL,
+    Charyzma_OCENA               INTEGER        NOT NULL,
+    Poboznosc_OCENA              INTEGER        NOT NULL,
+    Wola_OCENA                   INTEGER        NOT NULL,
+    Pancerz_Ogolny               INTEGER        DEFAULT 0  NOT NULL,
+    Pancerz_miekki               INTEGER        DEFAULT 0  NOT NULL,
+    Pancerz_twardy               INTEGER        DEFAULT 0  NOT NULL,
+    Ochrona_przed_zimnem         INTEGER        DEFAULT 0  NOT NULL,
+    Wiek_starosci                INTEGER        NOT NULL,
+    Srednia_dlugosc_zycia        INTEGER,
+    Typ_przejecia                VARCHAR2(255),
+    Zdolnosci_rasowe             CLOB,
+    Wystepowanie_i_powszechnosc  CLOB,
+    Biologia                     CLOB
+);
+
+ALTER TABLE Rasy
+    ADD CONSTRAINT Rasy_PK PRIMARY KEY (Nazwa);
+
+
 CREATE TABLE Bronie
 (
     Przed_Nazwa                  VARCHAR2(255)  NOT NULL,
@@ -35,40 +68,6 @@ CREATE TABLE Bronie
 ALTER TABLE Bronie
     ADD CONSTRAINT Bronie_PK PRIMARY KEY (Przed_Nazwa);
 
-CREATE TABLE Egzemplarze_przedmiotow
-(
-    ID_przedmiotu           INTEGER        NOT NULL,
-    Jest_noszony            BOOLEAN        DEFAULT FALSE  NOT NULL,
-    Stan                    VARCHAR2(255),
-    Przedmioty_Przed_Nazwa  VARCHAR2(255)  NOT NULL,
-    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci     INTEGER
-);
-
-ALTER TABLE Egzemplarze_przedmiotow
-    ADD CONSTRAINT Egzemplarze_przedmiotow_PK PRIMARY KEY (ID_przedmiotu, Przedmioty_Przed_Nazwa);
-
-CREATE TABLE Gracz
-(
-    Nick  VARCHAR2(255)  NOT NULL
-);
-
-ALTER TABLE Gracz
-    ADD CONSTRAINT Gracz_PK PRIMARY KEY (Nick);
-
-CREATE TABLE Kampania
-(
-    Nazwa             VARCHAR2(255)  NOT NULL,
-    Data_poczatku     VARCHAR2(255)  NOT NULL,
-    Data_obecna       VARCHAR2(255)  NOT NULL,
-    Data_konca        VARCHAR2(255),
-    Data_rozpoczecia  DATE,
-    Data_zakonczenia  DATE
-);
-
-ALTER TABLE Kampania
-    ADD CONSTRAINT Kampania_PK PRIMARY KEY (Nazwa);
-
 CREATE TABLE Kategoria_techniki
 (
     Nazwa  VARCHAR2(255)  NOT NULL,
@@ -86,19 +85,6 @@ CREATE TABLE Kategorie_Technik
 
 ALTER TABLE Kategorie_Technik
     ADD CONSTRAINT Kategorie_Technik_PK PRIMARY KEY (Kategoria_techniki_Nazwa, Techniki_Nazwa);
-
-CREATE TABLE Klasa_postaci
-(
-    Ilosc_punktow_klasowych         INTEGER        NOT NULL,
-    Ilosc_punktow_klasowych_z_cech  INTEGER        NOT NULL,
-    Aktywna                         BOOLEAN        NOT NULL,
-    Klasy_Nazwa                     VARCHAR2(255)  NOT NULL,
-    Rangi_klasowe_Nazwa             VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci             INTEGER        NOT NULL
-);
-
-ALTER TABLE Klasa_postaci
-    ADD CONSTRAINT Klasa_postaci_PK PRIMARY KEY (Postacie_Id_postaci, Klasy_Nazwa);
 
 CREATE TABLE Klasy
 (
@@ -137,7 +123,7 @@ CREATE TABLE Klasy_Przeciwnikow
     Poboznosc_na_awans     INTEGER        NOT NULL,
     Wola_na_awans          INTEGER        NOT NULL,
     Opis                   CLOB,
-    Rasy_Nazwa             VARCHAR2(256)  NOT NULL
+    Rasy_Nazwa             VARCHAR2(255)  NOT NULL
 );
 
 ALTER TABLE Klasy_Przeciwnikow
@@ -151,26 +137,16 @@ CREATE TABLE Ksiegi_i_Pisma
 ALTER TABLE Ksiegi_i_Pisma
     ADD CONSTRAINT Ksiegi_i_Pisma_PK PRIMARY KEY (Przed_Nazwa);
 
-CREATE TABLE Obecnosc
-(
-    Gracz_obecny          BOOLEAN,
-    Sesja_Kampania_Nazwa  VARCHAR2(255)  NOT NULL,
-    Sesja_Nazwa           VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci   INTEGER        NOT NULL
-);
-
-ALTER TABLE Obecnosc
-    ADD CONSTRAINT Obecnosc_PK PRIMARY KEY (Sesja_Kampania_Nazwa, Sesja_Nazwa, Postacie_Id_postaci);
-
-CREATE TABLE Opanowane
+CREATE TABLE Podleglosc
 (
     Umiejetnosci_Nazwa   VARCHAR2(255)  NOT NULL,
-    Poziom               INTEGER        NOT NULL,
-    Postacie_Id_postaci  INTEGER        NOT NULL
+    Umiejetnosci_Nazwa1  VARCHAR2(255)  NOT NULL,
+    Minimalny_poziom     INTEGER        DEFAULT 0  NOT NULL
 );
 
-ALTER TABLE Opanowane
-    ADD CONSTRAINT Opanowane_PK PRIMARY KEY (Postacie_Id_postaci, Umiejetnosci_Nazwa);
+ALTER TABLE Podleglosc
+    ADD CONSTRAINT Podleglosc_PK PRIMARY KEY (Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1);
+
 
 CREATE TABLE Pancerze_i_stroje
 (
@@ -195,73 +171,6 @@ CREATE TABLE Pancerze_i_stroje
 
 ALTER TABLE Pancerze_i_stroje
     ADD CONSTRAINT Pancerze_i_stroje_PK PRIMARY KEY (Przed_Nazwa);
-
-CREATE TABLE Pieniadze
-(
-    Ilosc                INTEGER        NOT NULL,
-    Waluta_Nazwa         VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci  INTEGER        NOT NULL
-);
-
-ALTER TABLE Pieniadze
-    ADD CONSTRAINT Pieniadze_PK PRIMARY KEY (Postacie_Id_postaci, Waluta_Nazwa);
-
-CREATE TABLE Podleglosc
-(
-    Umiejetnosci_Nazwa   VARCHAR2(255)  NOT NULL,
-    Umiejetnosci_Nazwa1  VARCHAR2(255)  NOT NULL,
-    Minimalny_poziom     INTEGER        DEFAULT 0  NOT NULL
-);
-
-ALTER TABLE Podleglosc
-    ADD CONSTRAINT Podleglosc_PK PRIMARY KEY (Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1);
-
-CREATE TABLE Postacie
-(
-    Id_postaci              INTEGER        NOT NULL,
-    Imie                    VARCHAR2(255)  NOT NULL,
-    Nazwisko                VARCHAR2(255)  NOT NULL,
-    Poziom                  INTEGER        NOT NULL,
-    PD                      INTEGER        DEFAULT 0  NOT NULL,
-    Wiek                    INTEGER        NOT NULL,
-    Rok_urodzenia           INTEGER,
-    Sila_poziom_1           INTEGER        NOT NULL,
-    Wytrzymalosc_poziom_1   INTEGER        NOT NULL,
-    Kondycja_poziom_1       INTEGER        NOT NULL,
-    Zrecznosc_poziom_1      INTEGER        NOT NULL,
-    Zwinnosc_poziom_1       INTEGER        NOT NULL,
-    Madrosc_poziom_1        INTEGER        NOT NULL,
-    Inteligencja_poziom_1   INTEGER        NOT NULL,
-    Charyzma_poziom_1       INTEGER        NOT NULL,
-    Poboznosc_poziom_1      INTEGER        NOT NULL,
-    Wola_poziom_1           INTEGER        NOT NULL,
-    Sila_z_awansow          INTEGER        DEFAULT 0  NOT NULL,
-    Wytrzymalosc_z_awansow  INTEGER        DEFAULT 0  NOT NULL,
-    Kondycja_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
-    Zrecznosc_z_awansow     INTEGER        DEFAULT 0  NOT NULL,
-    Zwinnosc_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
-    Madrosc_z_awansow       INTEGER        DEFAULT 0  NOT NULL,
-    Inteligencja_z_awansow  INTEGER        DEFAULT 0  NOT NULL,
-    Charyzma_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
-    Poboznosc_z_awansow     INTEGER        DEFAULT 0  NOT NULL,
-    Wola_z_awansow          INTEGER        DEFAULT 0  NOT NULL,
-    Sila_klasowa            INTEGER        DEFAULT 0  NOT NULL,
-    Wytrzymalosc_klasowa    INTEGER        DEFAULT 0  NOT NULL,
-    Kondycja_klasowa        INTEGER        DEFAULT 0  NOT NULL,
-    Zrecznosc_klasowa       INTEGER        DEFAULT 0  NOT NULL,
-    Zwinnosc_klasowa        INTEGER        DEFAULT 0  NOT NULL,
-    Madrosc_klasowa         INTEGER        DEFAULT 0  NOT NULL,
-    Inteligencja_klasowa    INTEGER        DEFAULT 0  NOT NULL,
-    Charyzma_klasowa        INTEGER        DEFAULT 0  NOT NULL,
-    Poboznosc_klasowa       INTEGER        DEFAULT 0  NOT NULL,
-    Wola_klasowa            INTEGER        DEFAULT 0  NOT NULL,
-    Rasy_Nazwa              VARCHAR2(256)  NOT NULL,
-    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
-    Gracz_Nick              VARCHAR2(255)
-);
-
-ALTER TABLE Postacie
-    ADD CONSTRAINT Postacie_PK PRIMARY KEY (Id_postaci);
 
 CREATE TABLE Prowiant
 (
@@ -327,37 +236,7 @@ CREATE TABLE Rangi_klasowe
 ALTER TABLE Rangi_klasowe
     ADD CONSTRAINT Rangi_klasowe_PK PRIMARY KEY (Nazwa, Klasy_Nazwa);
 
-CREATE UNIQUE INDEX Rangi_klasowe__IDX ON Rangi_klasowe (Poprzednia_ranga, Klasy_Nazwa);
-
-CREATE TABLE Rasy
-(
-    Nazwa                        VARCHAR2(256)  NOT NULL,
-    Rozumnosc                    BOOLEAN        NOT NULL,
-    Sila_OCENA                   INTEGER        NOT NULL,
-    Wytrzymalosc_OCENA           INTEGER        NOT NULL,
-    Kondycja_OCENA               INTEGER        NOT NULL,
-    Zrecznosc_OCENA              INTEGER        NOT NULL,
-    Zwinnosc_OCENA               INTEGER        NOT NULL,
-    MAGICZNOSC                   INTEGER        NOT NULL,
-    Madrosc_OCENA                INTEGER        NOT NULL,
-    Inteligencja_OCENA           INTEGER        NOT NULL,
-    Charyzma_OCENA               INTEGER        NOT NULL,
-    Poboznosc_OCENA              INTEGER        NOT NULL,
-    Wola_OCENA                   INTEGER        NOT NULL,
-    Pancerz_Ogolny               INTEGER        DEFAULT 0  NOT NULL,
-    Pancerz_miekki               INTEGER        DEFAULT 0  NOT NULL,
-    Pancerz_twardy               INTEGER        DEFAULT 0  NOT NULL,
-    Ochrona_przed_zimnem         INTEGER        DEFAULT 0  NOT NULL,
-    Wiek_starosci                INTEGER        NOT NULL,
-    Srednia_dlugosc_zycia        INTEGER,
-    Typ_przejecia                VARCHAR2(256),
-    Zdolnosci_rasowe             CLOB,
-    Wystepowanie_i_powszechnosc  CLOB,
-    Biologia                     CLOB
-);
-
-ALTER TABLE Rasy
-    ADD CONSTRAINT Rasy_PK PRIMARY KEY (Nazwa);
+--CREATE UNIQUE INDEX Rangi_klasowe__IDX ON Rangi_klasowe (Poprzednia_ranga, Klasy_Nazwa);
 
 CREATE TABLE Roznosci
 (
@@ -366,19 +245,6 @@ CREATE TABLE Roznosci
 
 ALTER TABLE Roznosci
     ADD CONSTRAINT Roznosci_PK PRIMARY KEY (Przed_Nazwa);
-
-CREATE TABLE Sesja
-(
-    Nazwa           VARCHAR2(255)  NOT NULL,
-    Data_realna     DATE           NOT NULL,
-    Data_poczatku   VARCHAR2(255)  NOT NULL,
-    Data_konca      VARCHAR2(255),
-    Kampania_Nazwa  VARCHAR2(255)  NOT NULL,
-    LiczbaZdarzen   INTEGER
-);
-
-ALTER TABLE Sesja
-    ADD CONSTRAINT Sesja_PK PRIMARY KEY (Kampania_Nazwa, Nazwa);
 
 CREATE TABLE Techniki
 (
@@ -480,6 +346,105 @@ ALTER TABLE Waluta
 
 CREATE UNIQUE INDEX Jedna_glowna_waluta__IDX ON Waluta (CASE WHEN Glowna = TRUE THEN 1 END);
 
+
+-- 1.2. Dane kampanii
+
+CREATE TABLE Egzemplarze_przedmiotow
+(
+    ID_przedmiotu           INTEGER        NOT NULL,
+    Jest_noszony            BOOLEAN        DEFAULT FALSE  NOT NULL,
+    Stan                    VARCHAR2(255),
+    Przedmioty_Przed_Nazwa  VARCHAR2(255)  NOT NULL,
+    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci     INTEGER
+);
+
+ALTER TABLE Egzemplarze_przedmiotow
+    ADD CONSTRAINT Egzemplarze_przedmiotow_PK PRIMARY KEY (ID_przedmiotu, Przedmioty_Przed_Nazwa);
+
+CREATE TABLE Klasa_postaci
+(
+    Ilosc_punktow_klasowych         INTEGER        NOT NULL,
+    Ilosc_punktow_klasowych_z_cech  INTEGER        NOT NULL,
+    Aktywna                         BOOLEAN        NOT NULL,
+    Klasy_Nazwa                     VARCHAR2(255)  NOT NULL,
+    Rangi_klasowe_Nazwa             VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci             INTEGER        NOT NULL
+);
+
+ALTER TABLE Klasa_postaci
+    ADD CONSTRAINT Klasa_postaci_PK PRIMARY KEY (Postacie_Id_postaci, Klasy_Nazwa);
+
+
+CREATE TABLE Opanowane
+(
+    Umiejetnosci_Nazwa   VARCHAR2(255)  NOT NULL,
+    Poziom               INTEGER        NOT NULL,
+    Postacie_Id_postaci  INTEGER        NOT NULL
+);
+
+ALTER TABLE Opanowane
+    ADD CONSTRAINT Opanowane_PK PRIMARY KEY (Postacie_Id_postaci, Umiejetnosci_Nazwa);
+
+CREATE TABLE Pieniadze
+(
+    Ilosc                INTEGER        NOT NULL,
+    Waluta_Nazwa         VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci  INTEGER        NOT NULL
+);
+
+ALTER TABLE Pieniadze
+    ADD CONSTRAINT Pieniadze_PK PRIMARY KEY (Postacie_Id_postaci, Waluta_Nazwa);
+
+CREATE TABLE Postacie
+(
+    Id_postaci              INTEGER        NOT NULL,
+    Imie                    VARCHAR2(255)  NOT NULL,
+    Nazwisko                VARCHAR2(255)  NOT NULL,
+    Poziom                  INTEGER        NOT NULL,
+    PD                      INTEGER        DEFAULT 0  NOT NULL,
+    Wiek                    INTEGER        NOT NULL,
+    Rok_urodzenia           INTEGER,
+    Sila_poziom_1           INTEGER        NOT NULL,
+    Wytrzymalosc_poziom_1   INTEGER        NOT NULL,
+    Kondycja_poziom_1       INTEGER        NOT NULL,
+    Zrecznosc_poziom_1      INTEGER        NOT NULL,
+    Zwinnosc_poziom_1       INTEGER        NOT NULL,
+    Madrosc_poziom_1        INTEGER        NOT NULL,
+    Inteligencja_poziom_1   INTEGER        NOT NULL,
+    Charyzma_poziom_1       INTEGER        NOT NULL,
+    Poboznosc_poziom_1      INTEGER        NOT NULL,
+    Wola_poziom_1           INTEGER        NOT NULL,
+    Sila_z_awansow          INTEGER        DEFAULT 0  NOT NULL,
+    Wytrzymalosc_z_awansow  INTEGER        DEFAULT 0  NOT NULL,
+    Kondycja_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
+    Zrecznosc_z_awansow     INTEGER        DEFAULT 0  NOT NULL,
+    Zwinnosc_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
+    Madrosc_z_awansow       INTEGER        DEFAULT 0  NOT NULL,
+    Inteligencja_z_awansow  INTEGER        DEFAULT 0  NOT NULL,
+    Charyzma_z_awansow      INTEGER        DEFAULT 0  NOT NULL,
+    Poboznosc_z_awansow     INTEGER        DEFAULT 0  NOT NULL,
+    Wola_z_awansow          INTEGER        DEFAULT 0  NOT NULL,
+    Sila_klasowa            INTEGER        DEFAULT 0  NOT NULL,
+    Wytrzymalosc_klasowa    INTEGER        DEFAULT 0  NOT NULL,
+    Kondycja_klasowa        INTEGER        DEFAULT 0  NOT NULL,
+    Zrecznosc_klasowa       INTEGER        DEFAULT 0  NOT NULL,
+    Zwinnosc_klasowa        INTEGER        DEFAULT 0  NOT NULL,
+    Madrosc_klasowa         INTEGER        DEFAULT 0  NOT NULL,
+    Inteligencja_klasowa    INTEGER        DEFAULT 0  NOT NULL,
+    Charyzma_klasowa        INTEGER        DEFAULT 0  NOT NULL,
+    Poboznosc_klasowa       INTEGER        DEFAULT 0  NOT NULL,
+    Wola_klasowa            INTEGER        DEFAULT 0  NOT NULL,
+    Rasy_Nazwa              VARCHAR2(255)  NOT NULL,
+    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
+    Gracz_Nick              VARCHAR2(255)
+);
+
+ALTER TABLE Postacie
+    ADD CONSTRAINT Postacie_PK PRIMARY KEY (Id_postaci);
+
+
+
 CREATE TABLE Zna
 (
     Techniki_Nazwa       VARCHAR2(255)  NOT NULL,
@@ -489,6 +454,55 @@ CREATE TABLE Zna
 
 ALTER TABLE Zna
     ADD CONSTRAINT Zna_PK PRIMARY KEY (Techniki_Nazwa, Postacie_Id_postaci);
+
+
+-- 1.3. Organizacja kampanii
+
+CREATE TABLE Gracz
+(
+    Nick  VARCHAR2(255)  NOT NULL
+);
+
+ALTER TABLE Gracz
+    ADD CONSTRAINT Gracz_PK PRIMARY KEY (Nick);
+
+CREATE TABLE Kampania
+(
+    Nazwa             VARCHAR2(255)  NOT NULL,
+    Data_poczatku     VARCHAR2(255)  NOT NULL,
+    Data_obecna       VARCHAR2(255)  NOT NULL,
+    Data_konca        VARCHAR2(255),
+    Data_rozpoczecia  DATE,
+    Data_zakonczenia  DATE
+);
+
+ALTER TABLE Kampania
+    ADD CONSTRAINT Kampania_PK PRIMARY KEY (Nazwa);
+
+CREATE TABLE Obecnosc
+(
+    Gracz_obecny          BOOLEAN,
+    Sesja_Kampania_Nazwa  VARCHAR2(255)  NOT NULL,
+    Sesja_Nazwa           VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci   INTEGER        NOT NULL
+);
+
+ALTER TABLE Obecnosc
+    ADD CONSTRAINT Obecnosc_PK PRIMARY KEY (Sesja_Kampania_Nazwa, Sesja_Nazwa, Postacie_Id_postaci);
+
+
+CREATE TABLE Sesja
+(
+    Nazwa           VARCHAR2(255)  NOT NULL,
+    Data_realna     DATE           NOT NULL,
+    Data_poczatku   VARCHAR2(255)  NOT NULL,
+    Data_konca      VARCHAR2(255),
+    Kampania_Nazwa  VARCHAR2(255)  NOT NULL,
+    LiczbaZdarzen   INTEGER
+);
+
+ALTER TABLE Sesja
+    ADD CONSTRAINT Sesja_PK PRIMARY KEY (Kampania_Nazwa, Nazwa);
 
 -- ==========================================
 -- 2. KLUCZE OBCE
