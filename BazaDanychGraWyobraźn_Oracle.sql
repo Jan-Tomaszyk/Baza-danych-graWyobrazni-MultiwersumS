@@ -13,7 +13,7 @@
 CREATE TABLE Rasy
 (
     Nazwa                        VARCHAR2(255)  NOT NULL,
-    Rozumnosc                    BOOLEAN        NOT NULL,
+    Rozumnosc                    NUMBER        NOT NULL,
     Sila_OCENA                   INTEGER        NOT NULL,
     Wytrzymalosc_OCENA           INTEGER        NOT NULL,
     Kondycja_OCENA               INTEGER        NOT NULL,
@@ -46,7 +46,7 @@ CREATE TABLE Bronie
     Przed_Nazwa                  VARCHAR2(255)  NOT NULL,
     Bron_Kategoria_Obrazen       VARCHAR2(255)  NOT NULL,
     Bron_Wplywy                  CLOB,
-    Bron_Dwurecznosc             BOOLEAN        NOT NULL,
+    Bron_Dwurecznosc             NUMBER        NOT NULL,
     Bron_Minimalny_poziom_Umiej  INTEGER        NOT NULL,
     Bron_Minimalna_sila          INTEGER        NOT NULL,
     Bron_dlugosc_cm              INTEGER        NOT NULL,
@@ -89,9 +89,9 @@ ALTER TABLE Kategorie_Technik
 CREATE TABLE Klasy
 (
     Nazwa                      VARCHAR2(255)  NOT NULL,
-    Premiowana_cecha_pierwsza  VARCHAR2(255)  NOT NULL,
-    Premiowana_cecha_druga     VARCHAR2(255)  NOT NULL,
-    Premiowana_cecha_trzecia   VARCHAR2(255)
+    Premiowana_cecha_1  VARCHAR2(255)  NOT NULL,
+    Premiowana_cecha_2     VARCHAR2(255)  NOT NULL,
+    Premiowana_cecha_3   VARCHAR2(255)
 );
 
 ALTER TABLE Klasy
@@ -304,7 +304,7 @@ ALTER TABLE Test_obrazen
 CREATE TABLE Umiejetnosci
 (
     Nazwa            VARCHAR2(255)  NOT NULL,
-    Poboczna         BOOLEAN        NOT NULL,
+    Poboczna         NUMBER        NOT NULL,
     Natura           VARCHAR2(255)  NOT NULL,
     Rodzaj           VARCHAR2(255),
     Samodzielnosc    VARCHAR2(255)  NOT NULL,
@@ -337,65 +337,17 @@ ALTER TABLE Umiejetnosci_uczone_z_ksiag
 CREATE TABLE Waluta
 (
     Nazwa                         VARCHAR2(255)  NOT NULL,
-    Glowna                        BOOLEAN        DEFAULT FALSE  NOT NULL,
+    Glowna                        NUMBER        DEFAULT 0  NOT NULL,
     Przelicznik_na_glowna_walute  NUMBER(16,8)   DEFAULT 1  NOT NULL
 );
 
 ALTER TABLE Waluta
     ADD CONSTRAINT Waluta_PK PRIMARY KEY (Nazwa);
 
-CREATE UNIQUE INDEX Jedna_glowna_waluta__IDX ON Waluta (CASE WHEN Glowna = TRUE THEN 1 END);
+CREATE UNIQUE INDEX Jedna_glowna_waluta__IDX ON Waluta (CASE WHEN Glowna = 1 THEN 1 END);
 
 
 -- 1.2. Dane kampanii
-
-CREATE TABLE Egzemplarze_przedmiotow
-(
-    ID_przedmiotu           INTEGER        NOT NULL,
-    Jest_noszony            BOOLEAN        DEFAULT FALSE  NOT NULL,
-    Stan                    VARCHAR2(255),
-    Przedmioty_Przed_Nazwa  VARCHAR2(255)  NOT NULL,
-    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci     INTEGER
-);
-
-ALTER TABLE Egzemplarze_przedmiotow
-    ADD CONSTRAINT Egzemplarze_przedmiotow_PK PRIMARY KEY (ID_przedmiotu, Przedmioty_Przed_Nazwa);
-
-CREATE TABLE Klasa_postaci
-(
-    Ilosc_punktow_klasowych         INTEGER        NOT NULL,
-    Ilosc_punktow_klasowych_z_cech  INTEGER        NOT NULL,
-    Aktywna                         BOOLEAN        NOT NULL,
-    Klasy_Nazwa                     VARCHAR2(255)  NOT NULL,
-    Rangi_klasowe_Nazwa             VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci             INTEGER        NOT NULL
-);
-
-ALTER TABLE Klasa_postaci
-    ADD CONSTRAINT Klasa_postaci_PK PRIMARY KEY (Postacie_Id_postaci, Klasy_Nazwa);
-
-
-CREATE TABLE Opanowane
-(
-    Umiejetnosci_Nazwa   VARCHAR2(255)  NOT NULL,
-    Poziom               INTEGER        NOT NULL,
-    Postacie_Id_postaci  INTEGER        NOT NULL
-);
-
-ALTER TABLE Opanowane
-    ADD CONSTRAINT Opanowane_PK PRIMARY KEY (Postacie_Id_postaci, Umiejetnosci_Nazwa);
-
-CREATE TABLE Pieniadze
-(
-    Ilosc                INTEGER        NOT NULL,
-    Waluta_Nazwa         VARCHAR2(255)  NOT NULL,
-    Postacie_Id_postaci  INTEGER        NOT NULL
-);
-
-ALTER TABLE Pieniadze
-    ADD CONSTRAINT Pieniadze_PK PRIMARY KEY (Postacie_Id_postaci, Waluta_Nazwa);
-
 CREATE TABLE Postacie
 (
     Id_postaci              INTEGER        NOT NULL,
@@ -444,6 +396,54 @@ ALTER TABLE Postacie
     ADD CONSTRAINT Postacie_PK PRIMARY KEY (Id_postaci);
 
 
+CREATE TABLE Egzemplarze_przedmiotow
+(
+    ID_przedmiotu           INTEGER        NOT NULL,
+    Jest_noszony            NUMBER        DEFAULT 0  NOT NULL,
+    Stan                    VARCHAR2(255),
+    Przedmioty_Przed_Nazwa  VARCHAR2(255)  NOT NULL,
+    Kampania_Nazwa          VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci     INTEGER
+);
+
+ALTER TABLE Egzemplarze_przedmiotow
+    ADD CONSTRAINT Egzemplarze_przedmiotow_PK PRIMARY KEY (ID_przedmiotu, Przedmioty_Przed_Nazwa);
+
+CREATE TABLE Klasa_postaci
+(
+    Ilosc_punktow_klasowych         INTEGER        NOT NULL,
+    Ilosc_punktow_klasowych_z_cech  INTEGER        NOT NULL,
+    Aktywna                         NUMBER        NOT NULL,
+    Klasy_Nazwa                     VARCHAR2(255)  NOT NULL,
+    Rangi_klasowe_Nazwa             VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci             INTEGER        NOT NULL
+);
+
+ALTER TABLE Klasa_postaci
+    ADD CONSTRAINT Klasa_postaci_PK PRIMARY KEY (Postacie_Id_postaci, Klasy_Nazwa);
+
+
+CREATE TABLE Opanowane
+(
+    Umiejetnosci_Nazwa   VARCHAR2(255)  NOT NULL,
+    Poziom               INTEGER        NOT NULL,
+    Postacie_Id_postaci  INTEGER        NOT NULL
+);
+
+ALTER TABLE Opanowane
+    ADD CONSTRAINT Opanowane_PK PRIMARY KEY (Postacie_Id_postaci, Umiejetnosci_Nazwa);
+
+CREATE TABLE Pieniadze
+(
+    Ilosc                INTEGER        NOT NULL,
+    Waluta_Nazwa         VARCHAR2(255)  NOT NULL,
+    Postacie_Id_postaci  INTEGER        NOT NULL
+);
+
+ALTER TABLE Pieniadze
+    ADD CONSTRAINT Pieniadze_PK PRIMARY KEY (Postacie_Id_postaci, Waluta_Nazwa);
+
+
 
 CREATE TABLE Zna
 (
@@ -481,7 +481,7 @@ ALTER TABLE Kampania
 
 CREATE TABLE Obecnosc
 (
-    Gracz_obecny          BOOLEAN,
+    Gracz_obecny          NUMBER,
     Sesja_Kampania_Nazwa  VARCHAR2(255)  NOT NULL,
     Sesja_Nazwa           VARCHAR2(255)  NOT NULL,
     Postacie_Id_postaci   INTEGER        NOT NULL
@@ -698,6 +698,30 @@ ALTER TABLE Zna
 -- 3. OGRANICZENIA CHECK
 -- ==========================================
 
+--- symulacja boolean 
+ALTER TABLE Bronie
+   ADD CONSTRAINT Bronie_Bron_Dwurecznosc_CK
+   CHECK (Bron_Dwurecznosc IN (0,1));
+ALTER TABLE Egzemplarze_przedmiotow
+   ADD CONSTRAINT Egzemplarze_przedmiotow_Jest_noszony_CK
+   CHECK (Jest_noszony IN (0,1));
+ALTER TABLE Klasa_postaci
+   ADD CONSTRAINT Klasa_postaci_Aktywna_CK
+   CHECK (Aktywna IN (0,1));
+ALTER TABLE Rasy
+   ADD CONSTRAINT Rasy_Rozumnosc_CK
+   CHECK (Rozumnosc IN (0,1));
+ALTER TABLE Umiejetnosci
+   ADD CONSTRAINT Umiejetnosci_Poboczna_CK
+   CHECK (Poboczna IN (0,1));
+ALTER TABLE Waluta
+   ADD CONSTRAINT Waluta_Glowna_CK
+   CHECK (Glowna IN (0,1));
+ALTER TABLE Obecnosc
+   ADD CONSTRAINT Obecnosc_Gracz_obecny_CK
+   CHECK (Gracz_obecny IN (0,1));
+
+
 -- Bronie
 ALTER TABLE Bronie
     ADD CONSTRAINT Naturalne_Bron_Minimalny_poziom_Umiej
@@ -736,46 +760,46 @@ ALTER TABLE Klasa_postaci
 -- Klasy
 ALTER TABLE Klasy
     ADD CONSTRAINT Lista_Cech_premCecha1
-    CHECK (Premiowana_cecha_pierwsza IN (
-          'Sila',
-          'Wytrzymalosc',
+    CHECK (Premiowana_cecha_1 IN (
+          'Siła',
+          'Wytrzymałość',
           'Kondycja',
-          'Zrecznosc',
-          'Zwinnosc',
-          'Madrosc',
+          'Zręczność',
+          'Zwinność',
+          'Mądrość',
           'Inteligencja',
           'Charyzma',
-          'Poboznosc',
+          'Pobożność',
           'Wola'
         ));
 
 ALTER TABLE Klasy
     ADD CONSTRAINT Lista_Cech_premCecha2
-    CHECK (Premiowana_cecha_druga IN (
-          'Sila',
-          'Wytrzymalosc',
+    CHECK (Premiowana_cecha_2 IN (
+          'Siła',
+          'Wytrzymałość',
           'Kondycja',
-          'Zrecznosc',
-          'Zwinnosc',
-          'Madrosc',
+          'Zręczność',
+          'Zwinność',
+          'Mądrość',
           'Inteligencja',
           'Charyzma',
-          'Poboznosc',
+          'Pobożność',
           'Wola'
         ));
 
 ALTER TABLE Klasy
     ADD CONSTRAINT Lista_Cech_premCecha3
-    CHECK (Premiowana_cecha_trzecia IN (
-          'Sila',
-          'Wytrzymalosc',
+    CHECK (Premiowana_cecha_3 IN (
+          'Siła',
+          'Wytrzymałość',
           'Kondycja',
-          'Zrecznosc',
-          'Zwinnosc',
-          'Madrosc',
+          'Zręczność',
+          'Zwinność',
+          'Mądrość',
           'Inteligencja',
           'Charyzma',
-          'Poboznosc',
+          'Pobożność',
           'Wola'
         ));
 
@@ -1219,61 +1243,61 @@ ALTER TABLE Zna
 -- ==========================================
 -- 5. PERSPEKTYWY
 -- ==========================================
-
+-- Rasy
 CREATE OR REPLACE VIEW Cechy_Rasowe AS
 WITH r AS (
     SELECT 
         Nazwa,
-        MAGICZNOŚĆ,
-        Mądrość_OCENA,
+        MAGICZNOSC,
+        Madrosc_OCENA,
         Inteligencja_OCENA,
         Wola_OCENA,
-        Pobożność_OCENA,
+        Poboznosc_OCENA,
         Charyzma_OCENA,
-        Wytrzymałość_OCENA,
-        Siła_OCENA,
-        Zręczność_OCENA,
-        Zwinność_OCENA,
+        Wytrzymalosc_OCENA,
+        Sila_OCENA,
+        Zrecznosc_OCENA,
+        Zwinnosc_OCENA,
         Kondycja_OCENA,
-        wiek_starości,
+        Wiek_starosci,
         CASE
-            WHEN Rozumność THEN 10
-            WHEN Rozumność IS NULL THEN 5
+            WHEN Rozumnosc=1 THEN 10
+            WHEN Rozumnosc IS NULL THEN 5
             ELSE 0 END
         AS premia
     FROM Rasy
 )
 SELECT 
     Nazwa,
-    1+Mądrość_OCENA + MAGICZNOŚĆ + premia       AS Mądrość,
-    1+Inteligencja_OCENA + MAGICZNOŚĆ + premia  AS Inteligencja,
+    1+Madrosc_OCENA + MAGICZNOSC + premia       AS Madrosc,
+    1+Inteligencja_OCENA + MAGICZNOSC + premia  AS Inteligencja,
     1+Wola_OCENA + premia                       AS Wola,
-    1+Pobożność_OCENA + premia                  AS Pobożność,
+    1+Poboznosc_OCENA + premia                  AS Poboznosc,
     1+Charyzma_OCENA + premia                   AS Charyzma,
-    1+Wytrzymałość_OCENA                        AS Wytrzymałość,
-    1+Siła_OCENA                                AS Siła,
-    1+Zręczność_OCENA                           AS Zręczność,
-    1+Zwinność_OCENA                            AS Zwinność,
+    1+Wytrzymalosc_OCENA                        AS Wytrzymalosc,
+    1+Sila_OCENA                                AS Sila,
+    1+Zrecznosc_OCENA                           AS Zrecznosc,
+    1+Zwinnosc_OCENA                            AS Zwinnosc,
     1+Kondycja_OCENA                            AS Kondycja,
-    wiek_starości
+    Wiek_starosci
 FROM r;
 ---Statystyki Bazowe
 -----Życie	Mana	Energia
 CREATE OR REPLACE VIEW Statystyki_Rasowe AS
 SELECT
-    RASY.Nazwa,
-    100+Mądrość*5             AS Mana,
+    Rasy.Nazwa,
+    100+Madrosc*5             AS Mana,
     Inteligencja*2            AS Regeneracja_many,
-    50+Wytrzymałość*5         AS Życie,
+    50+Wytrzymalosc*5         AS Zycie,
     100+Kondycja*5            AS Energia,
     Kondycja/10.0             AS Regeneracja_Energii,
     Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
     --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
-    Pancerz_Ogólny,
-    Pancerz_miękki,
+    Pancerz_Ogolny,
+    Pancerz_miekki,
     Pancerz_twardy,
     Ochrona_przed_zimnem
-FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa;
+FROM Cechy_Rasowe INNER JOIN Rasy ON Cechy_Rasowe.Nazwa = Rasy.Nazwa;
 
 
 --POSTACIE I
@@ -1281,31 +1305,65 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa;
 ---Cechy Bazowe
 CREATE OR REPLACE VIEW Postacie_Cechy_Bazowe AS
 WITH r AS (
-    SELECT *,
+    SELECT 
+        ID_postaci,
+        Imie,
+        Nazwisko,
+        Sila_poziom_1,
+        Wytrzymalosc_poziom_1,
+        Kondycja_poziom_1,
+        Zrecznosc_poziom_1,
+        Zwinnosc_poziom_1,
+        Madrosc_poziom_1,
+        Inteligencja_poziom_1,
+        Charyzma_poziom_1,
+        Poboznosc_poziom_1,
+        Wola_poziom_1,
+        Sila_z_awansow,
+        Wytrzymalosc_z_awansow,
+        Kondycja_z_awansow,
+        Zrecznosc_z_awansow,
+        Zwinnosc_z_awansow,
+        Madrosc_z_awansow,
+        Inteligencja_z_awansow,
+        Charyzma_z_awansow,
+        Poboznosc_z_awansow,
+        Wola_z_awansow,
+        Rasy_Nazwa,
+        Madrosc,
+        Inteligencja,
+        Wola,
+        Poboznosc,
+        Charyzma,
+        Wytrzymalosc,
+        Sila,
+        Zrecznosc,
+        Zwinnosc,
+        Kondycja,
         CASE
-            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości>0 THEN ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/3)
-            ELSE 0--ROUND((Postacie.Wiek-Cechy_Rasowe.wiek_starości)/10)
+            WHEN Postacie.Wiek-Cechy_Rasowe.Wiek_starosci>0 THEN ROUND((Postacie.Wiek-Cechy_Rasowe.Wiek_starosci)/3)
+            ELSE 0--ROUND((Postacie.Wiek-Cechy_Rasowe.Wiek_starosci)/10)
         END AS Mod_wiekowy_starczy,
         CASE
-            WHEN Postacie.Wiek-Cechy_Rasowe.wiek_starości<0 THEN ROUND((Postacie.Wiek)/20)
+            WHEN Postacie.Wiek-Cechy_Rasowe.Wiek_starosci<0 THEN ROUND((Postacie.Wiek)/20)
             ELSE 0
-        END AS Mod_wiekowy_młodzieńczy
-    FROM Cechy_Rasowe INNER JOIN POSTACIE ON Cechy_Rasowe.Nazwa=Postacie.Rasy_Nazwa--!INDEKSUJ!
+        END AS Mod_wiekowy_mlodzienczy
+    FROM Cechy_Rasowe INNER JOIN Postacie ON Cechy_Rasowe.Nazwa=Postacie.Rasy_Nazwa--!INDEKSUJ!
 )
 SELECT 
     ID_postaci,
-    Imię,
+    Imie,
     Nazwisko,
-    Mądrość_poziom_1+Mądrość_z_awansów+Mądrość+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_młodzieńczy,0)  AS Mądrość,
-    Inteligencja_poziom_1 + Inteligencja_z_awansów + Inteligencja                                       AS Inteligencja,
-    Wola_poziom_1 + Wola_z_awansów + Wola                                                               AS Wola,
-    Pobożność_poziom_1 + Pobożność_z_awansów + Pobożność                                                AS Pobożność,
-    Charyzma_poziom_1 + Charyzma_z_awansów + Charyzma                                                   AS Charyzma,
-    Wytrzymałość_poziom_1 + Wytrzymałość_z_awansów + Wytrzymałość                                       AS Wytrzymałość,
-    Siła_poziom_1 + Siła_z_awansów + Siła                                                               AS Siła,
-    Zręczność_poziom_1 + Zręczność_z_awansów + Zręczność                                                AS Zręczność,
-    Zwinność_poziom_1 + Zwinność_z_awansów + Zwinność                                                   AS Zwinność,
-    Kondycja_poziom_1 + Kondycja_z_awansów + Kondycja - COALESCE(Mod_wiekowy_starczy,0)                 AS Kondycja,
+    Madrosc_poziom_1+Madrosc_z_awansow+Madrosc+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_mlodzienczy,0)  AS Madrosc,
+    Inteligencja_poziom_1 + Inteligencja_z_awansow + Inteligencja                                       AS Inteligencja,
+    Wola_poziom_1 + Wola_z_awansow + Wola                                                               AS Wola,
+    Poboznosc_poziom_1 + Poboznosc_z_awansow + Poboznosc                                                AS Poboznosc,
+    Charyzma_poziom_1 + Charyzma_z_awansow + Charyzma                                                   AS Charyzma,
+    Wytrzymalosc_poziom_1 + Wytrzymalosc_z_awansow + Wytrzymalosc                                       AS Wytrzymalosc,
+    Sila_poziom_1 + Sila_z_awansow + Sila                                                               AS Sila,
+    Zrecznosc_poziom_1 + Zrecznosc_z_awansow + Zrecznosc                                                AS Zrecznosc,
+    Zwinnosc_poziom_1 + Zwinnosc_z_awansow + Zwinnosc                                                   AS Zwinnosc,
+    Kondycja_poziom_1 + Kondycja_z_awansow + Kondycja - COALESCE(Mod_wiekowy_starczy,0)                 AS Kondycja,
     Rasy_Nazwa                                                                                          AS Nazwa_Rasy 
 FROM r;
 
@@ -1314,17 +1372,402 @@ FROM r;
 CREATE OR REPLACE VIEW Statystyki_Bazowe_Postaci AS
 SELECT
     ID_postaci,
-    Imię,
+    Imie,
     Nazwisko,
-    100+Mądrość*5             AS Mana,
+    100+Madrosc*5             AS Mana,
     Inteligencja*2            AS Regeneracja_many,
-    50+Wytrzymałość*5         AS Życie,
+    50+Wytrzymalosc*5         AS Zycie,
     100+Kondycja*5            AS Energia,
     Kondycja/10.0               AS Regeneracja_Energii,
     Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
     --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
-    Pancerz_Ogólny,
-    Pancerz_miękki,
+    Pancerz_Ogolny,
+    Pancerz_miekki,
     Pancerz_twardy,
     Ochrona_przed_zimnem
-FROM Postacie_Cechy_Bazowe INNER JOIN Rasy ON Postacie_Cechy_Bazowe.Nazwa_Rasy=RASY.Nazwa--?INDEKSUJ?;
+FROM Postacie_Cechy_Bazowe INNER JOIN Rasy ON Postacie_Cechy_Bazowe.Nazwa_Rasy=Rasy.Nazwa;--?INDEKSUJ?
+
+--KLASY I
+---bonusy do cech z klas postaci
+
+----widok głównie techniczny
+----widok szczegółowo pokazuje dla każdej postaci(ID) liczbę bonusowych pkt. cech jaką może mieć na poziom,
+---- z każdej z klas, które rozwija
+CREATE OR REPLACE VIEW bonusy_klasowe_na_poziom AS
+WITH bonusy_z_rang AS
+(
+    SELECT
+        (bonus_do_cech_wartosc/bonus_do_cech_co_poziomow) AS bonus_na_poziom,
+        Klasy_Nazwa,
+        Nazwa
+    FROM Rangi_klasowe
+)
+SELECT 
+    Postacie_Id_postaci,
+    klasa_postaci.Klasy_Nazwa AS Nazwa_Klasy,
+    CASE
+        WHEN 'Mądrość' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Madrosc_na_poziom,
+    CASE
+        WHEN 'Inteligencja' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Inteligencja_na_poziom,
+    CASE
+        WHEN 'Wola' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Wola_na_poziom,
+    CASE
+        WHEN 'Pobożność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Poboznosc_na_poziom,
+    CASE
+        WHEN 'Charyzma' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Charyzma_na_poziom,
+    CASE
+        WHEN 'Wytrzymałość' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Wytrzymalosc_na_poziom,
+    CASE
+        WHEN 'Siła' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Sila_na_poziom,
+    CASE
+        WHEN 'Zręczność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Zrecznosc_na_poziom,
+    CASE
+        WHEN 'Zwinność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Zwinnosc_na_poziom,
+    CASE
+        WHEN 'Kondycja' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Kondycja_na_poziom,
+    aktywna
+FROM klasa_postaci
+    INNER JOIN bonusy_z_rang 
+        ON klasa_postaci.Klasy_Nazwa = bonusy_z_rang.Klasy_Nazwa
+            AND klasa_postaci.Rangi_klasowe_Nazwa = bonusy_z_rang.Nazwa
+    INNER JOIN KLASY--Klasy_Cechy
+        ON klasa_postaci.Klasy_Nazwa=Klasy.nazwa
+--ORDER BY ID_postaci
+;
+
+----widok szczegółowo pokazuje dla każdej postaci liczbę bonusowych pkt. cech jaką może mieć z każdej z klas,
+----które rozwija
+-----zaokrąglenia następują dopiero po sumowaniu[rozważyć zmianę inner Join na left join]
+CREATE OR REPLACE VIEW bonusy_klasowe AS
+SELECT 
+    ID_postaci,
+    Imie,
+    NAZWISKO,
+    Nazwa_Klasy,
+    poziom*Madrosc_na_poziom AS Madrosc,
+    poziom*Inteligencja_na_poziom AS Inteligencja,
+    poziom*Wola_na_poziom AS Wola,
+    poziom*Poboznosc_na_poziom AS Poboznosc,
+    poziom*Charyzma_na_poziom AS Charyzma,
+    poziom*Wytrzymalosc_na_poziom AS Wytrzymalosc,
+    poziom*Sila_na_poziom AS Sila,
+    poziom*Zrecznosc_na_poziom AS Zrecznosc,
+    poziom*Zwinnosc_na_poziom AS Zwinnosc,
+    poziom*Kondycja_na_poziom AS Kondycja,
+    aktywna
+FROM POSTACIE
+    INNER JOIN bonusy_klasowe_na_poziom
+        ON POSTACIE.ID_postaci=bonusy_klasowe_na_poziom.Postacie_Id_postaci;
+
+
+----Podsumowanie bonusów na poziom dla poszczególnych postaci
+CREATE OR REPLACE VIEW bonusy_klasowe_postaci_na_poziom AS
+WITH Obliczenia AS
+(--FILTER (WHERE aktywna)
+    SELECT 
+    Postacie_Id_postaci,
+    SUM(Madrosc_na_poziom) AS Madrosc_na_poziom,
+    SUM(Inteligencja_na_poziom) AS Inteligencja_na_poziom,
+    SUM(Wola_na_poziom) AS Wola_na_poziom,
+    SUM(Poboznosc_na_poziom) AS Poboznosc_na_poziom,
+    SUM(Charyzma_na_poziom) AS Charyzma_na_poziom,
+    SUM(Wytrzymalosc_na_poziom) AS Wytrzymalosc_na_poziom,
+    SUM(Sila_na_poziom) AS Sila_na_poziom,
+    SUM(Zrecznosc_na_poziom) AS Zrecznosc_na_poziom,
+    SUM(Zwinnosc_na_poziom) AS Zwinnosc_na_poziom,
+    SUM(Kondycja_na_poziom) AS Kondycja_na_poziom
+    FROM bonusy_klasowe_na_poziom
+    WHERE aktywna=1
+    GROUP BY Postacie_Id_postaci
+)
+SELECT 
+    ID_postaci,
+    Imie,
+    NAZWISKO,
+    Madrosc_na_poziom,
+    Inteligencja_na_poziom,
+    Wola_na_poziom,
+    Poboznosc_na_poziom,
+    Charyzma_na_poziom,
+    Wytrzymalosc_na_poziom,
+    Sila_na_poziom,
+    Zrecznosc_na_poziom,
+    Zwinnosc_na_poziom,
+    Kondycja_na_poziom
+FROM Obliczenia o JOIN POSTACIE p ON o.Postacie_Id_postaci = p.ID_postaci;
+
+CREATE OR REPLACE VIEW bonusy_klasowe_postaci AS
+SELECT 
+    p.ID_postaci,
+    p.Imie,
+    p.NAZWISKO,
+    floor(poziom*Madrosc_na_poziom)        AS Madrosc,
+    floor(poziom*Inteligencja_na_poziom)   AS Inteligencja,
+    floor(poziom*Wola_na_poziom)           AS Wola,
+    floor(poziom*Poboznosc_na_poziom)      AS Poboznosc,
+    floor(poziom*Charyzma_na_poziom)       AS Charyzma,
+    floor(poziom*Wytrzymalosc_na_poziom)   AS Wytrzymalosc,
+    floor(poziom*Sila_na_poziom)           AS Sila,
+    floor(poziom*Zrecznosc_na_poziom)      AS Zrecznosc,
+    floor(poziom*Zwinnosc_na_poziom)       AS Zwinnosc,
+    floor(poziom*Kondycja_na_poziom)       AS Kondycja
+FROM bonusy_klasowe_postaci_na_poziom b JOIN POSTACIE p ON b.ID_postaci = p.ID_postaci;
+
+
+CREATE OR REPLACE VIEW punkty_cech_z_klas AS
+SELECT
+    p.ID_postaci,
+    p.Imie,
+    p.Nazwisko,
+    r.punkty_cech_na_awans,
+    k.aktywna,
+    k.Klasy_Nazwa,
+    -- elementy techniczne
+    ---- Przypisz numer wiersza w ramach każdej postaci, sortując od największej wartości
+    ROW_NUMBER() OVER
+    (
+        PARTITION BY p.ID_postaci 
+        ORDER BY r.punkty_cech_na_awans DESC
+    ) AS rn,
+    p.poziom
+FROM Postacie p 
+    INNER JOIN klasa_postaci k ON p.ID_postaci = k.Postacie_Id_postaci
+    INNER JOIN Rangi_klasowe r ON k.Klasy_Nazwa = r.Klasy_Nazwa
+        AND k.Rangi_klasowe_Nazwa=r.Nazwa;
+
+--POSTACIE II
+---kontrola poprawności przydziału punktów cech z awansów i klasowych 
+
+----ilości punktów_cech_z_klas które mogą mieć poszczególne postacie przy wybraniu danych klas jako aktywne 
+CREATE OR REPLACE VIEW punkty_cech_z_klas AS
+SELECT
+    p.ID_postaci,
+    p.Imie,
+    p.Nazwisko,
+    r.punkty_cech_na_awans,
+    k.aktywna,
+    k.Klasy_Nazwa,
+    -- elementy techniczne
+    ---- Przypisz numer wiersza w ramach każdej postaci, sortując od największej wartości
+    ROW_NUMBER() OVER
+    (
+        PARTITION BY p.ID_postaci 
+        ORDER BY r.punkty_cech_na_awans DESC
+    ) AS rn,
+    p.poziom
+FROM Postacie p 
+    INNER JOIN klasa_postaci k ON p.ID_postaci = k.Postacie_Id_postaci
+    INNER JOIN Rangi_klasowe r ON k.Klasy_Nazwa = r.Klasy_Nazwa
+        AND k.Rangi_klasowe_Nazwa=r.Nazwa;
+
+CREATE OR REPLACE VIEW maksymalne_punkty_cech_z_klas AS
+SELECT
+    ID_postaci,
+    Imie,
+    Nazwisko,
+    (poziom-1)*SUM(punkty_cech_na_awans) AS maksymalne_punkty_klasowe,
+    LISTAGG(Klasy_Nazwa, ', ') AS przykładowe_potrzebne_aktywne_klasy
+FROM punkty_cech_z_klas punkty
+WHERE rn <= 2  -- Wybierz tylko wiersze z rangą 1 lub 2 dla każdej postaci
+GROUP BY ID_postaci, Imie, Nazwisko, poziom;
+
+
+CREATE OR REPLACE VIEW kontrola_cech_postaci AS
+WITH Sumy as 
+(
+    SELECT
+        ID_postaci,
+        Imie,
+        Nazwisko,
+        ----
+        Poziom,   
+        (
+            Sila_poziom_1 
+            + Wytrzymalosc_poziom_1
+            + Kondycja_poziom_1
+            + Zrecznosc_poziom_1
+            + Zwinnosc_poziom_1
+            + Madrosc_poziom_1
+            + Inteligencja_poziom_1
+            + Charyzma_poziom_1
+            + Poboznosc_poziom_1
+            + Wola_poziom_1
+        ) AS SUMA_poziom_1,
+        (
+            Sila_z_awansow 
+            + Wytrzymalosc_z_awansow
+            + Kondycja_z_awansow
+            + Zrecznosc_z_awansow
+            + Zwinnosc_z_awansow
+            + Madrosc_z_awansow
+            + Inteligencja_z_awansow
+            + Charyzma_z_awansow
+            + Poboznosc_z_awansow
+            + Wola_z_awansow
+        ) AS SUMA_z_awansow,
+        10*(poziom-1) AS punkty_cech_z_awansow,
+        (
+            Sila_klasowa 
+            + Wytrzymalosc_klasowa
+            + Kondycja_klasowa
+            + Zrecznosc_klasowa
+            + Zwinnosc_klasowa
+            + Madrosc_klasowa
+            + Inteligencja_klasowa
+            + Charyzma_klasowa
+            + Poboznosc_klasowa
+            + Wola_klasowa
+        ) AS SUMA_klasowa
+        FROM Postacie 
+)
+SELECT 
+    s.ID_postaci,
+    s.Imie,
+    s.Nazwisko,
+    ----
+    s.SUMA_poziom_1,
+    50 AS oczekiwana_suma_poziom_1,
+    50-SUMA_poziom_1 AS do_przydzielenia_poziom_1,
+    ------
+    s.Poziom,
+    s.SUMA_z_awansow,
+    s.punkty_cech_z_awansow AS oczekiwana_suma_z_awansow,
+    s.punkty_cech_z_awansow-s.SUMA_z_awansow AS do_przydzielenia_z_awansow,
+    ----
+    s.SUMA_klasowa,
+    m.maksymalne_punkty_klasowe,
+    m.przykładowe_potrzebne_aktywne_klasy,
+    CASE
+        WHEN m.maksymalne_punkty_klasowe<s.SUMA_klasowa THEN 'wykryto ewidentny błąd'
+        WHEN m.maksymalne_punkty_klasowe=s.SUMA_klasowa THEN 'wykryto anomalię - zbadaj przyczynę'
+        ELSE 'nie wykryto poważnych błędów'
+    END AS czy_wykryto_ewidentny_błąd
+FROM Sumy s INNER JOIN maksymalne_punkty_cech_z_klas m ON s.ID_postaci=m.ID_postaci;
+
+
+---Cechy Naturalne(Bazowe+Klasowe)
+CREATE OR REPLACE VIEW Postacie_Cechy_Naturalne AS
+WITH r AS (
+    SELECT 
+        ID_postaci,
+        Imie,
+        Nazwisko,
+        Rasy_Nazwa,
+        Madrosc,
+        Inteligencja,
+        Wola,
+        Poboznosc,
+        Charyzma,
+        Wytrzymalosc,
+        Sila,
+        Zrecznosc,
+        Zwinnosc,
+        Kondycja,
+        Madrosc_poziom_1,
+        Madrosc_z_awansow,
+        Madrosc_klasowa,
+        Inteligencja_poziom_1,
+        Inteligencja_z_awansow,
+        Inteligencja_klasowa,
+        Wola_poziom_1,
+        Wola_z_awansow,
+        Wola_klasowa,
+        Poboznosc_poziom_1,
+        Poboznosc_z_awansow,
+        Poboznosc_klasowa,
+        Charyzma_poziom_1,
+        Charyzma_z_awansow,
+        Charyzma_klasowa,
+        Wytrzymalosc_poziom_1,
+        Wytrzymalosc_z_awansow,
+        Wytrzymalosc_klasowa,
+        Sila_poziom_1,
+        Sila_z_awansow,
+        Sila_klasowa,
+        Zrecznosc_poziom_1,
+        Zrecznosc_z_awansow,
+        Zrecznosc_klasowa,
+        Zwinnosc_poziom_1,
+        Zwinnosc_z_awansow,
+        Zwinnosc_klasowa,
+        Kondycja_poziom_1,
+        Kondycja_z_awansow,
+        Kondycja_klasowa,
+        Wiek_starosci,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.Wiek_starosci>0 THEN ROUND((Postacie.Wiek-Cechy_Rasowe.Wiek_starosci)/3)
+            ELSE 0--ROUND((Postacie.Wiek-Cechy_Rasowe.Wiek_starosci)/10)
+        END AS Mod_wiekowy_starczy,
+        CASE
+            WHEN Postacie.Wiek-Cechy_Rasowe.Wiek_starosci<0 THEN ROUND((Postacie.Wiek)/20)
+            ELSE 0
+        END AS Mod_wiekowy_mlodzienczy
+    FROM Cechy_Rasowe INNER JOIN POSTACIE ON Cechy_Rasowe.Nazwa=Postacie.Rasy_Nazwa--!INDEKSUJ!
+)
+SELECT 
+    r.ID_postaci,
+    r.Imie,
+    r.Nazwisko,
+    Madrosc_poziom_1+Madrosc_z_awansow+Madrosc_klasowa+r.Madrosc+COALESCE(b.Madrosc,0)+COALESCE(Mod_wiekowy_starczy+Mod_wiekowy_mlodzienczy,0)      AS Madrosc,
+    Inteligencja_poziom_1 + Inteligencja_z_awansow + Inteligencja_klasowa + r.Inteligencja + COALESCE(b.Inteligencja,0)       AS Inteligencja,
+    Wola_poziom_1 + Wola_z_awansow + Wola_klasowa + r.Wola + COALESCE(b.Wola,0)                                               AS Wola,
+    Poboznosc_poziom_1 + Poboznosc_z_awansow + Poboznosc_klasowa + r.Poboznosc + COALESCE(b.Poboznosc,0)                      AS Poboznosc,
+    Charyzma_poziom_1 + Charyzma_z_awansow + Charyzma_klasowa + r.Charyzma + COALESCE(b.Charyzma,0)                           AS Charyzma,
+    Wytrzymalosc_poziom_1 + Wytrzymalosc_z_awansow + Wytrzymalosc_klasowa + r.Wytrzymalosc + COALESCE(b.Wytrzymalosc,0)       AS Wytrzymalosc,
+    Sila_poziom_1 + Sila_z_awansow + Sila_klasowa + r.Sila + COALESCE(b.Sila,0)                                               AS Sila,
+    Zrecznosc_poziom_1 + Zrecznosc_z_awansow + Zrecznosc_klasowa + r.Zrecznosc + COALESCE(b.Zrecznosc,0)                      AS Zrecznosc,
+    Zwinnosc_poziom_1 + Zwinnosc_z_awansow + Zwinnosc_klasowa + r.Zwinnosc + COALESCE(b.Zwinnosc,0)                           AS Zwinnosc,
+    Kondycja_poziom_1 + Kondycja_z_awansow + Kondycja_klasowa + r.Kondycja + COALESCE(b.Kondycja,0) - COALESCE(Mod_wiekowy_starczy,0) AS Kondycja,
+    Rasy_Nazwa                                                                                                AS Nazwa_Rasy 
+FROM r LEFT JOIN bonusy_klasowe_postaci b ON r.ID_postaci=b.ID_postaci; 
+
+---Statystyki Naturalne(Bazowe+Klasowe)
+---Statystyki Bazowe
+-----Życie	Mana	Energia
+CREATE OR REPLACE VIEW Statystyki_Naturalne_Postaci AS
+SELECT
+    ID_postaci,
+    Imie,
+    Nazwisko,
+    100+Madrosc*5             AS Mana,
+    Inteligencja*2            AS Regeneracja_many,
+    50+Wytrzymalosc*5         AS Zycie,
+    100+Kondycja*5            AS Energia,
+    Kondycja/10.0               AS Regeneracja_Energii,
+    Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
+    --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
+    Pancerz_Ogolny,
+    Pancerz_miekki,
+    Pancerz_twardy,
+    Ochrona_przed_zimnem
+FROM Postacie_Cechy_Naturalne INNER JOIN Rasy ON Postacie_Cechy_Naturalne.Nazwa_Rasy=Rasy.Nazwa;

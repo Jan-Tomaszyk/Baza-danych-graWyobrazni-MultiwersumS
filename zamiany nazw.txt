@@ -1,0 +1,76 @@
+Rozumność->Rozumnosc
+Siła_OCENA->Sila_OCENA
+Wytrzymałość_OCENA -> Wytrzymalosc_OCENA
+Zręczność_OCENA -> Zrecznosc_OCENA
+Zwinność_OCENA -> Zwinnosc_OCENA
+MAGICZNOŚĆ -> MAGICZNOSC
+Mądrość_OCENA -> Madrosc_OCENA
+Pobożność_OCENA -> Poboznosc_OCENA
+Pancerz_Ogólny -> Pancerz_Ogolny
+Pancerz_miękki -> Pancerz_miekki
+średnia_długość_życia -> Srednia_dlugosc_zycia
+wiek_starości -> Wiek_starosci
+Typ_przejęcia -> Typ_przejecia
+Zdolności_rasowe -> Zdolnosci_rasowe
+Występowanie_rola_informacje -> Wystepowanie_i_powszechnosc
+inne_cechy -> Biologia
+Imię -> Imie
+Siła_poziom_1 -> Sila_poziom_1
+Wytrzymałość_poziom_1 -> Wytrzymalosc_poziom_1
+Zręczność_poziom_1 -> Zrecznosc_poziom_1
+Zwinność_poziom_1 -> Zwinnosc_poziom_1
+Mądrość_poziom_1 -> Mądrosc_poziom_1
+Pobożność_poziom_1 -> Poboznosc_poziom_1
+Siła_z_awansów -> Sila_z_awansow
+Wytrzymałość_z_awansów -> Wytrzymalosc_z_awansow
+Zręczność_z_awansów -> Zrecznosc_z_awansow
+Zwinność_z_awansów -> Zwinnosc_z_awansow
+Mądrość_z_awansów -> Madrosc_z_awansow
+Pobożność_z_awansów -> Poboznosc_z_awansow
+Siła_klasowa -> Sila_klasowa
+Wytrzymałość_klasowa -> Wytrzymalosc_klasowa
+Zręczność_klasowa -> Zrecznosc_klasowa
+Zwinność_klasowa -> Zwinnosc_klasowa
+Mądrość_klasowa -> Madrosc_klasowa
+Pobożność_klasowa -> Poboznosc_klasowa
+
+Samodzielność -> Samodzielnosc
+Dostępność -> Dostepnosc
+
+premiowana_cecha1 <-> Premiowana_cecha_pierwsza -> Premiowana_cecha_1
+Premiowana_cecha2 <-> Premiowana_cecha_druga -> Premiowana_cecha_2
+Premiowana_cecha3 <->  Premiowana_cecha_trzecia -> Premiowana_cecha_3
+
+Klasy_Przeciwników -> Klasy_Przeciwnikow
+Siła_na_awans -> Sila_na_awans
+Wytrzymałość_na_awans -> Wytrzymalosc_na_awans
+Zręczność_na_awans -> Zrecznosc_na_awans
+Zwinność_na_awans -> Zwinnosc_na_awans
+Mądrość_na_awans -> Madrosc_na_awans
+Pobożność_na_awans -> Poboznosc_na_awans
+
+z_awansów->z_awansow
+
+
+Egzemplarze_Przedmiotów -> Egzemplarze_Przedmiotow
+Przedmioty_Przeciwników -> Przedmioty_Przeciwnikow
+
+Życie -> Zycie
+
+Przed_cena_domyślna -> Przed_Cena_domyslna_glowna_waluta
+Przelicznik_na_główną_walutę -> Przelicznik_na_glowna_walute
+
+w kodzie, ale nie w ''
+Mądrość -> Madrosc 
+Pobożność -> Poboznosc
+Wytrzymałość -> Wytrzymalosc
+Siła -> Sila
+Zręczność -> Zrecznosc
+Zwinność -> Zwinnosc
+
+wewnątrz '' na odwrót
+
+BOOLEAN <-> NUMBER
+FALSE   <-> 0
+TRUE    <-> 1
+
