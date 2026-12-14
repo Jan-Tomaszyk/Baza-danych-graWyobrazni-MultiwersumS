@@ -182,6 +182,9 @@ INSERT INTO Bronie (Przed_Nazwa, Bron_Kategoria_Obrazen, Bron_Wplywy, Bron_Dwure
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
 ('Giga miecz Musica: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie giganta', '', 'K6', NULL, '', 10, 'Podstawowy', 0, 0, 0, 'Miecze');
 
+INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
+('Pika: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie piką', '', 'K6', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+
 
 -- Giga miecz Musica (Sieczna)
 INSERT INTO Testy_obrazen (Nr, Techniki_Nazwa, Stale_obrazeni, Rzut_obrazen, Typ_obrazen) VALUES
