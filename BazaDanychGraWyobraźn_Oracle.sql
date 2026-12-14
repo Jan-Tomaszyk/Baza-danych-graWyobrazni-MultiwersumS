@@ -1211,15 +1211,15 @@ ALTER TABLE Test_obrazen
 -- Umiejetnosci
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Natura_Umiejetnosci
-    CHECK (Natura IN ('Fizyczna', 'Blogoslawienstwa', 'Magia', 'Klatwy'));
+    CHECK (Natura IN ('Fizyczna', 'Blogosławienstwa', 'Magia', 'Klątwy'));
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Rodzaj_Umiejetnosci
-    CHECK (Rodzaj IN ('typ', 'atrybut', 'umiejetnosc szczegolowa', 'specjalizacja'));
+    CHECK (Rodzaj IN ('typ', 'atrybut', 'umiejetność szczegółowa', 'specjalizacja'));
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Samodzielnosc_Umiejetnosci
-    CHECK (Samodzielnosc IN ('kategoria(+1)', 'kategoria', 'umiejetnosc'));
+    CHECK (Samodzielnosc IN ('kategoria(+1)', 'kategoria', 'umiejetność'));
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Dostepnosc_Umiejetnosci
