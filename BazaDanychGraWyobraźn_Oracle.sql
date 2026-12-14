@@ -1215,11 +1215,11 @@ ALTER TABLE Umiejetnosci
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Rodzaj_Umiejetnosci
-    CHECK (Rodzaj IN ('typ', 'atrybut', 'umiejetność szczegółowa', 'specjalizacja'));
+    CHECK (Rodzaj IN ('typ', 'atrybut', 'umiejętność szczegółowa', 'specjalizacja'));
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Samodzielnosc_Umiejetnosci
-    CHECK (Samodzielnosc IN ('kategoria(+1)', 'kategoria', 'umiejetność'));
+    CHECK (Samodzielnosc IN ('kategoria(+1)', 'kategoria', 'umiejętność'));
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Dostepnosc_Umiejetnosci
