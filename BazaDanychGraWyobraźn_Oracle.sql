@@ -298,8 +298,8 @@ CREATE TABLE Testy_obrazen
     Techniki_Nazwa   VARCHAR2(255)  NOT NULL
 );
 
-ALTER TABLE Test_obrazen
-    ADD CONSTRAINT Test_obrazen_PK PRIMARY KEY (Techniki_Nazwa, Nr);
+ALTER TABLE Testy_obrazen
+    ADD CONSTRAINT Testy_obrazen_PK PRIMARY KEY (Techniki_Nazwa, Nr);
 
 CREATE TABLE Umiejetnosci
 (
@@ -666,8 +666,8 @@ ALTER TABLE Techniki_uczone_z_ksiag
     ADD CONSTRAINT Techniki_uczone_z_ksiag_Techniki_FK FOREIGN KEY (Techniki_Nazwa)
     REFERENCES Techniki (Nazwa);
 
-ALTER TABLE Test_obrazen
-    ADD CONSTRAINT Test_obrazen_Techniki_FK FOREIGN KEY (Techniki_Nazwa)
+ALTER TABLE Testy_obrazen
+    ADD CONSTRAINT Testy_obrazen_Techniki_FK FOREIGN KEY (Techniki_Nazwa)
     REFERENCES Techniki (Nazwa);
 
 ALTER TABLE Umiejetnosci_przeciwnikow
@@ -1199,13 +1199,13 @@ ALTER TABLE Techniki_przedmiotow
     ADD CONSTRAINT Dodatnie_Liczba_potrzebnych_Techniki_przedmiotow
     CHECK (Liczba_potrzebnych>0);
 
--- Test_obrazen
-ALTER TABLE Test_obrazen
-    ADD CONSTRAINT Dodatnie_Nr_Test_obrazen
+-- Testy_obrazen
+ALTER TABLE Testy_obrazen
+    ADD CONSTRAINT Dodatnie_Nr_Testy_obrazen
     CHECK (Nr>0);
 
-ALTER TABLE Test_obrazen
-    ADD CONSTRAINT Naturalne_Stale_obrazenia_Test_obrazen
+ALTER TABLE Testy_obrazen
+    ADD CONSTRAINT Naturalne_Stale_obrazenia_Testy_obrazen
     CHECK (Stale_obrazenia>=0);
 
 -- Umiejetnosci
