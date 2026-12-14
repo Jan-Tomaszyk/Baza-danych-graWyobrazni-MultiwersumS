@@ -617,7 +617,7 @@ ALTER TABLE Przeciwnicy_znaja
     REFERENCES Techniki (Nazwa);
 
 ALTER TABLE Przedmioty
-    ADD CONSTRAINT Przedmioty_Klasy_Przeciwnikow_FK FOREIGN KEY (Klasy_Przeciwnikow_Nazwa)
+    ADD CONSTRAINT Przedmioty_Klasy_Przeciwnikow_FK FOREIGN KEY (Posiadany_przez_Klase_Przeciwnikow)
     REFERENCES Klasy_Przeciwnikow (Nazwa);
 
 ALTER TABLE Punkty_Klasowe
