@@ -7,320 +7,286 @@
 -- w przeciwieństwie do określającego ogół mechaniki rdzenia systemu wspólnego dla wszystkich światów.
 
 -- Ten plik jest poświęcony dodawaniu do bazy danych elementów nakładki uniwersowej Uniwersum Fairy Tail, pierwszego opracowanego.
--- Takich jak Rasy, Klasy, Umiejętności, prawdopodobnie Techniki i Przedmioty 
+-- Takich jak Rasy, Klasy, Umiejetnosci, prawdopodobnie Techniki i Przedmioty 
 -- wraz z ich powiązaniami z innymi wypełnionymi tabelami oraz być może (Klasy) Przeciwników.
 -- Waluty? 
 
 -- ==========================================
 -- I.1. Rasy
 -- ==========================================
---- wstawianie ras
-Begin;
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Człowiek', TRUE,
-        20,	20,	20,	20,	20,
-        5,  	5,	5,	10,	10,	10,
-        NULL,
-        0,	0,	0,	0,
-        NULL, 'Najpowszechniejsza i jedna z najbardziej rozwiniętych technologicznie i społecznie ras w całym Ishgardzie.',
-        90, 60, NULL
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Przewyższający', TRUE,
-        15,	13,	18,	18,	24,
-        7,  	5,	4,	11,	10,	8,
-        'Jako kocia rasa mają chowane pazury. Każdy przewyższający ma dostęp do magii area, zyskują ją od razu na 1 poziomie, ponadto mogą używać magii nawet bez ethernano.',
-        0,	0,	0,	8,
-        NULL, 'Pochodzą ze świata Edolas, setki jaj zostało rozrzuconych po całym Ishgardzie.
-Po upadku Extalii wszyscy zostali wciągnięci przez Animę do Ishgardu.
-Większość społeczności ma siedzibę przypuszczalnie w okolicach Magnolii.',
-        400, 350, 'Mają kocie ciała, ale dwunożne jak ciała ludzi, są bardzo niskiego wzrostu sięgają człowiekowi do kolan.
-        Mają proporcjonalnie bardzo dużą głowę i stosunkowo krótkie łapki. Wykluwają się z jajek.
-        Wszystkożerne, często gustują w rybach, najlepiej na surowo, choć nie zawsze.'
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Smok', TRUE,
-        50,	50,	40,	32,	35,
-        10, 	10,	10,	10,	5,	12,
-        'Powiązane z żywiołami cechują się odpornością na swój żywioł dzięki swojej magii i różnymi rodzajami pancerza zależnymi od budowy ich łusek i skóry.
-Wysoka pojemność płuc pozwala im na pochłanianie dużych ilości powietrza co robią przed rykiem/zionięciem swoim żywiołem.
-Mogą też dzięki temu i swojej magii wciągać(lub pożerać dzięki wielkości żołądka) swój żywioł.
-Potężne skrzydła dają im zdolność lotu. W bitwie używają swoich wielkich pazurów i szczęk. Mają też wyostrzone zmysły zazwyczaj głównie węch.',
-        10,	20,	5,	0,
-        NULL, 'Smoki są praktycznie wymarłe na skutek pojawienia się Smoczych Zabójców i wielkiej wojny nazwanej Festiwalem Króla Smoków,
-wszelkie pozostałości po nich były niszczone przez Acnologię, nie ma smoków w Ishgardzie zgodnie z ogólnie dostępną wiedzą.',
-        500, 450, 'Ich budowa zazwyczaj przypomina najbardziej smoki Europejskie - czworonożne ze skrzydłami, 
-ale szczegóły kształtu ciała różnią się między żywiołami, a nawet wewnątrz jednego żywiołu.'
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Galluńczyk', TRUE,
-        22,	24,	20,	20,	20,
-        7,	4,	4,	7,	8,	10,
-        'Lot, transformacja/iluzja.',
-        2,	8,	0,	0,
-        NULL, 'Jedyne miejsce w którym wiadomo, że występują to wyspa Galluna gdzie znajduje się ich jedyna znana wioska.',
-        90,	60, 'Ich potworny wygląd przynosi im wstyd wykształcili więc magię transformacji dającą im ludzka formę.
-Część osób uważa ich wygląd za demoniczny przez co są czasem błędnie nazywani demonami, a nawet sami czasem się tak nazywają,
-ale nie zachowują się jak demony. Ich cywilizacja jest mniej zaawansowana od ludzkiej'
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Olbrzym', TRUE,
-        35,	35,	19,	19,	16,
-        5,	5,	5,	10,	10,	10,
-        '',
-        5,	10,	0,	10,
-        NULL, 'Znana jest tylko jedna ich wioska(bez nazwy innej niż wioska olbrzymów) chroniona niegdyś przez ognistego smoka Atlas Flame`a.',
-        120, 80, 'Ich poziom technologiczny zdaje się być nieco mniejszy niż ludzki, ale jest to raczej minimalne.'
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Jaszczuroczłek kolczasty', TRUE,
-        22,	28,	20,	20,	19,
-        3,	4,	5,	8,	9,	9,
-        'Kolczasty pancerz - dodatkowo oddają obrażenia fizyczne pochłonięte przez pancerz w walce wręcz.',
-        10,	15,	0,	0,
-        'Bestii(Beast soul)', 'Nieznane dokładnie, prawdopodobnie ciepłe strony, góry, lasy, skalne pustkowia.',
-        90,	60, ''
-    );
+--- Wstawianie ras
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc,
+    Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Człowiek', 1,
+    20, 20, 20, 20, 20,
+    5, 5, 5, 10, 10, 10,
+    0, 0, 0, 0,
+    60, 90, NULL, NULL,
+    'Najpowszechniejsza i jedna z najbardziej rozwiniętych technologicznie i społecznie ras w całym Ishgardzie.',
+    NULL
+);
 
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Jaszczuroczłek krokodyli', TRUE,
-        20,	24,	20,	22,	22,
-        4,	4,	4,	8,	9,	9,
-        'Ugryzienie - używasz swojej krokodylej paszczy by ugryźć przeciwnika zadając mu: Siła+2k8 obrażeń i potencjalnie unieruchomić go między szczękami.',
-        5,	5,	0,	0,
-        'Bestii(Beast soul)', 'Okolice rzek i jezior. Nieznane dokładnie, prawdopodobnie  ciepłe strony.',
-        90,	60, ''
-    );
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Przewyższający', 1,
+    15, 13, 18, 18, 24,
+    7, 5, 4, 11, 10, 8,
+    0, 0, 0, 8,
+    350, 400, NULL,
+    'Jako kocia rasa mają chowane pazury. Każdy przewyższający ma dostęp do magii area, zyskują ją od razu na 1 Poziomie, ponadto mogą używać magii nawet bez ethernano.',
+    'Pochodzą ze świata Edolas, setki jaj zostało rozrzuconych po całym Ishgardzie. Po upadku Extalii wszyscy zostali wciągnięci przez Animę do Ishgardu. Większość społeczności ma siedzibę przypuszczalnie w okolicach Magnolii.',
+    'Mają kocie ciała, ale dwunożne jak ciała ludzi, są bardzo niskiego wzrostu sięgają człowiekowi do kolan. Mają proporcjonalnie bardzo dużą głowę i stosunkowo krótkie łapki. Wykluwają się z jajek. Wszystkożerne, często gustują w rybach, najlepiej na surowo, choć nie zawsze.'
+);
 
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Vulkan', FALSE,
-        27,	24,	21,	21,	21,
-        7,	3,	5,	8,	1,	8,
-        'Przejęcie(wchłonięcie) - ma zawsze dostęp do alternatywnej techniki przejęcia - przejęty jest pochłonięty a ciało Vulkana czerpie z niego energię, jeśli jego energia nie została zużyta to po pokonaniu Vulcana proces zostaje cofnięty.',
-        0,	0,	5,	10,
-        'Bestii(Beast soul)', 'Góry i lasy.',
-        60,	45, 'Polują na ludzi, wszystkożerne.'
-    );
-INSERT
-    INTO Rasy 
-    (
-        Nazwa, Rozumność,
-        Siła_OCENA, Wytrzymałość_OCENA, Kondycja_OCENA, Zręczność_OCENA, Zwinność_OCENA,
-        MAGICZNOŚĆ,     Mądrość_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Pobożność_OCENA, Wola_OCENA,
-        Zdolności_rasowe,
-        Pancerz_Ogólny, Pancerz_miękki, Pancerz_twardy, Ochrona_przed_zimnem,
-        Typ_przejęcia, Występowanie_rola_informacje,
-        średnia_długość_życia, wiek_starości, inne_cechy
-    )
-    VALUES
-    (
-        'Wiwerna', FALSE,
-        30,	30,	25,	22,	26,
-        6,	5,	6,	1,	1,	10,
-        'Lot, pancerz, częściowo kolczasty pancerz - szansa na oddanie części lub całości obrażeń przeciwnikowi',
-        5,	15,	0,	5,
-        NULL, 'Góry i lasy.',
-        110, 90, 'Roślinożerne ale bardzo terytorialne i nie dzielą się jedzeniem.'
-    );
---ustawienie Rasy domyślnej:
-ALTER TABLE Postacie ALTER COLUMN Rasy_Nazwa SET DEFAULT 'Człowiek';
-ALTER TABLE Klasy_Przeciwników ALTER COLUMN Rasy_Nazwa SET DEFAULT 'Człowiek';
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Smok', 1,
+    50, 50, 40, 32, 35,
+    10, 10, 10, 10, 5, 12,
+    10, 20, 5, 0,
+    450, 500, NULL,
+    'Powiązane z żywiołami cechują się odpornością na swój żywioł dzięki swojej magii i różnymi rodzajami pancerza zależnymi od budowy ich łusek i skóry. Wysoka pojemność płuc pozwala im na pochłanianie dużych ilości powietrza przed rykiem lub zionięciem żywiołem. Mogą dzięki temu i swojej magii wciągać swój żywioł. Potężne skrzydła dają im zdolność lotu. W bitwie używają wielkich pazurów i szczęk. Mają wyostrzone zmysły, głównie węch.',
+    'Smoki są praktycznie wymarłe na skutek pojawienia się Smoczych Zabójców i wielkiej wojny nazwanej Festiwalem Króla Smoków. Wszelkie pozostałości po nich były niszczone przez Acnologię. W Ishgardzie nie ma ich zgodnie z ogólnie dostępną wiedzą.',
+    'Ich budowa zazwyczaj przypomina smoki europejskie - czworonożne ze skrzydłami, ale szczegóły kształtu ciała różnią się między żywiołami i wewnątrz jednego żywiołu.'
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Galluńczyk', 1,
+    22, 24, 20, 20, 20,
+    7, 4, 4, 7, 8, 10,
+    2, 8, 0, 0,
+    60, 90, NULL,
+    'Lot, transformacja i iluzja.',
+    'Jedyna znana siedziba to wioska na wyspie Galluna.',
+    'Ich potworny wygląd wywołał wstyd i potrzebę magii transformacji dającej ludzką formę. Część osób uważa ich wygląd za demoniczny i czasem są nazywani demonami, ale nie zachowują się jak demony. Ich cywilizacja jest mniej zaawansowana od ludzkiej.'
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Olbrzym', 1,
+    35, 35, 19, 19, 16,
+    5, 5, 5, 10, 10, 10,
+    5, 10, 0, 10,
+    80, 120, NULL, NULL,
+    'Znana jest tylko jedna ich wioska, chroniona niegdyś przez ognistego smoka Atlas Flame`a.',
+    'Ich Poziom technologiczny jest nieco mniejszy niż ludzki, ale różnica jest minimalna.'
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Jaszczuroczłek kolczasty', 1,
+    22, 28, 20, 20, 19,
+    3, 4, 5, 8, 9, 9,
+    10, 15, 0, 0,
+    60, 90, 'Bestii(Beast soul)',
+    'Kolczasty pancerz - dodatkowo oddają część obrażeń fizycznych pochłoniętych przez pancerz w walce wręcz.',
+    'Nieznane dokładnie; prawdopodobnie występują w ciepłych stronach, górach, lasach i skalnych pustkowiach.',
+    NULL
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Jaszczuroczłek krokodyli', 1,
+    20, 24, 20, 22, 22,
+    4, 4, 4, 8, 9, 9,
+    5, 5, 0, 0,
+    60, 90, 'Bestii(Beast soul)',
+    'Ugryzienie - używa krokodylej paszczy, zadając Siła+2k8 obrażeń i potencjalnie unieruchamiając cel między szczękami.',
+    'Okolice rzek i jezior; prawdopodobnie występują głównie w ciepłych stronach.',
+    NULL
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Vulkan', 0,
+    27, 24, 21, 21, 21,
+    7, 3, 5, 8, 1, 8,
+    0, 0, 5, 10,
+    45, 60, 'Bestii(Beast soul)',
+    'Przejęcie (wchłonięcie) - alternatywna technika przejęcia pochłania ciało celu i czerpie z niego energię. Po pokonaniu Vulkana proces zostaje cofnięty, jeśli jego energia nie została wykorzystana.',
+    'Góry i lasy.',
+    'Polują na ludzi i są wszystkożerne.'
+);
+
+INSERT INTO Rasy
+(
+    Nazwa, Rozumnosc, Sila_OCENA, Wytrzymalosc_OCENA, Kondycja_OCENA, Zrecznosc_OCENA, Zwinnosc_OCENA,
+    MAGICZNOSC, Madrosc_OCENA, Inteligencja_OCENA, Charyzma_OCENA, Poboznosc_OCENA, Wola_OCENA,
+    Pancerz_Ogolny, Pancerz_miekki, Pancerz_twardy, Ochrona_przed_zimnem,
+    Wiek_starosci, Srednia_dlugosc_zycia, Typ_przejecia, Zdolnosci_rasowe,
+    Wystepowanie_i_powszechnosc, Biologia
+)
+VALUES
+(
+    'Wiwerna', 0,
+    30, 30, 25, 22, 26,
+    6, 5, 6, 1, 1, 10,
+    5, 15, 0, 5,
+    90, 110, NULL,
+    'Lot i pancerz, częściowo kolczasty pancerz - szansa na oddanie części lub całości obrażeń przeciwnikowi.',
+    'Góry i lasy.',
+    'Roślinożerne, ale bardzo terytorialne i nie dzielące się jedzeniem.'
+);
 
 
-SELECT * FROM RASY;
-Commit
-Rollback
-
-
+SELECT * FROM Rasy;
 -- ==========================================
--- I.2. Umiejętności
+-- I.2. Umiejetnosci
 -- ==========================================
-Begin;
-
 ----ogień i podrzędne
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Ogień', FALSE, 'Magia',
+        'Ogień', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
         'Ogień jest w świecie Fairy Tail wyjątkowo różnorodną magią, pozwalając nie tylko tworzyć i manipulować ogniem, ale też nadawać mu strukturę gazu lub ciała stałego i wiele innych nietypowych właściwości, zazwyczaj wiążąc je z różnymi kolorami ognia. Z czego zasadniczo najsilniejszy jest tęczowy ogień uzyskiwany przez złączenie kilku różnych płomieni lub magii ognia z 6 innymi magiami żywiołów.',
         'Magia ognia specjalizuje się w zadawaniu obrażeń(od gorąca), głównie obszarowych i destrukcji głównie przez eksplozje. Ma wiele nietypowych odmian dających innej natury korzyści jak np mobilność i inne rodzaje obrażeń.'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'fioletowy ogień', FALSE, 'Magia',
+        'fioletowy ogień', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Pozwala tworzyć i kontrolować fioletowy ogień, którego właściwości przypominają ciało stałe, przez co nie da się ugasić wiatrem ani wodą',
         'Ta magia pozwala wykorzystać ogień do ataków obuchowych, unieruchamiania i poruszania się.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'błękitny ogień', FALSE, 'Magia',
+        'błękitny ogień', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Nietypowy ogień, który jest dosłownie zimny zamiast być gorący.',
         'Zamiast od gorąca zadaje obrażenia od zimna.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'pomarańczowy ogień', FALSE, 'Magia',
+        'pomarańczowy ogień', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'W przeciwieństwie do zwykłego ognia(również przybierającego kolor pomańczowy), pomarańczowy ogień poza gorącem cechuje się smrodem. Zapach podobno przypomina brudny mop zanurzony w przeterminowanym mleku.',
         'Używane głównie do unieruchomienia celu i utrudnienie mu walki przez urażenie jego nosa.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'żółty ogień', FALSE, 'Magia',
+        'żółty ogień', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'W przeciwieństwie do zwykłego ognia żółty ogień poza gorącem cechuje się smrodem a przynajmniej bardzo dziwnym nieprzyjemnym zapachem, przypuszczalnie podobnym do ludzkich gazów.',
         'Używane głównie do unieruchomienia celu i utrudnienie mu walki przez urażenie jego nosa.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'tęczowy ogień', FALSE, 'Magia',
+        'tęczowy ogień', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Najsilniejszy typ ognia powodujący eksplozję, uzyskiwany przez umiejętne złączenie kilku różnych płomieni lub połączenie magii ognia z 6 innymi magiami żywiołów.',
         ''
@@ -328,16 +294,16 @@ INSERT
 
 --- woda
 INSERT
-    INTO Umiejętności  
+    INTO Umiejetnosci  
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Woda', FALSE, 'Magia',
+        'Woda', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
         'Magia wody oferuje wielką uniwersalność mogąc skutecznie wspomagać tak atak jak i obronę fizyczną (lub nawet uzyskiwać niewrażliwość na klasyczne fizyczne ataki) oraz przepychać przeciwników lub ograniczać ich ruch przez wykorzystanie właściwości cieczy. U użytkowników o wyjątkowej nocy(jak Juvia) występuje zwiększona zależność od emocji, co więcej przed jej zupełnym opanowaniem, wywołują deszcz samą swoją obecnością.',
         NULL
@@ -345,16 +311,16 @@ INSERT
 
 -- Lód
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Lód', FALSE, 'Magia',
+        'Lód', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
         'Magia lodu jest teoretycznie pokrewna wobec magii wody ale ich nauka się szczególnie nie wiąże.
 Magia lodu czyli zamrażanie, manipulacja lodem i wytwarzanie lodu(także w postaci śniegu).
@@ -363,16 +329,16 @@ Magów lodu cechuje duża odporność na zimno.',
     );
 
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Śnieg', FALSE, 'Magia',
+        'Śnieg', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna',
         'Magia ta opiera się na tworzeniu i kontrolowaniu śniegu.',
         'Użytkownik tej Magii może uwolnić śnieg ze swojego ciała i manipulować nim np. zmieniając pogodę otaczenia. Forma przybierana przez śnieg zależy od użytkownika mogącego formować go w kule śnieżne, lawiny, zamiecie lub nawet burze śnieżne.'
@@ -381,78 +347,78 @@ INSERT
 
 --- Niebo
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Niebo', FALSE, 'Magia',
+        'Niebo', 0, 'Magia',
         'atrybut', 'kategoria(+1)', 'powszechna',
         'Ogół magii związanych z niebem i powietrzem oddziałujących na nie i przez nie w różnej skali i precyzji, często pozwalając na lot, zwiększenie szybkości i zwinności, oraz zarówno szybkie i precyzyjne jak i obszarowe uderzenia.',
         ''
     );
 
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'powietrze', FALSE, 'Magia',
+        'powietrze', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna',
         'Magia, która daje użytkownikowi możliwość manipulowania otaczającym go powietrzem i używania go jako broni przez kontrolę powietrza określonym obszarze wyznaczonym przez coś na kształt kulistych kieszeni powietrznych, nad którymi panuje użytkownik. Przez skondensowanie powietrza są one widoczne.',
-        'Sposoby jej użycia to: obniżania poziomu tlenu w określonym obszarze, lewitacja, utrzymywanie przedmiotów w powietrzu, tworzenie obszarowych lub niewielkich fal uderzeniowych pod ciśnieniem, tworząc kuliste kieszenie powietrzne. Zaawansowani użytkownicy mogą zmieniać się w powietrze by pojawić się w innym miejscu.'
+        'Sposoby jej użycia to: obniżania Poziomu tlenu w określonym obszarze, lewitacja, utrzymywanie przedmiotów w powietrzu, tworzenie obszarowych lub niewielkich fal uderzeniowych pod ciśnieniem, tworząc kuliste kieszenie powietrzne. Zaawansowani użytkownicy mogą zmieniać się w powietrze by pojawić się w innym miejscu.'
     );
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Przestrzeń powietrzna', FALSE, 'Magia',
+        'Przestrzeń powietrzna', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Magia manipulująca powietrzem w otaczającym środowisku, w sposób zapewniający jej falom uderzeniowym pod ciśnieniem, które wytwarza, niewidzialność.',
         'Można ją używać do celów ofensywnych, takich jak fala uderzeniowa w dowolnej części otoczenia przez tworzenie wybuchowych kieszeni powietrznych, a także do celów obrony i efektywnej teleportacji lub nawet rozproszenia magicznej mocy wroga.'
     );
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Wiatr', FALSE, 'Magia',
+        'Wiatr', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna',
         'Umożliwia użytkownikom generowanie wiatru i kontrolowanie go.',
         'Magia wiatru ma dużą moc ofensywną, pozwala potężne podmuchy wiatry, cięcia wiatrem niewielkimi wiatrowymi ostrzami i tworzenie huraganów(które również mogą czasem wręcz ciąć przeciwników). 
 Pozwala też latać z dużą prędkością i przemierzać duże odległości. Zaawansowani magowie mogą nawet otoczyć się zbroją wiatru.'
     );
 INSERT
-    INTO Umiejętności 
+    INTO Umiejetnosci 
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Niebiańska magia', FALSE, 'Magia',
+        'Niebiańska magia', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'zaginiona',
         'Niebiańska magia jest przede wszystkim magią wspierającą pozwalającą na wzmacnianie siebie i sojuszników a nawet na ich leczenie, nawet spod stanu bliskiego śmierci lub trucizny.
 Pozwala także na wywoływanie podmuchów wiatru i trąb powietrznych.
@@ -462,47 +428,47 @@ U zaawansowanych pozwala też na lot.',
 
 --- Ziemia
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Ziemia', FALSE, 'Magia',
+        'Ziemia', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
         'Magia opierających się na manipulacji ziemią z otoczenia, czasem budując z niej proste konstrukcje, bardziej zaawansowani magowie manipulują też jej właściwościami fizycznymi utwardzając lub zmiękczając ją i zwiększajac jej plastyczność, a w nawet upłynniając. Magia ta pozwala też nurkować w ziemię i podróżować przez nią przez kopanie lub łączenie się z nią.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Kamień(utwardzanie ziemi)', FALSE, 'Magia',
+        'Kamień(utwardzanie ziemi)', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna',
         'Magia opierających się na manipulacji ziemią z otoczenia i jej utwardzaniu.
 Głównie budując z niej konstrukcje lub uderzając przy jej pomocy(w tym kamieniami).',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Zmiękczanie ziemi', FALSE, 'Magia',
+        'Zmiękczanie ziemi', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna',
         'Magia opierających się na manipulacji ziemią z otoczenia i jej zmiękczaniu lub nawet upłynnianiu.
 Pozwala to nurkować w ziemię i podróżować przez nią przez kopanie w niej tuneli lub powodować zapadanie się ziemi pod wrogiem.',
@@ -511,32 +477,32 @@ Pozwala to nurkować w ziemię i podróżować przez nią przez kopanie w niej t
 
 --- kryształy
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Kryształy', FALSE, 'Magia',
+        'Kryształy', 0, 'Magia',
         'atrybut', 'umiejętność', 'rzadka',
         'Magia polegająca na manipulacji lub tworzeniu kryształów (lub konkretnego rodzaju kryształu), między innymi przez krystalizację struktury okolicznych skał.
 Magia ta pozwala też na skuteczniejszą interakcję z magicznymi kryształami.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Diamenty', FALSE, 'Magia',
+        'Diamenty', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Magia polegająca na manipulacji lub tworzeniu diamentów, między innymi przez krystalizację struktury węgla w otoczeniu.
 Magia ta pozwala też na skuteczniejszą interakcję z magicznymi kryształami stworzonymi z diamentu.',
@@ -545,234 +511,234 @@ Magia ta pozwala też na skuteczniejszą interakcję z magicznymi kryształami s
 
 --- Błyskawica
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Błyskawica', FALSE, 'Magia',
+        'Błyskawica', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
         'Magia wytwarzania błyskawic, przy ciele lub w pewnej odległości od niego, nierzadko spotykana u energicznych.
 Pozwala na szybkie ataki, zwykle omijające pancerz.
 Przez możliwość wielokierunkowości dobrze sprawdza się przeciwko wielu przeciwnikom na raz.
-Elektryzacja ciała zdaje się też zwiększać szybkość, a co istotniejsze zaawansowani magowie są w stanie dokonywać pełnej przemiany w błyskawice uzyskując szybkość poruszania się, której niewielu może jakkolwiek dorównać.',
+Elektryzacja ciała zdaje się też zwiększać szybkość, a co istotniejsze zaawansowani magowie są w stanie dokonywać pełnej przemiany w błyskawice uzyskując szybkość poruszania się, której niewielu może jakkolWiek dorównać.',
         ''
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Sztorm', FALSE, 'Magia',
+        'Sztorm', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 
 
 --- Biel i Światło("holy")
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Biel i Światło', FALSE, 'Magia',
+        'Biel i Światło', 0, 'Magia',
         'atrybut', 'umiejętność', 'powszechna',
-        'Magia oparta o światło i świetliste ataki, szczególnie skuteczne przeciwko jakiejkolwiek czarnej magii i magii ciemności.
+        'Magia oparta o światło i świetliste ataki, szczególnie skuteczne przeciwko jakiejkolWiek czarnej magii i magii ciemności.
 Magia ta może zwiększać też szybkość.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Białe sztuki', FALSE, 'Magia',
+        'Białe sztuki', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
-        'Rodzaj magii szczególnie skuteczne przeciwko jakiejkolwiek czarnej magii i magii ciemności.',
+        'Rodzaj magii szczególnie skuteczne przeciwko jakiejkolWiek czarnej magii i magii ciemności.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Puryfikacja', FALSE, 'Magia',
+        'Puryfikacja', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Magia anulująca i rozpraszająca efekty wszelkich rodzajów czarnej magii i magii ciemności.',
         ''
     );
 ---Dane i symbole
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Dane i symbole', FALSE, 'Magia',
+        'Dane i symbole', 0, 'Magia',
         'atrybut', 'kategoria', 'rzadka',
         'Nietypowa grupa magia oparta o manipulacji danymi lub symbolami i czerpaniu przez nie mocy, pozwalająca je zbierać i przetwarzać(archiwum, magia pisania) lub nadawać moc stworzonym symbolom zmieniając zasady walki(runy, głównie Jutsu Shiki)  lub uzyskując silne i różnorodne efekty, w tym użycia innych atrybutów(Yamino i Hikarino Ecrityure oraz Lity Skrypt i Lity Skrypt ze wschodu), a nawet tworzyć przedmioty i sztuczne sługi(magia obrazu).
         Jest to jednak magia której efektywne użycie bitewne wymaga czasu.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Archiwum', FALSE, 'Magia',
+        'Archiwum', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Magia oparta na zbieraniu, przetwarzaniu i przekazywaniu danych i informacji.
 Jej stosowanie przypomina korzystanie z dużego holograficznego monitora i klawiatury.',
         'Pozwala zbierać informacje o rzeźbie terenu i pozycji poszczególnych osób, nagrywać, przeprowadzać złożone obliczenia, prezentować na ekranie lub wysyłać bezpośrednio do głowy wszelkie informacje.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Super Archiwum', FALSE, 'Magia',
+        'Super Archiwum', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Wyższa forma magii archiwum pozwalająca nie tylko na przetwarzanie informacji, ale też zdalną obsługę magicznych broni a nawet częściową zmianę zaklęć pieczętujących.',
         ''
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Runy', FALSE, 'Magia',
+        'Runy', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka',
         'Magia polegająca na pisaniu run od których treści zależy efekt zaklęcia pozwalają one tworzyć bariery wokół obszarów lub nadać na otoczonym pewne zasady mogące oddziaływać na żywioły fizyczne własności i magię wewnątrz, jest to niezwykle uniwersalna magia, ale ma jedną wadę - samo pisanie run zajmuje dużo czasu i zazwyczaj potrzebują go też by się aktywować.
 Będąc odpowiednio zaawansowanym użytkownikiem tej magii można przepisać - zmodyfikować runy stworzone przez kogoś innego, ale tym bardziej są złożone tym jest to trudniejsze.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Jutsu Shiki', FALSE, 'Magia',
+        'Jutsu Shiki', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Jutsu Shiki to nazwa języka używanego w magii run, i wewnątrz uniwersum jest używane wręcz zamiennie, na potrzeby gry wyobraźni jest to specjalizacja w stawianiu statycznych run, najbardziej standardowych dla magii run.',
         'Pozwala stawiać je efektywniej i utrzymać je dłużej lub pod większym naciskiem.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Yami no Ekurityūru', FALSE, 'Magia',
+        'Yami no Ekurityūru', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Yami no Ekerityure to odmiana magii run czerpiąca częściowo z magii ciemności i o znacznie wyższym potencjale ofensywnym niż standardowa.',
         'Magia ta, przez pisanie run w powietrzu pozwala obierać na cel nawet oddalonych przeciwników i oddziaływać na nich z dystansu, ma także większe od standardowej magii run możliwości wzmacniania i transformacji użytkownika.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Hikari no Ekurityūru', FALSE, 'Magia',
+        'Hikari no Ekurityūru', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'zaginiona',
         'Świetlno-białomagiczno-święty odpowiednik Yamino Ecrityure, oparty na świętym świetle zamiast',
         'Magia ta, przez pisanie run w powietrzu pozwala obierać na cel nawet oddalonych przeciwników i oddziaływać na nich z dystansu, ma także większe od standardowej magii run możliwości wzmacniania i transformacji użytkownika.'
     );    
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Zdalne tworzenie run', FALSE, 'Magia',
+        'Zdalne tworzenie run', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka'
     );
 
 -- Magia Umysłu
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Magia Umysłu', FALSE, 'Magia',
+        'Magia Umysłu', 0, 'Magia',
         'atrybut', 'kategoria', 'rzadka',
         'Ogół magii oddziałujących na umysł lub umysły, spostrzeganie, pamięć, a także zwykłą komunikację.
 Niemal wszelkie formy kontroli umysłów i ciała istot żywych.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Telepatia', FALSE, 'Magia',
+        'Telepatia', 0, 'Magia',
         'atrybut', 'kategoria', 'rzadka',
         'Magia komunikacji między umysłami, pozwalająca na czytanie w myślach, wysyłanie mentalnych wiadomości i rozmowy telepatyczne z użytkownikiem na dużą odległość, a nawet komunikację większej liczby osób używając magii użytkownika jako przekaźnika.',
         ''
@@ -780,16 +746,16 @@ INSERT
 
 -- Smocza magia
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Smocza magia', FALSE, 'Magia',
+        'Smocza magia', 0, 'Magia',
         'typ', 'kategoria', 'zaginiona',
         'Magia pochodząca od smoków, przez zaklęcie w człowieku smoczej mocy danego żywiołu(niemal dowolnego atrybutu), czyni to moc skoncentrowaną i pozwala człowiekowi walczyć ze smokami - na których inne ataki zwykle nie robią wrażenia - z nawet zabójczą skutecznością (choć jej uzyskanie nie jest łatwe).',
         'Użytkownik tej magii - Smoczy Zabójca - podobnie do smoków cieszy się niemal całkowitą odpornością na obrażenia od swojego żywiołu, pozwala ona mu też na to by jeść swój żywioł i magię tego żywiołu(ale nie swoją) aby zregenerować swoją magię i odzyskać siły, próby jedzenia innej kończą się zazwyczaj niepowodzeniem, a nawet gdy nie kończą się nim powodują ryzyko nawet kilkudniowej niestrawności, pozbawiającej wszelkich sił.
@@ -800,896 +766,896 @@ Magia ta daje duże ogólne wzmocnienie ciała i zmysłów, ale ma też inny ist
 
 --Magia Tworzenia
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Magia Tworzenia', FALSE, 'Magia',
+        'Magia Tworzenia', 0, 'Magia',
         'typ', 'kategoria(+1)', 'powszechna',
         'Magia pozwalająca na tworzenie właściwie wszelkich kształtów i konstrukcji z odpowiadającego jej materiału(atrybutu), wyjątkiem jest magia tworzenia wspomnień tworząca raczej techniki magiczne.',
-        'Stworzone twory mogą służyć zarówno do ataku jak i obrony, czy zmylenia przeciwnika, mag może wprawić twór w prosty ruch zaraz po jego stworzeniu. Odmianą magii tworzenia wynoszącą to na nowy poziom jest magia dynamicznego tworzenia, pozwalająca na twory zdolne do aktywnego ruchu(choć nadal zasadniczo sterowanego przez maga), np. na bazie zwierząt, będące jak swego rodzaju golemy.'
+        'Stworzone twory mogą służyć zarówno do ataku jak i obrony, czy zmylenia przeciwnika, mag może wprawić twór w prosty ruch zaraz po jego stworzeniu. Odmianą magii tworzenia wynoszącą to na nowy Poziom jest magia dynamicznego tworzenia, pozwalająca na twory zdolne do aktywnego ruchu(choć nadal zasadniczo sterowanego przez maga), np. na bazie zwierząt, będące jak swego rodzaju golemy.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Dynamiczne Tworzenie', FALSE, 'Magia',
+        'Dynamiczne Tworzenie', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'powszechna',
         '',
         'Dynamiczne tworzenie w przeciwieństwie do zwykłego statycznego pozwala wprawiać twory w ruch już po ich stworzeniu pozwalając na dynamiczne zmiany kierunku czy tworzenie napędzanych magią golemów, np. w kształcie zwierząt.'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Tworzenie Diamentów', FALSE, 'Magia',
+        'Tworzenie Diamentów', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Magia tworzenia z diamentów',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Tworzenie Kryształów', FALSE, 'Magia',
+        'Tworzenie Kryształów', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka',
         'Magia tworzenia z wszelkich kryształów, daje większy wybór materiałów niż inne ale mniejszą swobodę w kształtowaniu.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Tworzenie Kamienia', FALSE, 'Magia',
+        'Tworzenie Kamienia', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'powszechna',
         'Magia tworzenia z kamienia',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Kamienne Osłony', FALSE, 'Magia',
+        'Kamienne Osłony', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
 
 -- Magiczne przedmioty
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Magiczne przedmioty', FALSE, 'Magia',
+        'Magiczne przedmioty', 0, 'Magia',
         'typ', 'kategoria(+1)', 'powszechna',
         'Ogólny zbiór magii i umiejętności opartych na konkretnych przedmiotach lub substancjach. Ich tworzeniu i obsłudze.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność,
+        Rodzaj, Samodzielnosc, Dostepnosc,
         Opis_fabularny,
         Opis_praktyczny
     )
     VALUES
     (
-        'Płyny', FALSE, 'Magia',
+        'Płyny', 0, 'Magia',
         'umiejętność szczegółowa', 'kategoria(+1)', 'powszechna',
         'Zbiór magii opartych na przygotowywaniu  i używaniu różnych rodzajów płynów do wywierania efektu na ludziach, innych istotach i otoczeniu.',
         ''
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Mikstury', FALSE, 'Magia',
+        'Mikstury', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Magia Perfum', FALSE, 'Magia',
+        'Magia Perfum', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Magia Naparów', FALSE, 'Magia',
+        'Magia Naparów', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 
 -- Zaklinanie
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Zaklinanie', FALSE, 'Magia',
+        'Zaklinanie', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Zaklinanie ciała', FALSE, 'Magia',
+        'Zaklinanie ciała', 0, 'Magia',
         'specjalizacja', 'umiejętność', 'rzadka'
     );
 -- magia przestrzeni
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Magia Przestrzeni', FALSE, 'Magia',
+        'Magia Przestrzeni', 0, 'Magia',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Podmiana', FALSE, 'Magia',
+        'Podmiana', 0, 'Magia',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
--- niemagiczne Umiejętności walki
+-- niemagiczne Umiejetnosci walki
 ---- walka wręcz
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Walka Wręcz', TRUE, 'Fizyczna',
+        'Walka Wręcz', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Sztuki walki', TRUE, 'Fizyczna',
+        'Sztuki walki', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Hakowa Dłoń', TRUE, 'Fizyczna',
+        'Hakowa Dłoń', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Zdolności zapaśnicze', TRUE, 'Fizyczna',
+        'Zdolności zapaśnicze', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'rzadka'
     );
 
 --- broń biała
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Broń Biała', TRUE, 'Fizyczna',
+        'Broń Biała', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 ---- Fechtunek
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Fechtunek', TRUE, 'Fizyczna',
+        'Fechtunek', 1, 'Fizyczna',
         'typ', 'kategoria', 'powszechna'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Miecz', TRUE, 'Fizyczna',
+        'Miecz', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Miecz jednoręczny', TRUE, 'Fizyczna',
+        'Miecz jednoręczny', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Miecz dwuręczny', TRUE, 'Fizyczna',
+        'Miecz dwuręczny', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Gigamiecz', TRUE, 'Fizyczna',
+        'Gigamiecz', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Katana', TRUE, 'Fizyczna',
+        'Katana', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Katana jednoręczna', TRUE, 'Fizyczna',
+        'Katana jednoręczna', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Katana dwuręczna', TRUE, 'Fizyczna',
+        'Katana dwuręczna', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Odachi(katana wielka)', TRUE, 'Fizyczna',
+        'Odachi(katana wielka)', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Szabla', TRUE, 'Fizyczna',
+        'Szabla', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 
 ---topory
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Topór', TRUE, 'Fizyczna',
+        'Topór', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Topór jednoręczny', TRUE, 'Fizyczna',
+        'Topór jednoręczny', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Topór dwuręczny', TRUE, 'Fizyczna',
+        'Topór dwuręczny', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Topór obosieczny', TRUE, 'Fizyczna',
+        'Topór obosieczny', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 --Broń Drzewcowa
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Broń Drzewcowa', TRUE, 'Fizyczna',
+        'Broń Drzewcowa', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Włócznie', TRUE, 'Fizyczna',
+        'Włócznie', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Lance i kopie', TRUE, 'Fizyczna',
+        'Lance i kopie', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 --- Broń Obuchowa
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Broń Obuchowa', TRUE, 'Fizyczna',
+        'Broń Obuchowa', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Młoty i oskardy', TRUE, 'Fizyczna',
+        'Młoty i oskardy', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Kije', TRUE, 'Fizyczna',
+        'Kije', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Kostury', TRUE, 'Fizyczna',
+        'Kostury', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Kije Elastyczne', TRUE, 'Fizyczna',
+        'Kije Elastyczne', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
 
 --- Walka dystansowa(+1)
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'Walka dystansowa', TRUE, 'Fizyczna',
+        'Walka dystansowa', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń miotana', TRUE, 'Fizyczna',
+        'broń miotana', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'oszczepy', TRUE, 'Fizyczna',
+        'oszczepy', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'noże', TRUE, 'Fizyczna',
+        'noże', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 --- broń miotająca
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń miotająca', TRUE, 'Fizyczna',
+        'broń miotająca', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 
 --- broń strzelecka
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń strzelecka', TRUE, 'Fizyczna',
+        'broń strzelecka', 1, 'Fizyczna',
         'typ', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'łuki', TRUE, 'Fizyczna',
+        'łuki', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'kusze', TRUE, 'Fizyczna',
+        'kusze', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń palna', TRUE, 'Fizyczna',
+        'broń palna', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń palna krótka', TRUE, 'Fizyczna',
+        'broń palna krótka', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'broń palna długa', TRUE, 'Fizyczna',
+        'broń palna długa', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'strzelanie z wierzchowca', TRUE, 'Fizyczna',
+        'strzelanie z wierzchowca', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'rzadka'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'strzelanie w ruchu', TRUE, 'Fizyczna',
+        'strzelanie w ruchu', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'rzadka'
     );
 
 --Ogólne
 --- Sztuka przetrwania
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'łowiectwo', TRUE, 'Fizyczna',
+        'łowiectwo', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'polowanie', TRUE, 'Fizyczna',
+        'polowanie', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'łowienie', TRUE, 'Fizyczna',
+        'łowienie', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'nawigacja', TRUE, 'Fizyczna',
+        'nawigacja', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'mapy', TRUE, 'Fizyczna',
+        'mapy', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 ---- pierwsza pomoc
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'pierwsza pomoc', TRUE, 'Fizyczna',
+        'pierwsza pomoc', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'opatrywanie ran', TRUE, 'Fizyczna',
+        'opatrywanie ran', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'znajomość ziół leczniczych', TRUE, 'Fizyczna',
+        'znajomość ziół leczniczych', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'zaawansowana medycyna', TRUE, 'Fizyczna',
+        'zaawansowana medycyna', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 --- Podróż
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'jeździectwo', TRUE, 'Fizyczna',
+        'jeździectwo', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'prowadzenie pojazdów', TRUE, 'Fizyczna',
+        'prowadzenie pojazdów', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'czterokołowce', TRUE, 'Fizyczna',
+        'czterokołowce', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'statki', TRUE, 'Fizyczna',
+        'statki', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'poruszanie', TRUE, 'Fizyczna',
+        'poruszanie', 1, 'Fizyczna',
         'typ', 'kategoria(+1)', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'pływanie', TRUE, 'Fizyczna',
+        'pływanie', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 INSERT
-    INTO Umiejętności
+    INTO Umiejetnosci
     (
         Nazwa, Poboczna, Natura,
-        Rodzaj, Samodzielność, Dostępność
+        Rodzaj, Samodzielnosc, Dostepnosc
     )
     VALUES
     (
-        'wspinaczka', TRUE, 'Fizyczna',
+        'wspinaczka', 1, 'Fizyczna',
         'umiejętność szczegółowa', 'umiejętność', 'powszechna'
     );
 
 -- ==========================================
--- 2.A. Podległość
+-- 2.A. Podleglosc
 -- ==========================================
 --- ogień
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ogień','fioletowy ogień'
+        'Ogień', 'fioletowy ogień', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ogień','błękitny ogień'
+        'Ogień', 'błękitny ogień', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ogień','pomarańczowy ogień'
+        'Ogień', 'pomarańczowy ogień', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ogień','żółty ogień'
+        'Ogień', 'żółty ogień', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna, minimalny_poziom
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, minimalny_Poziom
     )
     VALUES
     (
@@ -1697,156 +1663,156 @@ INSERT
     );
 --- Lód
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Lód','Śnieg'
+        'Lód', 'Śnieg', 0
     );
 --- Niebo
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Niebo','powietrze'
+        'Niebo', 'powietrze', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna, minimalny_poziom
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, minimalny_Poziom
     )
     VALUES
     (
         'powietrze','Przestrzeń powietrzna', 2
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Niebo','Wiatr'
+        'Niebo', 'Wiatr', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Niebo','Niebiańska magia'
+        'Niebo', 'Niebiańska magia', 0
     );
 --- Ziemia
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ziemia','Zmiękczanie ziemi'
+        'Ziemia', 'Zmiękczanie ziemi', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Ziemia','Kamień(utwardzanie ziemi)'
+        'Ziemia', 'Kamień(utwardzanie ziemi)', 0
     );
 -- Kryształy
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Kryształy','Diamenty'
+        'Kryształy', 'Diamenty', 0
     );
 
 
 
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-      'Kamień(utwardzanie ziemi)','Kamienne Osłony'
+        'Kamień(utwardzanie ziemi)', 'Kamienne Osłony', 0
     );
 
 -- Sztorm
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna, minimalny_poziom
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, minimalny_Poziom
     )
     VALUES
     (
         'Wiatr','Sztorm', 3
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Błyskawica','Sztorm'
+        'Błyskawica', 'Sztorm', 0
     );
 -- Biel i Światło
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Biel i Światło','Białe sztuki'
+        'Biel i Światło', 'Białe sztuki', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Białe sztuki','Puryfikacja'
+        'Białe sztuki', 'Puryfikacja', 0
     );
 
 -- Dane i symbole
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Dane i symbole','Archiwum'
+        'Dane i symbole', 'Archiwum', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Dane i symbole','Runy'
+        'Dane i symbole', 'Runy', 0
     );
 --- Archiwum
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna, minimalny_poziom
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, minimalny_Poziom
     )
     VALUES
     (
@@ -1854,560 +1820,755 @@ INSERT
     );
 --- Runy
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Runy','Jutsu Shiki'
+        'Runy', 'Jutsu Shiki', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Runy','Yami no Ekurityūru'
+        'Runy', 'Yami no Ekurityūru', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Runy','Hikari no Ekurityūru'
+        'Runy', 'Hikari no Ekurityūru', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Runy','Zdalne tworzenie run'
+        'Runy', 'Zdalne tworzenie run', 0
     );
 
 --Magia Tworzenia
 ---- Tworzenie Diamentów
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Diamenty','Tworzenie Diamentów'
+        'Diamenty', 'Tworzenie Diamentów', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Magia Tworzenia','Tworzenie Diamentów'
+        'Magia Tworzenia', 'Tworzenie Diamentów', 0
     );
 ----Tworzenie Kryształów
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Kryształy','Tworzenie Kryształów'
+        'Kryształy', 'Tworzenie Kryształów', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Magia Tworzenia','Tworzenie Kryształów'
+        'Magia Tworzenia', 'Tworzenie Kryształów', 0
     );
 ----Tworzenie Kamienia
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Kamień(utwardzanie ziemi)','Tworzenie Kamienia'
+        'Kamień(utwardzanie ziemi)', 'Tworzenie Kamienia', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Magia Tworzenia','Tworzenie Kamienia'
+        'Magia Tworzenia', 'Tworzenie Kamienia', 0
     );
 
 -- Magiczne przedmioty - Płyny
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Magiczne przedmioty','Płyny'
+        'Magiczne przedmioty', 'Płyny', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Płyny','Mikstury'
+        'Płyny', 'Mikstury', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Płyny','Magia Perfum'
+        'Płyny', 'Magia Perfum', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Płyny','Magia Naparów'
+        'Płyny', 'Magia Naparów', 0
     );
 -- Zaklinanie
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Zaklinanie','Zaklinanie ciała'
+        'Zaklinanie', 'Zaklinanie ciała', 0
     );    
 
 -- Magia Przestrzeni
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Magia Przestrzeni','Podmiana'
+        'Magia Przestrzeni', 'Podmiana', 0
     );    
 
--- Umiejętności walki
+-- Umiejetnosci walki
 --- walka wręcz
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Walka Wręcz','Sztuki walki'
+        'Walka Wręcz', 'Sztuki walki', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Walka Wręcz','Zdolności zapaśnicze'
+        'Walka Wręcz', 'Zdolności zapaśnicze', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Sztuki walki','Hakowa Dłoń'
+        'Sztuki walki', 'Hakowa Dłoń', 0
     );
 
 --- Broń Biała
 ---- fechtunek
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Biała','Fechtunek'
+        'Broń Biała', 'Fechtunek', 0
     );
 
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Fechtunek','Miecz'
+        'Fechtunek', 'Miecz', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Fechtunek','Katana'
+        'Fechtunek', 'Katana', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Fechtunek','Szabla'
+        'Fechtunek', 'Szabla', 0
     );
 ----- Miecz
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Miecz','Miecz jednoręczny'
+        'Miecz', 'Miecz jednoręczny', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Miecz','Miecz dwuręczny'
+        'Miecz', 'Miecz dwuręczny', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Miecz','Gigamiecz'
+        'Miecz', 'Gigamiecz', 0
     );
 ----- Katana
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Katana','Katana jednoręczna'
+        'Katana', 'Katana jednoręczna', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Katana','Katana dwuręczna'
+        'Katana', 'Katana dwuręczna', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Katana','Odachi(katana wielka)'
+        'Katana', 'Odachi(katana wielka)', 0
     );
 
 --- Topór
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Biała','Topór'
+        'Broń Biała', 'Topór', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Topór','Topór jednoręczny'
+        'Topór', 'Topór jednoręczny', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Topór','Topór dwuręczny'
+        'Topór', 'Topór dwuręczny', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Topór','Topór obosieczny'
+        'Topór', 'Topór obosieczny', 0
     );
 
 --- Broń Drzewcowa
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Biała','Broń Drzewcowa'
+        'Broń Biała', 'Broń Drzewcowa', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Drzewcowa','Włócznie'
+        'Broń Drzewcowa', 'Włócznie', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Drzewcowa','Lance i kopie'
+        'Broń Drzewcowa', 'Lance i kopie', 0
     );
 
 --- Broń Obuchowa
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Biała','Broń Obuchowa'
+        'Broń Biała', 'Broń Obuchowa', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Obuchowa','Młoty i oskardy'
+        'Broń Obuchowa', 'Młoty i oskardy', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Broń Obuchowa','Kije'
+        'Broń Obuchowa', 'Kije', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Kije','Kostury'
+        'Kije', 'Kostury', 0
     );
 INSERT
-    INTO Podległość
+    INTO Podleglosc
     (
-        wymagana_nadrzędna, podrzędna
+        Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1, Minimalny_poziom
     )
     VALUES
     (
-        'Kije','Kije Elastyczne'
+        'Kije', 'Kije Elastyczne', 0
     );
+
+-- Umiejetnosci nowe w porownaniu z Modulem A
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Ciemność', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Cieni', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia Kwasu', 0, 'Magia', 'atrybut', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Trucizna', 0, 'Magia', 'atrybut', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia dymu', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia wełny', 0, 'Magia', 'atrybut', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia wybuchu', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia dźwięku', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('szkło', 0, 'Magia', 'atrybut', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Metal', 0, 'Magia', 'atrybut', 'kategoria(+1)', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Piasek', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Roślinne', 0, 'Magia', 'atrybut', 'kategoria(+1)', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Drewno', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Czas', 0, 'Magia', 'atrybut', 'kategoria', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia rozmiaru', 0, 'Magia', 'atrybut', 'kategoria', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia zabójców demonów', 0, 'Magia', 'typ', 'kategoria', 'zaginiona', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia zabójców bożków', 0, 'Magia', 'typ', 'kategoria', 'zaginiona', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Antymagia', 0, 'Magia', 'typ', 'kategoria', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Arka Wcielenia', 0, 'Magia', 'typ', 'umiejętność', 'zaginiona', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Amaterasu', 0, 'Magia', 'typ', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia pocisku', 0, 'Magia', 'typ', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Telekineza', 0, 'Magia', 'typ', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Sługi', 0, 'Magia', 'typ', 'kategoria(+1)', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia łańcuchów', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia jaj', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Czarne/Ciemne sztuki', 0, 'Magia', 'typ', 'kategoria', 'zaginiona', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magiczne więzy', 0, 'Magia', 'typ', 'kategoria', 'rzadka/powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia luster', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia wspomnień', 0, 'Magia', 'typ', 'kategoria', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Magia wróżkowego pyłku', 0, 'Magia', 'typ', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Sumo - potężne ciosy i uderzenia ciałem', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Rapier', 1, 'Fizyczna', 'specjalizacja', 'umiejętność', 'rzadka', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Tarcza', 1, 'Fizyczna', 'specjalizacja', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('Sztuka przetrwania', 1, 'Ogólna', 'typ', 'kategoria(+1)', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('tropienie', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('oprawianie zwierzyny', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('znajdowanie drogi', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('budowa obozu', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('znajomość roślin i grzybów', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('uprawa', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('znajomość zwierząt', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('tresura', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+
+INSERT INTO Umiejetnosci
+    (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
+VALUES
+    ('opieka', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 --test:
-SELECT * FROM Umiejętności;
-SELECT * FROM Podległość ORDER BY wymagana_nadrzędna, podrzędna;
+SELECT * FROM Umiejetnosci;
+SELECT * FROM Podleglosc ORDER BY Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1;
 SELECT * 
-FROM Podległość INNER JOIN Umiejętności U ON Podległość.wymagana_nadrzędna = U.Nazwa
-WHERE U.poboczna = TRUE
-ORDER BY wymagana_nadrzędna, podrzędna;
-
-
-Commit
-Rollback
-
+FROM Podleglosc INNER JOIN Umiejetnosci U ON Podleglosc.Umiejetnosci_Nazwa = U.Nazwa
+WHERE U.poboczna = 1
+ORDER BY Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1;
 -- ==========================================
 -- I.3. Klasy
 -- ==========================================
-Begin;
-
-INSERT INTO Klasy(nazwa, premiowana_cecha1, premiowana_cecha2, premiowana_cecha3)
+INSERT INTO Klasy(nazwa, Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)
     VALUES ('Mag', 'Mądrość', 'Inteligencja', 'Wola');
-INSERT INTO Klasy(nazwa, premiowana_cecha1, premiowana_cecha2, premiowana_cecha3)
+INSERT INTO Klasy(nazwa, Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)
     VALUES ('Inkwizytor', 'Pobożność',  'Mądrość', 'Wola');
-INSERT INTO Klasy(nazwa, premiowana_cecha1, premiowana_cecha2, premiowana_cecha3)
+INSERT INTO Klasy(nazwa, Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)
     VALUES ('Rycerz', 'Siła', 'Wytrzymałość', 'Zręczność');
 SELECT * FROM Klasy;
-Commit
-Rollback
 -- ==========================================
 -- I.3.A. Klasy Punkty_Klasowe
 -- ==========================================
 --MAG
-Begin;
 --- historia postaci
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Przynależność do gildii',250,250);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Rola magii w historii postaci',1,100);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Magiczne pochodzenie',1,100);
 --- rozwój postaci
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Punkt umiejętności wydany na zdolności magiczne',3,3);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Nowe nauczone zaklęcie',5,20);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Rzucenie zaklęcia',1,3);
 --- misje
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Podjęta zwykła misja',5,5);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Podjęta misja klasy S',15,15);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Podjęta misja klasy SS',30,30);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Podjęta misja 10-letnia',100,100);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Podjęta misja 100-letnia',1000,1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Ukończona zwykła misja',5,50);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Ukończona misja klasy S',15,150);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Ukończona misja klasy SS',30,300);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Ukończona misja 10-letnia',100,2000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Ukończona misja 100-letnia',1000,30000);
 --- rola w gildii
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Reprezentowanie gildii',1,100);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Uzyskanie klasy S lub analogicznej',1000,1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zostanie mistrzem Gildii',10000,10000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Pomoc innym w nauce magii',5,500);
 -- ujemne
 --- złe czyny
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zdrada wobec swojej gildii',-500,-500);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Nauka i stosowanie klątw',-1,-1000);
 ---klęski - nieudane misje
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zawalona zwykła misja',-2,-50);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zawalona misja klasy S',-7,-150);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zawalona misja klasy SS',-15,-300);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zawalona misja 10-letnia',-50,-2000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'Zawalona misja 100-letnia',-500,-30000);
 --- zaniechania
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'dłuższe zaniechanie rozwijania zdolności magicznych',-1,-300);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Mag', 'dłuższe zaniechanie praktykowania magii',-1,-1000);
-Commit
-Rollback
-
 --RYCERZ
-Begin;
 --- historia postaci
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Przynależność do armii lub zakonu',250,250);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Rola walki lub rycerskości w historii postaci',1,100);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Szlacheckie, rycerskie lub wojskowe pochodzenie',1,100);
 --- rozwój postaci
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Punkt umiejętności wydany na umiejętności walki(walka wręcz i broń biała)',3,3);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Nowa technika lub efekt(zdolność pasywna) związany z walką w zwarciu',5,20);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Zdobyta lub zakupiona część zwykłego uzbrojenia',5,20);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Zdobyta lub zakupiona część uzbrojenia magicznego',25,100);
 -- ujemne
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Nauka i stosowanie klątw',-1,-1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Zdrada wobec swojego zakonu lub armii',-500,-500);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Dowolna zdrada',-1,-1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Łamanie przysięgi',-500,-1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Łamanie prawa',-1,-1000);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'Kłamstwo',-50,-500);
 --- zaniechania
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
     VALUES ('Rycerz', 'dłuższe zaniechanie rozwijania zdolności bitewnych',-1,-300);
-INSERT INTO Punkty_Klasowe(Klasa_nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
-    VALUES ('Rycerz', 'dłuższe zaniechanie praktykowania jakiejkolwiek walki',-1,-1000);
-Commit
-Rollback
-
-SELECT * FROM Punkty_Klasowe ORDER BY Klasa_nazwa, maksymalne_punkty DESC;
+INSERT INTO Punkty_Klasowe(Klasy_Nazwa, Warunek, minimalne_punkty, maksymalne_punkty)
+    VALUES ('Rycerz', 'dłuższe zaniechanie praktykowania jakiejkolWiek walki',-1,-1000);
+SELECT * FROM Punkty_Klasowe ORDER BY Klasy_Nazwa, maksymalne_punkty DESC;
 -- ==========================================
 -- I.3.B. Rangi_klasowe
 -- ==========================================
-Begin;
-
-ALTER TABLE Rangi_klasowe DISABLE TRIGGER trg_check_ranga_łańcuch;
 ---rangi maga
-Rollback;
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans,
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans,
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Nowicjusz', 'dostęp do podstawowych ksiąg magicznych w bibliotekach(+) | 
-Zdolności magiczne wymagają poziomu doświadczenia niższego o 2/ 3,  ponadto bazowy poziom wynosi (N^2)/1,15 (+)',
+Zdolności magiczne wymagają Poziomu doświadczenia niższego o 2/ 3,  ponadto bazowy Poziom wynosi (N^2)/1,15 (+)',
         1, 0, 0,
         10,
         'Mag',
@@ -2415,17 +2576,17 @@ Zdolności magiczne wymagają poziomu doświadczenia niższego o 2/ 3,  ponadto 
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans,
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans,
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Akolita',
         'dostęp do podstawowych ksiąg magicznych w bibliotekach(=) | 
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 3/5,  ponadto bazowy poziom wynosi (N^2)/1,25 (!)',
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 3/5,  ponadto bazowy Poziom wynosi (N^2)/1,25 (!)',
         1, 0, 1,
         100,
         'Mag',
@@ -2433,17 +2594,17 @@ INSERT INTO Rangi_klasowe
     ); 
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Adept',
         'dostęp do podstawowych ksiąg magicznych w bibliotekach(=) | 
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 5/8,  ponadto bazowy poziom wynosi (N^2)/1,35 (!) | 
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 5/8,  ponadto bazowy Poziom wynosi (N^2)/1,35 (!) | 
         20% zniżka u nauczycieli zaklęć (+)',
         10, 1, 3,
         1000,
@@ -2452,17 +2613,17 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Zaawansowany mag', 
         'dostęp do zaawansowanych ksiąg magicznych w bibliotekach (!)
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 8/13,  ponadto bazowy poziom wynosi (N^2)/1,5 (!)
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 8/13,  ponadto bazowy Poziom wynosi (N^2)/1,5 (!)
         1 punkt dla umiejętności pobocznych może zamiast tego być przy awansie przydzielony do zdolności magicznych (+)
         30% zniżka u nauczycieli zaklęć (!)
         modyfikator +1/+2/+3/+4 (w zależności od klasy trudności testu) do testów magicznych i testów reputacji u postaci związanych z magią (+)
@@ -2474,17 +2635,17 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Ekspert',
         'dostęp do zaawansowanych ksiąg magicznych w bibliotekach (=)
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 13/21,  ponadto bazowy poziom wynosi (N^2)/1,75 (!)
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 13/21,  ponadto bazowy Poziom wynosi (N^2)/1,75 (!)
         1 punkt dla umiejętności pobocznych może zamiast tego być przy awansie przydzielony do zdolności magicznych (=)
         1 dodatkowy punkt do wykorzystania na specjalizacje magiczne (+)
         45% zniżka u nauczycieli zaklęć (!)
@@ -2497,17 +2658,17 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Mistrz',
         'dostęp do legendarnych ksiąg magicznych w bibliotekach(!)
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 21/34,  ponadto bazowy poziom wynosi (N^2)/2 (!)
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 21/34,  ponadto bazowy Poziom wynosi (N^2)/2 (!)
         2 punkty dla umiejętności ogólnych mogą zamiast tego być przy awansie przydzielone do zdolności magicznych (!)
         2 dodatkowe punkty do wykorzystania na specjalizacje magiczne (+)
         60% zniżka u nauczycieli zaklęć (!)
@@ -2521,17 +2682,17 @@ INSERT INTO Rangi_klasowe
 
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
     (
         'Arcymistrz', 
         'dostęp do legendarnych ksiąg magicznych w bibliotekach(!)
-        Zdolności magiczne wymagają poziomu doświadczenia niższego o 34/55,  ponadto bazowy poziom wynosi (N^2)/2,5 (!)
+        Zdolności magiczne wymagają Poziomu doświadczenia niższego o 34/55,  ponadto bazowy Poziom wynosi (N^2)/2,5 (!)
         3 punkty dla umiejętności ogólnych mogą zamiast tego być przy awansie przydzielone do zdolności magicznych (!)
         3 dodatkowe punkty do wykorzystania na specjalizacje magiczne (+)
         80% zniżka u nauczycieli zaklęć (!)
@@ -2543,25 +2704,16 @@ INSERT INTO Rangi_klasowe
         'Mistrz', NULL
     );
 SELECT * FROM Rangi_klasowe;
-
-Commit
-Rollback
-
-ALTER TABLE Rangi_klasowe ENABLE TRIGGER trg_check_ranga_łańcuch;
-UPDATE Rangi_klasowe--sztuczka uruchamiająca Trigger by sprawdzić poprawność danych
     SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz';
 SELECT * FROM Rangi_klasowe;
 
 ---rangi rycerza
-Begin;
-ALTER TABLE Rangi_klasowe DISABLE TRIGGER trg_check_ranga_łańcuch;
-ROLLBACK;
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans,
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans,
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2575,10 +2727,10 @@ dostęp do podstawowych broni w zbrojowni(+)',
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans,
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans,
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2593,10 +2745,10 @@ dostęp do podstawowych broni w zbrojowni(=)',
     ); 
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2613,10 +2765,10 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2635,10 +2787,10 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2647,7 +2799,7 @@ INSERT INTO Rangi_klasowe
         'dostęp do zaawansowanych ksiąg bitewnych w bibliotekach(=) | 
         dostęp do zaawansowanych broni w zbrojowni(=) | 
         1 punkt dla umiejętności pobocznych może być przy awansie przydzielony jako 2 pkt zdolności bitewnych (=) | 
-        dodatkowy punkt do wykorzystania na specjalizacje bitewne (3 i większy poziom zagnieżdżenia)(+) | 
+        dodatkowy punkt do wykorzystania na specjalizacje bitewne (3 i większy Poziom zagnieżdżenia)(+) | 
         45% zniżka u nauczycieli technik bitewnych oraz zbrojmistrzów i płatnerzy(!) | 
         modyfikator +2/+3/+4/+5 (w zależności od klasy trudności testu) do testów w walce w zwarciu i użyciem broni i testów reputacji u postaci związanych z walką, brak kary zaokrąglenia (!)
         Ataki i bloki zużywają 20% mniej energii oraz mają skuteczność zwiększoną o 10% (!)',
@@ -2658,10 +2810,10 @@ INSERT INTO Rangi_klasowe
     );
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2670,7 +2822,7 @@ INSERT INTO Rangi_klasowe
         'dostęp do legendarnych ksiąg bitewnych w bibliotekach(!) | 
 dostęp do legendarnych broni w zbrojowni(!) | 
         2 punkty dla umiejętności ogólnych może być przy awansie przydzielony jako 2  pkt zdolności bitewnych (!) | 
-2 dodatkowe punkt do wykorzystania na specjalizacje magiczne (3 i większy poziom zagnieżdżenia)(!) | 
+2 dodatkowe punkt do wykorzystania na specjalizacje magiczne (3 i większy Poziom zagnieżdżenia)(!) | 
         60% zniżka u nauczycieli technik bitewnych oraz zbrojmistrzów i płatnerzy(!) | 
 modyfikator +3/+4/+5/+6 (w zależności od klasy trudności testu) do testów w walce w zwarciu i użyciem broni i testów reputacji u postaci związanych z walką, brak kary zaokrąglenia (!) | 
         Ataki i bloki zużywają 33% mniej energii oraz mają skuteczność zwiększoną o 20% (!)',
@@ -2682,10 +2834,10 @@ modyfikator +3/+4/+5/+6 (w zależności od klasy trudności testu) do testów w 
 
 INSERT INTO Rangi_klasowe
     (
-        Nazwa, bonusy_za_rangę,
-        bonus_do_cech_co_poziomów, bonus_do_cech_wartość, punkty_cech_na_awans, 
-        minimalne_punkty_klasowe,
-        Klasa_nazwa,
+        Nazwa, Bonusy_za_range,
+        Bonus_do_cech_co_poziomow, Bonus_do_cech_wartosc, Punkty_cech_na_awans, 
+        Minimalne_punkty_klasowe,
+        Klasy_Nazwa,
         Poprzednia_ranga, Nastepna_ranga
     )
     VALUES
@@ -2694,7 +2846,7 @@ INSERT INTO Rangi_klasowe
         'dostęp do legendarnych ksiąg bitewnych w bibliotekach(=) | 
 dostęp do legendarnych broni w zbrojowni(=) | 
         3 punkty dla umiejętności ogólnych może być przy awansie przydzielony jako 2  pkt zdolności bitewnych (!) | 
-        3 dodatkowe punkt do wykorzystania na specjalizacje magiczne (3 i większy poziom zagnieżdżenia)(!) | 
+        3 dodatkowe punkt do wykorzystania na specjalizacje magiczne (3 i większy Poziom zagnieżdżenia)(!) | 
         80% zniżka u nauczycieli technik bitewnych oraz zbrojmistrzów i płatnerzy(!) | 
         modyfikator +4/+5/+6/+7 (w zależności od klasy trudności testu) do testów w walce w zwarciu i użyciem broni i testów reputacji u postaci związanych z walką, brak kary zaokrąglenia (!) | 
         Ataki i bloki zużywają 50% mniej energii oraz mają skuteczność zwiększoną o 33% (!)',
@@ -2703,15 +2855,9 @@ dostęp do legendarnych broni w zbrojowni(=) |
         'Rycerz',
         'Mistrz', NULL
     );
-SELECT * FROM Rangi_klasowe WHERE Klasa_nazwa = 'Rycerz';
-
-Commit
-Rollback
-
-ALTER TABLE Rangi_klasowe ENABLE TRIGGER trg_check_ranga_łańcuch;
-UPDATE Rangi_klasowe--sztuczka uruchamiająca Trigger by sprawdzić poprawność danych
+SELECT * FROM Rangi_klasowe WHERE Klasy_Nazwa = 'Rycerz';
     SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz'; 
-SELECT * FROM Rangi_klasowe WHERE Klasa_nazwa = 'Rycerz';
+SELECT * FROM Rangi_klasowe WHERE Klasy_Nazwa = 'Rycerz';
 
 -- ==========================================
 -- I.4. Przedmioty
@@ -2720,7 +2866,6 @@ SELECT * FROM Rangi_klasowe WHERE Klasa_nazwa = 'Rycerz';
 -- ==========================================
 -- I.4.A. Bronie
 -- ==========================================
-Begin;
 INSERT
     INTO Przedmioty 
     (
@@ -2742,16 +2887,12 @@ INSERT
     );
 SELECT * FROM Przedmioty;
 SELECT * FROM Bronie;
-Commit
-Rollback
-
-
 -- ==========================================
 -- I.4.B. Księgi_i_Pisma
 -- ==========================================
 
 -- ==========================================
--- I.4.B.1. Umiejętności_uczone_z_ksiąg
+-- I.4.B.1. Umiejetnosci_uczone_z_ksiąg
 -- ==========================================
 
 -- ==========================================
@@ -2830,11 +2971,11 @@ INSERT INTO Kategorie_technik(nazwa, opis)
 -- Sesja zawiera wszelkie dodawanie i sprawdzanie wszystkiego co może być potrzebne Mistrzowi Gry lub graczom.
 -- Podczas kole2o:
 -- - 1. Przygotowywania do gry(tudzież do pierwszej misji w kampanii). Czyli:
--- -- 1.1. Tworzenie:  postaci o poziomach wyższych niż 1(Mistrz Gry)
+-- -- 1.1. Tworzenie:  postaci o Poziomach wyższych niż 1(Mistrz Gry)
 -- -- 1.1.1 Przypisanie:  postaciom umiejętności
 -- -- 1.1.2 Przypisanie:  postaci do klas
 -- -- 1.1.3 sprawdzanie:  cech i statystyk (naturalnych) postaci
--- -- 1.1. Tworzenie:  postaci na poziomie 1(Gracze)
+-- -- 1.1. Tworzenie:  postaci na Poziomie 1(Gracz_Nicke)
 -- -- 1.2.0 sprawdzanie:  umiejętności
 -- -- 1.2.1 sprawdzanie:  ras i statystyk rasowych
 -- -- 1.2.2 Tworzenie postaci
@@ -2842,58 +2983,55 @@ INSERT INTO Kategorie_technik(nazwa, opis)
 -- -- 1.2.4 Przypisanie:  postaci do klas
 -- -- 1.2.5 sprawdzanie:  cech i statystyk (naturalnych) postaci
 -- - 2. Preprowadzenie modyfikacji po kilku pierwszych misjach w kampanii. Czyli:
--- -- 2.1. Awansowanie:  postaci z 1 poziomu na wyższy poziom (Gracze)
+-- -- 2.1. Awansowanie:  postaci z 1 Poziomu na wyższy Poziom (Gracz_Nicke)
 -- -- 2.1.0 sprawdzanie:  cech i statystyk (bazowych) postaci graczy
 -- -- 2.1.1 sprawdzanie:  cech i statystyk (naturalnych) postaci postaci graczy
 -- -- 2.1.2 wykonanie awansu na rekordzie postaci
 -- -- 2.1.3 sprawdzanie:  umiejętności postaci możliwych do opanowania i podwyższenia
--- ----- (maksymalne_poziomy_umiejętności_postaci, umiejętności_możliwe_do_awansowania, maksymalne_poziomy_możliwe_do_awansowania)
+-- ----- (maksymalne_Poziomy_umiejętności_postaci, umiejętności_możliwe_do_awansowania, maksymalne_Poziomy_możliwe_do_awansowania)
 -- -- 2.1.4 wykonanie na umiejętnościach
 -- -- 2.2. Modyfikacje: klas postaci 
--- -- 2.2.1 Przydzielanie punktów klasowych postaci, w tym nowych klas postaci (Gracze)
--- -- 2.2.2 Sprawdzanie:  punktów klasowych postaci (Gracze)
--- -- 2.2.2 Przypisanie:  nowych rang klasowych (Gracze)
+-- -- 2.2.1 Przydzielanie punktów klasowych postaci, w tym nowych klas postaci (Gracz_Nicke)
+-- -- 2.2.2 Sprawdzanie:  punktów klasowych postaci (Gracz_Nicke)
+-- -- 2.2.2 Przypisanie:  nowych rang klasowych (Gracz_Nicke)
 
 -- w międzyczasie sprawdzanie: kontrola_cech_postaci, 
 
 
 -- - 1. Przygotowywania do gry(tudzież do pierwszej misji w kampanii). Czyli:
--- -- 1.1. Tworzenie:  postaci o poziomach wyższych niż 1(Mistrz Gry)
-Begin;
+-- -- 1.1. Tworzenie:  postaci o Poziomach wyższych niż 1(Mistrz Gry)
 INSERT
     INTO Postacie
     (
-        Imię, Poziom, PD, wiek,
-        Siła_poziom_1, Wytrzymałość_poziom_1, Kondycja_poziom_1, Zręczność_poziom_1, Zwinność_poziom_1, 
-        Mądrość_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Pobożność_poziom_1, Wola_poziom_1,
-        Siła_z_awansów, Wytrzymałość_z_awansów, Kondycja_z_awansów, Zręczność_z_awansów, Zwinność_z_awansów,
-        Mądrość_z_awansów, Inteligencja_z_awansów,  Charyzma_z_awansów, Pobożność_z_awansów, Wola_z_awansów,
-        Siła_klasowa, Wytrzymałość_klasowa, Kondycja_klasowa, Zręczność_klasowa, Zwinność_klasowa,
-        Mądrość_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Pobożność_klasowa, Wola_klasowa
+        Id_postaci, Imie, Nazwisko, Poziom, PD, Wiek, Rasy_Nazwa, Kampania_Nazwa,
+        Sila_poziom_1, Wytrzymalosc_poziom_1, Kondycja_poziom_1, Zrecznosc_poziom_1, Zwinnosc_poziom_1, 
+        Madrosc_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Poboznosc_poziom_1, Wola_poziom_1,
+        Sila_z_awansow, Wytrzymalosc_z_awansow, Kondycja_z_awansow, Zrecznosc_z_awansow, Zwinnosc_z_awansow,
+        Madrosc_z_awansow, Inteligencja_z_awansow,  Charyzma_z_awansow, Poboznosc_z_awansow, Wola_z_awansow,
+        Sila_klasowa, Wytrzymalosc_klasowa, Kondycja_klasowa, Zrecznosc_klasowa, Zwinnosc_klasowa,
+        Madrosc_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Poboznosc_klasowa, Wola_klasowa
     )
     VALUES
     (
-        'Piotr', 63, 0, 49,
+        1, 'Piotr', 'Nieznane', 63, 0, 49, 'Człowiek', 'Nieokreślona',
         3, 4, 3, 6, 3,       9, 7, 2, 9, 4,
         37, 37, 38, 12, 6,   180, 118, 6, 118, 68,
         0, 0, 0, 0, 0,       124, 93, 0, 124, 93
     );
-ROLLBACK
-COMMIT
 INSERT
     INTO Postacie
     (
-        Imię, Poziom, PD, wiek,
-        Siła_poziom_1, Wytrzymałość_poziom_1, Kondycja_poziom_1, Zręczność_poziom_1, Zwinność_poziom_1, 
-        Mądrość_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Pobożność_poziom_1, Wola_poziom_1,
-        Siła_z_awansów, Wytrzymałość_z_awansów, Kondycja_z_awansów, Zręczność_z_awansów, Zwinność_z_awansów,
-        Mądrość_z_awansów, Inteligencja_z_awansów,  Charyzma_z_awansów, Pobożność_z_awansów, Wola_z_awansów,
-        Siła_klasowa, Wytrzymałość_klasowa, Kondycja_klasowa, Zręczność_klasowa, Zwinność_klasowa,
-        Mądrość_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Pobożność_klasowa, Wola_klasowa
+        Id_postaci, Imie, Nazwisko, Poziom, PD, Wiek, Rasy_Nazwa, Kampania_Nazwa,
+        Sila_poziom_1, Wytrzymalosc_poziom_1, Kondycja_poziom_1, Zrecznosc_poziom_1, Zwinnosc_poziom_1, 
+        Madrosc_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Poboznosc_poziom_1, Wola_poziom_1,
+        Sila_z_awansow, Wytrzymalosc_z_awansow, Kondycja_z_awansow, Zrecznosc_z_awansow, Zwinnosc_z_awansow,
+        Madrosc_z_awansow, Inteligencja_z_awansow,  Charyzma_z_awansow, Poboznosc_z_awansow, Wola_z_awansow,
+        Sila_klasowa, Wytrzymalosc_klasowa, Kondycja_klasowa, Zrecznosc_klasowa, Zwinnosc_klasowa,
+        Madrosc_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Poboznosc_klasowa, Wola_klasowa
     )
     VALUES
     (
-        'Jan', 40, 0, 46,
+        2, 'Jan', 'Nieznane', 40, 0, 46, 'Człowiek', 'Nieokreślona',
         3, 4, 4, 4, 3,      9, 6, -2, 10, 9,
         23, 23, 24, 8, 4,   113, 74, 4, 74, 43,        
         0, 0, 0, 0, 0,      78, 78, 0, 60, 60
@@ -2901,369 +3039,369 @@ INSERT
 INSERT
     INTO Postacie
     (
-        Imię, Poziom, PD, wiek,
-        Siła_poziom_1, Wytrzymałość_poziom_1, Kondycja_poziom_1, Zręczność_poziom_1, Zwinność_poziom_1, 
-        Mądrość_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Pobożność_poziom_1, Wola_poziom_1,
-        Siła_z_awansów, Wytrzymałość_z_awansów, Kondycja_z_awansów, Zręczność_z_awansów, Zwinność_z_awansów,
-        Mądrość_z_awansów, Inteligencja_z_awansów,  Charyzma_z_awansów, Pobożność_z_awansów, Wola_z_awansów,
-        Siła_klasowa, Wytrzymałość_klasowa, Kondycja_klasowa, Zręczność_klasowa, Zwinność_klasowa,
-        Mądrość_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Pobożność_klasowa, Wola_klasowa
+        Id_postaci, Imie, Nazwisko, Poziom, PD, Wiek, Rasy_Nazwa, Kampania_Nazwa,
+        Sila_poziom_1, Wytrzymalosc_poziom_1, Kondycja_poziom_1, Zrecznosc_poziom_1, Zwinnosc_poziom_1, 
+        Madrosc_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Poboznosc_poziom_1, Wola_poziom_1,
+        Sila_z_awansow, Wytrzymalosc_z_awansow, Kondycja_z_awansow, Zrecznosc_z_awansow, Zwinnosc_z_awansow,
+        Madrosc_z_awansow, Inteligencja_z_awansow,  Charyzma_z_awansow, Poboznosc_z_awansow, Wola_z_awansow,
+        Sila_klasowa, Wytrzymalosc_klasowa, Kondycja_klasowa, Zrecznosc_klasowa, Zwinnosc_klasowa,
+        Madrosc_klasowa, Inteligencja_klasowa,  Charyzma_klasowa, Poboznosc_klasowa, Wola_klasowa
     )
     VALUES
     (
-        'Łukasz', 33, 0, 41,
+        3, 'Łukasz', 'Nieznane', 33, 0, 41, 'Człowiek', 'Nieokreślona',
         5, 5, 5, 5, 5,       5, 5, 5, 5, 5,
         14, 4, 25, 22, 3,    61, 92, 3, 61, 35,
         0, 0, 0, 0, 0,       38, 80, 0, 3, 38
     );
-SELECT * FROM Postacie WHERE Gracz IS NULL;
+SELECT * FROM Postacie WHERE Gracz_Nick IS NULL;
 -- -- 1.1.1 Przypisanie:  postaciom umiejętności
 --- Piotr
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Ziemia', 12        
+        'Ziemia', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Kamień(utwardzanie ziemi)', 12        
+        'Kamień(utwardzanie ziemi)', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Kryształy', 7        
+        'Kryształy', 7, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Magia Tworzenia', 12        
+        'Magia Tworzenia', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Dynamiczne Tworzenie', 10        
+        'Dynamiczne Tworzenie', 10, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Tworzenie Kamienia', 12        
+        'Tworzenie Kamienia', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Kamienne Osłony', 12        
+        'Kamienne Osłony', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Tworzenie Kryształów', 7        
-    );
-
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        1, 'Dane i symbole', 12        
-    );
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        1, 'Runy', 12        
-    );
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        1, 'Hikari no Ekurityūru', 12        
-    );
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        1, 'Zdalne tworzenie run', 12        
-    );
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        1, 'Jutsu Shiki', 9        
+        'Tworzenie Kryształów', 7, 1        
     );
 
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Magia Umysłu', 2        
+        'Dane i symbole', 12, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Telepatia', 2        
+        'Runy', 12, 1        
+    );
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'Hikari no Ekurityūru', 12, 1        
+    );
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'Zdalne tworzenie run', 12, 1        
+    );
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'Jutsu Shiki', 9, 1        
     );
 
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Magia Przestrzeni', 2        
+        'Magia Umysłu', 2, 1        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        1, 'Podmiana', 2        
+        'Telepatia', 2, 1        
+    );
+
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'Magia Przestrzeni', 2, 1        
+    );
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'Podmiana', 2, 1        
     );
 
 --- Jan
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Niebo', 9        
+        'Niebo', 9, 2        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Wiatr', 1        
+        'Wiatr', 1, 2        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Błyskawica', 3        
+        'Błyskawica', 3, 2        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Biel i Światło', 3    
+        'Biel i Światło', 3, 2    
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Zaklinanie', 9    
+        'Zaklinanie', 9, 2    
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        2, 'Zaklinanie ciała', 9    
+        'Zaklinanie ciała', 9, 2    
     );
 --- Łukasz
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Niebo', 8        
+        'Niebo', 8, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Niebiańska magia', 8        
+        'Niebiańska magia', 8, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Magiczne przedmioty', 8        
+        'Magiczne przedmioty', 8, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Płyny', 8        
+        'Płyny', 8, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Mikstury', 8        
+        'Mikstury', 8, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Magia Naparów', 2        
+        'Magia Naparów', 2, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Biel i Światło', 5        
+        'Biel i Światło', 5, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Białe sztuki', 5        
+        'Białe sztuki', 5, 3        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        3, 'Puryfikacja', 5        
+        'Puryfikacja', 5, 3        
     );
 -- -- 1.1.2 Przypisanie:  postaci do klas
 
 
 INSERT
-    INTO klasa_postaci
+    INTO Klasa_postaci
     (
-        ilość_punktów_klasowych, ilość_punktów_klasowych_z_cech,
-        Postacie_ID,    Klasa_nazwa, Rangi_klasowe_Nazwa, aktywna
+        Ilosc_punktow_klasowych, Ilosc_punktow_klasowych_z_cech,
+        Aktywna, Klasy_Nazwa, Rangi_klasowe_Nazwa, Postacie_Id_postaci
     )
     VALUES
     (
         172084, 0,
-        1, 'Mag', 'Ekspert', TRUE        
+        1, 'Mag', 'Ekspert', 1        
     );
 INSERT
-    INTO klasa_postaci
+    INTO Klasa_postaci
     (
-        ilość_punktów_klasowych, ilość_punktów_klasowych_z_cech,
-        Postacie_ID,    Klasa_nazwa, Rangi_klasowe_Nazwa, aktywna
+        Ilosc_punktow_klasowych, Ilosc_punktow_klasowych_z_cech,
+        Aktywna, Klasy_Nazwa, Rangi_klasowe_Nazwa, Postacie_Id_postaci
     )
     VALUES
     (
         126636, 0,
-        2, 'Mag', 'Ekspert', TRUE        
+        2, 'Mag', 'Ekspert', 1        
     );
 INSERT
-    INTO klasa_postaci
+    INTO Klasa_postaci
     (
-        ilość_punktów_klasowych, ilość_punktów_klasowych_z_cech,
-        Postacie_ID,    Klasa_nazwa, Rangi_klasowe_Nazwa, aktywna
+        Ilosc_punktow_klasowych, Ilosc_punktow_klasowych_z_cech,
+        Aktywna, Klasy_Nazwa, Rangi_klasowe_Nazwa, Postacie_Id_postaci
     )
     VALUES
     (
         77453, 0,
-        3, 'Mag', 'Zaawansowany mag', TRUE        
+        3, 'Mag', 'Zaawansowany mag', 1        
     );
-UPDATE postacie SET "siła_poziom_1"="siła_poziom_1" WHERE gracz is NULL
-SELECT * FROM klasa_postaci;
+UPDATE Postacie SET Sila_poziom_1=Sila_poziom_1 WHERE Gracz_Nick IS NULL
+SELECT * FROM Klasa_postaci;
 
 -- -- 1.1.3 sprawdzanie:  cech i statystyk (naturalnych) postaci
 SELECT * FROM Postacie_Cechy_Naturalne;
 SELECT * FROM Statystyki_Naturalne_Postaci;
 
 
--- -- 1.2. Tworzenie:  postaci na poziomie 1(Gracze)
+-- -- 1.2. Tworzenie:  postaci na Poziomie 1(Gracz_Nicke)
 -- -- 1.2.0 sprawdzanie:  umiejętności
-SELECT * FROM Umiejętności ORDER BY Poboczna;
-SELECT * FROM Podległość ORDER BY wymagana_nadrzędna, podrzędna;
+SELECT * FROM Umiejetnosci ORDER BY Poboczna;
+SELECT * FROM Podleglosc ORDER BY Umiejetnosci_Nazwa, Umiejetnosci_Nazwa1;
 
 -- -- 1.2.1 sprawdzanie:  ras i statystyk rasowych
-SELECT * FROM RASY;
+SELECT * FROM Rasy;
 SELECT * FROM Cechy_Rasowe;
 SELECT * FROM Statystyki_Rasowe;
 
@@ -3271,264 +3409,264 @@ SELECT * FROM Statystyki_Rasowe;
 INSERT
     INTO Postacie
     (
-        Imię, Poziom, PD, wiek, Gracz,
-        Siła_poziom_1, Wytrzymałość_poziom_1, Kondycja_poziom_1, Zręczność_poziom_1, Zwinność_poziom_1, 
-        Mądrość_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Pobożność_poziom_1, Wola_poziom_1
+        Id_postaci, Imie, Nazwisko, Poziom, PD, Wiek, Rasy_Nazwa, Kampania_Nazwa, Gracz_Nick,
+        Sila_poziom_1, Wytrzymalosc_poziom_1, Kondycja_poziom_1, Zrecznosc_poziom_1, Zwinnosc_poziom_1, 
+        Madrosc_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Poboznosc_poziom_1, Wola_poziom_1
     )
     VALUES
     (
-        'Michał', 1, 0, 18, 'Jan Tomaszyk',
+        4, 'Michal', 'Nieznane', 1, 0, 18, 'Człowiek', 'Nieokreślona', 'Jan Tomaszyk',
         3, 6, 4, 8, 2,  9, 8, -3, 5, 8
     );
 INSERT
     INTO Postacie
     (
-        Imię, Nazwisko, Poziom, PD, wiek, Gracz,
-        Siła_poziom_1, Wytrzymałość_poziom_1, Kondycja_poziom_1, Zręczność_poziom_1, Zwinność_poziom_1, 
-        Mądrość_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Pobożność_poziom_1, Wola_poziom_1
+        Id_postaci, Imie, Nazwisko, Poziom, PD, Wiek, Rasy_Nazwa, Kampania_Nazwa, Gracz_Nick,
+        Sila_poziom_1, Wytrzymalosc_poziom_1, Kondycja_poziom_1, Zrecznosc_poziom_1, Zwinnosc_poziom_1, 
+        Madrosc_poziom_1, Inteligencja_poziom_1,  Charyzma_poziom_1, Poboznosc_poziom_1, Wola_poziom_1
     )
     VALUES
     (
-        'Ezechiel', 'Krzyżański', 1, 0, 20, 'Maciej Tomaszyk',
+        5, 'Ezechiel', 'Krzyżański', 1, 0, 20, 'Człowiek', 'Nieokreślona', 'Maciej Tomaszyk',
         -2, 1, -2, 7, 4,  12, 12, -2, 11, 9
     );
 
 SELECT * FROM Postacie;
 
 -- -- 1.2.3 Przypisanie:  postaciom umiejętności
---- Michał
+--- Michal
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Kryształy', 1        
+        'Kryształy', 1, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Diamenty', 1        
+        'Diamenty', 1, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Magia Tworzenia', 1        
+        'Magia Tworzenia', 1, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Tworzenie Diamentów', 1        
+        'Tworzenie Diamentów', 1, 4        
     );
 
 --- poboczne
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Broń Biała', 2        
+        'Broń Biała', 2, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Fechtunek', 2        
+        'Fechtunek', 2, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Miecz', 2        
+        'Miecz', 2, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Miecz jednoręczny', 2        
+        'Miecz jednoręczny', 2, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'Miecz dwuręczny', 1
+        'Miecz dwuręczny', 1, 4
     );
 
-
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        4, 'pierwsza pomoc', 1        
-    );
-INSERT
-    INTO Opanowane
-    (
-        Postacie_ID, Umiejętności_Nazwa, poziom
-    )
-    VALUES
-    (
-        4, 'opatrywanie ran', 1        
-    );
 
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'poruszanie', 1        
+        'pierwsza pomoc', 1, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'pływanie', 1        
+        'opatrywanie ran', 1, 4        
     );
 
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'nawigacja', 1        
+        'poruszanie', 1, 4        
     );
 INSERT
     INTO Opanowane
     (
-        Postacie_ID, Umiejętności_Nazwa, poziom
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
     )
     VALUES
     (
-        4, 'mapy', 1        
+        'pływanie', 1, 4        
+    );
+
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'nawigacja', 1, 4        
+    );
+INSERT
+    INTO Opanowane
+    (
+        Umiejetnosci_Nazwa, Poziom, Postacie_Id_postaci
+    )
+    VALUES
+    (
+        'mapy', 1, 4        
     );
 
 -- -- 1.2.4 Przypisanie:  postaci do klas
 INSERT 
-    INTO klasa_postaci
+    INTO Klasa_postaci
     (
-        ilość_punktów_klasowych, ilość_punktów_klasowych_z_cech,
-        Postacie_ID,    Klasa_nazwa, Rangi_klasowe_Nazwa, aktywna
+        Ilosc_punktow_klasowych, Ilosc_punktow_klasowych_z_cech,
+        Aktywna, Klasy_Nazwa, Rangi_klasowe_Nazwa, Postacie_Id_postaci
     )
     VALUES
     (
         304, 0,
-        4, 'Mag', 'Akolita', TRUE
+        4, 'Mag', 'Akolita', 1
     );
 INSERT 
-    INTO klasa_postaci
+    INTO Klasa_postaci
     (
-        ilość_punktów_klasowych, ilość_punktów_klasowych_z_cech,
-        Postacie_ID,    Klasa_nazwa, Rangi_klasowe_Nazwa, aktywna
+        Ilosc_punktow_klasowych, Ilosc_punktow_klasowych_z_cech,
+        Aktywna, Klasy_Nazwa, Rangi_klasowe_Nazwa, Postacie_Id_postaci
     )
     VALUES
     (
         30, 0,
-        4, 'Rycerz', 'nowicjusz', TRUE
+        4, 'Rycerz', 'Nowicjusz', 1
     );
 --prowokujemy wyliczenie punktów klasowych z cech
-UPDATE Postacie SET "siła_z_awansów"="siła_z_awansów" WHERE Imię='Michał' 
+UPDATE Postacie SET Sila_z_awansow=Sila_z_awansow WHERE Imie='Michal' 
 
 -- -- 1.2.5 sprawdzanie:  cech i statystyk (naturalnych) postaci
 
-SELECT * FROM Postacie_Cechy_Naturalne WHERE Imię='Michał';
-SELECT * FROM Statystyki_Naturalne_Postaci WHERE Imię='Michał';
+SELECT * FROM Postacie_Cechy_Naturalne WHERE Imie='Michal';
+SELECT * FROM Statystyki_Naturalne_Postaci WHERE Imie='Michal';
 
--- -- 2.1. Awansowanie:  postaci z 1 poziomu na wyższy poziom (Gracze)
+-- -- 2.1. Awansowanie:  postaci z 1 Poziomu na wyższy Poziom (Gracz_Nicke)
 -- -- 2.1.0 sprawdzanie:  cech i statystyk (bazowych) postaci graczy 
-SELECT * FROM Postacie_Cechy_Bazowe WHERE Imię='Michał';
-SELECT * FROM Statystyki_Bazowe_Postaci WHERE Imię='Michał';
+SELECT * FROM Postacie_Cechy_Bazowe WHERE Imie='Michal';
+SELECT * FROM Statystyki_Bazowe_Postaci WHERE Imie='Michal';
 -- -- 2.1.1 sprawdzanie:  cech i statystyk (naturalnych) postaci postaci graczy
-SELECT * FROM Postacie_Cechy_Naturalne WHERE Imię='Michał';
-SELECT * FROM Statystyki_Naturalne_Postaci WHERE Imię='Michał';
+SELECT * FROM Postacie_Cechy_Naturalne WHERE Imie='Michal';
+SELECT * FROM Statystyki_Naturalne_Postaci WHERE Imie='Michal';
 -- -- 2.1.2 wykonanie awansu na rekordzie postaci
 UPDATE postacie 
 SET 
---podwyższamy poziom
+--podwyższamy Poziom
     Poziom=Poziom+1,
 --podwyższamy cechy o łącznie 10
-    Mądrość_z_awansów=Mądrość_z_awansów+1,
-    Inteligencja_z_awansów=Inteligencja_z_awansów+2,
-    Wola_z_awansów=Wola_z_awansów+2,
-    Charyzma_z_awansów=Charyzma_z_awansów+3,
-    Zręczność_z_awansów=Zręczność_z_awansów+2
-WHERE Imię='Michał';
+    Madrosc_z_awansow=Madrosc_z_awansow+1,
+    Inteligencja_z_awansow=Inteligencja_z_awansow+2,
+    Wola_z_awansow=Wola_z_awansow+2,
+    Charyzma_z_awansow=Charyzma_z_awansow+3,
+    Zrecznosc_z_awansow=Zrecznosc_z_awansow+2
+WHERE Imie='Michal';
 
-SELECT * FROM kontrola_cech_postaci WHERE Imię='Michał';
+SELECT * FROM kontrola_cech_postaci WHERE Imie='Michal';
 
 -- -- 2.1.3 sprawdzanie:  umiejętności postaci możliwe do opanowania lub podwyższenia
 
-SELECT u.id_postaci,  u."nazwa_umiejętności", maksymalny_poziom, o.poziom AS obecny_poziom
-FROM maksymalne_poziomy_umiejętności_postaci u LEFT JOIN Opanowane o 
-    ON u.id_postaci=o.Postacie_ID AND u."nazwa_umiejętności"=o.Umiejętności_Nazwa
-WHERE id_postaci=4 AND maksymalny_poziom>0;
+SELECT u.id_postaci,  u."Nazwa_umiejetnosci", maksymalny_Poziom, o.Poziom AS obecny_Poziom
+FROM maksymalne_Poziomy_umiejętności_postaci u LEFT JOIN Opanowane o 
+    ON u.id_postaci=o.Postacie_Id_postaci AND u."Nazwa_umiejetnosci"=o.Umiejetnosci_Nazwa
+WHERE id_postaci=4 AND maksymalny_Poziom>0;
 
 -- -- 2.1.4 wykonanie na umiejętnościach
 --- umiejętności magiczne o łącznie 2
 UPDATE Opanowane 
 SET 
---podwyższamy poziom
+--podwyższamy Poziom
     Poziom=Poziom+1
-WHERE Postacie_ID=4 AND Umiejętności_Nazwa IN ('Kryształy','Diamenty');
+WHERE Postacie_Id_postaci=4 AND Umiejetnosci_Nazwa IN ('Kryształy','Diamenty');
 
 --- umiejętności poboczne, normalnie o łącznie 4, ale pierwsza pomoc w którą inwestujemy 1 to kategoria +1,
 ---- więc +1 dla opatrywania ran się nie wlicza  
 UPDATE Opanowane 
 SET 
---podwyższamy poziom
+--podwyższamy Poziom
     Poziom=2
-WHERE Postacie_ID=4 AND Umiejętności_Nazwa IN ('pierwsza pomoc','opatrywanie ran', 'Miecz dwuręczny', 'mapy');
+WHERE Postacie_Id_postaci=4 AND Umiejetnosci_Nazwa IN ('pierwsza pomoc','opatrywanie ran', 'Miecz dwuręczny', 'mapy');
 ---- w związku z tym możemy też coś dodać, dodajemy więc
 INSERT
     INTO Opanowane
     (
-        Umiejętności_Nazwa,
-        Postacie_ID,
-        poziom
+        Umiejetnosci_Nazwa,
+        Poziom,
+        Postacie_Id_postaci
     )
     VALUES
     (
         'Walka Wręcz', 4, 1
     );
 
-SELECT u.id_postaci,  u."nazwa_umiejętności", maksymalny_poziom, o.poziom AS obecny_poziom
-FROM maksymalne_poziomy_umiejętności_postaci u LEFT JOIN Opanowane o 
-    ON u.id_postaci=o.Postacie_ID AND u."nazwa_umiejętności"=o.Umiejętności_Nazwa
-WHERE id_postaci=4 AND maksymalny_poziom>0;
+SELECT u.id_postaci,  u."Nazwa_umiejetnosci", maksymalny_Poziom, o.Poziom AS obecny_Poziom
+FROM maksymalne_Poziomy_umiejętności_postaci u LEFT JOIN Opanowane o 
+    ON u.id_postaci=o.Postacie_Id_postaci AND u."Nazwa_umiejetnosci"=o.Umiejetnosci_Nazwa
+WHERE id_postaci=4 AND maksymalny_Poziom>0;
 
