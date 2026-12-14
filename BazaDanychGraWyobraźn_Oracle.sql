@@ -289,7 +289,7 @@ CREATE TABLE Techniki_uczone_z_ksiag
 ALTER TABLE Techniki_uczone_z_ksiag
     ADD CONSTRAINT Techniki_uczone_z_ksiag_PK PRIMARY KEY (Ksiegi_i_Pisma_Przed_Nazwa, Techniki_Nazwa);
 
-CREATE TABLE Test_obrazen
+CREATE TABLE Testy_obrazen
 (
     Nr               INTEGER        NOT NULL,
     Stale_obrazenia  INTEGER        NOT NULL,
