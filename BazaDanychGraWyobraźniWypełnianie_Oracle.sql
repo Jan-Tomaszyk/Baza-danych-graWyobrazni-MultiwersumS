@@ -2333,12 +2333,12 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia łańcuchów', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+    ('Magia łańcuchów', 0, 'Magia', 'typ', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia jaj', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+    ('Magia jaj', 0, 'Magia', 'typ', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -2348,12 +2348,12 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magiczne więzy', 0, 'Magia', 'typ', 'kategoria', 'rzadka/powszechna', NULL, NULL);
+    ('Magiczne więzy', 0, 'Magia', 'typ', 'kategoria', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia luster', 0, 'Magia', 'typ', 'umiejętność', 'rzadka/powszechna', NULL, NULL);
+    ('Magia luster', 0, 'Magia', 'typ', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -2383,52 +2383,52 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Sztuka przetrwania', 1, 'Ogólna', 'typ', 'kategoria(+1)', 'powszechna', NULL, NULL);
+    ('Sztuka przetrwania', 1, 'Fizyczna', 'typ', 'kategoria(+1)', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('tropienie', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('tropienie', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('oprawianie zwierzyny', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('oprawianie zwierzyny', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('znajdowanie drogi', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('znajdowanie drogi', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('budowa obozu', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('budowa obozu', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('znajomość roślin i grzybów', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('znajomość roślin i grzybów', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('uprawa', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('uprawa', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('znajomość zwierząt', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('znajomość zwierząt', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('tresura', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('tresura', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('opieka', 1, 'Ogólna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
+    ('opieka', 1, 'Fizyczna', 'umiejętność szczegółowa', 'umiejętność', 'powszechna', NULL, NULL);
 
 --test:
 SELECT * FROM Umiejetnosci;

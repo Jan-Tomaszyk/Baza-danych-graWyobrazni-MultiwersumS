@@ -1223,7 +1223,7 @@ ALTER TABLE Umiejetnosci
 
 ALTER TABLE Umiejetnosci
     ADD CONSTRAINT Lista_Dostepnosc_Umiejetnosci
-    CHECK (Dostepnosc IN ('zaginiona', 'rzadka', 'powszechna'));
+    CHECK (Dostepnosc IN ('zaginiona', 'nierzadka', 'rzadka', 'powszechna'));
 
 -- Waluta
 ALTER TABLE Waluta
