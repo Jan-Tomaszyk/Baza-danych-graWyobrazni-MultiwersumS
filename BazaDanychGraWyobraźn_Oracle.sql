@@ -203,7 +203,7 @@ CREATE TABLE Przedmioty
     Przed_Opis                         VARCHAR2(255),
     Przed_Cena_domyslna_glowna_waluta  NUMBER(21,2),
     Przed_Masa                         NUMBER(8,3),
-    Klasy_Przeciwnikow_Nazwa           VARCHAR2(255)
+    Posiadany_przez_Klase_Przeciwnikow           VARCHAR2(255)
 );
 
 ALTER TABLE Przedmioty
