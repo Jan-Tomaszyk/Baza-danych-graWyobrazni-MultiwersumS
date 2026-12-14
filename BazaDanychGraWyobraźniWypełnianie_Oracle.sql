@@ -2704,7 +2704,7 @@ INSERT INTO Rangi_klasowe
         'Mistrz', NULL
     );
 SELECT * FROM Rangi_klasowe;
-    SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz';
+    --SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz';
 SELECT * FROM Rangi_klasowe;
 
 ---rangi rycerza
@@ -2856,7 +2856,7 @@ dostęp do legendarnych broni w zbrojowni(=) |
         'Mistrz', NULL
     );
 SELECT * FROM Rangi_klasowe WHERE Klasy_Nazwa = 'Rycerz';
-    SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz'; 
+    --SET Nazwa = Nazwa WHERE Nazwa = 'Nowicjusz'; 
 SELECT * FROM Rangi_klasowe WHERE Klasy_Nazwa = 'Rycerz';
 
 -- ==========================================
@@ -4831,7 +4831,7 @@ INSERT
         77453, 0,
         3, 'Mag', 'Zaawansowany mag', 1        
     );
-UPDATE Postacie SET Sila_poziom_1=Sila_poziom_1 WHERE Gracz_Nick IS NULL
+--UPDATE Postacie SET Sila_poziom_1=Sila_poziom_1 WHERE Gracz_Nick IS NULL
 SELECT * FROM Klasa_postaci;
 
 -- -- 1.1.3 sprawdzanie:  cech i statystyk (naturalnych) postaci
@@ -5045,7 +5045,7 @@ INSERT
         4, 'Rycerz', 'Nowicjusz', 1
     );
 --prowokujemy wyliczenie punktów klasowych z cech
-UPDATE Postacie SET Sila_z_awansow=Sila_z_awansow WHERE Imie='Michal' 
+--UPDATE Postacie SET Sila_z_awansow=Sila_z_awansow WHERE Imie='Michal' 
 
 -- -- 1.2.5 sprawdzanie:  cech i statystyk (naturalnych) postaci
 
