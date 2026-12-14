@@ -1,30 +1,5 @@
-Error starting at line : 2 886 in command -
-INSERT
-    INTO Bronie 
-    (
-        Przed_Nazwa, Bron_Kategoria_Obrazen,
-        Bron_Wplywy,
-        Bron_Dwurecznosc,
-        Bron_Minimalny_poziom_Umiej, Bron_Minimalna_sila,
-        Bron_dlugosc_cm, Bron_dlugosc_uchwytu_cm, Bron_zasieg,
-        Umiejetnosci_Nazwa
-    )
-    VALUES
-    (
-        'Stalowa maczuga', 'Obuchowa',
-        '',
-        1,
-        1, 8.14,
-        100, 30, NULL,
-        'Maczugi'
-    )
-Error report -
-ORA-02291: naruszono więzy spójności (SBD164103.BRONIE_UMIEJETNOSCI_FK) - nie znaleziono klucza nadrzędnego
-
-https://docs.oracle.com/error-help/db/ora-02291/
-
-More Details :
-https://docs.oracle.com/error-help/db/ora-02291/
+rozwiązania:
+wprowadź umiejętność: Maczugi
 
 Error starting at line : 2 907 in command -
 INSERT INTO Przedmioty (Przed_Nazwa, Przed_Efekty, Przed_Opis, Przed_Cena_domyslna_glowna_waluta, Przed_Masa, Posiadany_przez_Klase_Przeciwnikow) VALUES
