@@ -1276,7 +1276,17 @@ INSERT
         'Kije Elastyczne', 1, 'Fizyczna',
         'specjalizacja', 'umiejętność', 'powszechna'
     );
-
+INSERT
+    INTO Umiejetnosci
+    (
+        Nazwa, Poboczna, Natura,
+        Rodzaj, Samodzielnosc, Dostepnosc
+    )
+    VALUES
+    (
+        'Maczugi', 1, 'Fizyczna',
+        'umiejętność szczegółowa', 'umiejętność', 'powszechna'
+    );
 --- Walka dystansowa(+1)
 INSERT
     INTO Umiejetnosci
@@ -2218,12 +2228,12 @@ INSERT
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Ciemność', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Ciemność', 0, 'Magia', 'atrybut', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Cieni', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Cieni', 0, 'Magia', 'atrybut', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -2238,7 +2248,7 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia dymu', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Magia dymu', 0, 'Magia', 'atrybut', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -2248,12 +2258,12 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia wybuchu', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Magia wybuchu', 0, 'Magia', 'atrybut', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia dźwięku', 0, 'Magia', 'atrybut', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Magia dźwięku', 0, 'Magia', 'atrybut', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -2318,7 +2328,7 @@ VALUES
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
 VALUES
-    ('Magia pocisku', 0, 'Magia', 'typ', 'umiejętność', 'powszechna/rzadka', NULL, NULL);
+    ('Magia pocisku', 0, 'Magia', 'typ', 'umiejętność', 'nierzadka', NULL, NULL);
 
 INSERT INTO Umiejetnosci
     (Nazwa, Poboczna, Natura, Rodzaj, Samodzielnosc, Dostepnosc, Opis_fabularny, Opis_praktyczny)
@@ -3115,21 +3125,21 @@ SELECT * FROM Bronie;
 -- I.5.A. Kategorie_technik 
 -- ==========================================
 
-INSERT INTO Kategorie_technik(nazwa, opis) 
+INSERT INTO Kategoria_techniki(Nazwa, Opis) 
     VALUES ('Techniki walki', 'Techniki związane z walką wręcz i użyciem broni białej');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki obrażeniowe', 'Techniki zadające obrażenia');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki obszarowe', 'Techniki wpływające na obszar');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki osłabienia', 'Techniki wywierające (negatywny) wpływ na przeciwnika');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki wsparcia', 'Techniki wywierające (pozytywny) wpływ na używającego lub sojusznika');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki blokujące i bariery', 'Techniki tworzące blokady i bariery przed atakami przeciwnika, chroniące przed obrażeniami lub ograniczające ruch');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki informacyjne', 'Techniki zbierające/przekazujące informacje');
-INSERT INTO Kategorie_technik(nazwa, opis)
+INSERT INTO Kategoria_techniki(Nazwa, Opis)
     VALUES ('Techniki świętej magii', 'Techniki świętej magii');
 
 -- ==========================================
@@ -3154,7 +3164,7 @@ INSERT INTO Techniki
         0, NULL,
         16, NULL,
         'Zamach maczugą na przeciwnika',
-        '', 'K6', NULL,
+        'K6', '=sukcesu', NULL,
         '',
         0, 'Podstawowy',
         0,0,0,
@@ -3179,7 +3189,7 @@ INSERT INTO Techniki
         0, NULL,
         16, NULL,
         'Pchnięcie maczugą na przeciwnika',
-        '', 'K8', NULL,
+        'K8', '=sukcesu', NULL,
         '',
         3, 'Podstawowy',
         0,0,0,
@@ -3188,307 +3198,307 @@ INSERT INTO Techniki
 
 -- Giga miecz Musica
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Giga miecz Musica: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie giganta', '', 'K6', NULL, '', 10, 'Podstawowy', 0, 0, 0, 'Miecze');
+('Giga miecz Musica: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie giganta', 'K6', '=sukcesu', NULL, '', 10, 'Podstawowy', 0, 0, 0, 'Miecze');
 
 -- Pika
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Pika: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie piką', '', 'K6', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Pika: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie piką', 'K6', '=sukcesu', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Halabarda (Siła: 15.41)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Halabarda: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie halabardą', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabarda: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie halabardą', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabarda: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Szybkie dźgnięcie ostrzem', '', 'K6', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabarda: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Mocne pchnięcie ostrzem', '', 'K6', NULL, '', 6, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Halabarda: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie halabardą', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabarda: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie halabardą', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabarda: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Szybkie dźgnięcie ostrzem', 'K6', '=sukcesu', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabarda: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Mocne pchnięcie ostrzem', 'K6', '=sukcesu', NULL, '', 6, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Gizarma (Siła: 12.64)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Gizarma: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelazną kulą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Gizarma: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelazną kulą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Guandao (Siła: 12.06)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Guandao: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zakrzywionym ostrzem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Guandao: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zakrzywionym ostrzem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Diamentowy kostur (Siła: 11.17)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Diamentowy kostur: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wzmocnionym kostrem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
+('Diamentowy kostur: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wzmocnionym kostrem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
 
 -- Giga miecz (zbroja purygatora/oczyszczenia) (Siła: 10.00)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Giga miecz (zbroja purygatora/oczyszczenia): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie giganta', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze');
+('Giga miecz (zbroja purygatora/oczyszczenia): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie giganta', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze');
 
 -- Diamentowy młot mjolnirski (Siła: 18.32)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Diamentowy młot mjolnirski: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem', '', 'K6', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Maczugi');
+('Diamentowy młot mjolnirski: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem', 'K6', '=sukcesu', NULL, '', 5, 'Podstawowy', 0, 0, 0, 'Maczugi');
 
 -- Halabarda krótka (Siła: 8.84)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Halabarda krótka: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótką halabardą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Halabarda krótka: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótką halabardą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Ōtsuchi (Siła: 8.79)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Ōtsuchi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie Ōtsuchi', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Ōtsuchi: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie Ōtsuchi', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Ōtsuchi: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie ostrzem Ōtsuchi', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Ōtsuchi: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie ostrzem Ōtsuchi', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
+('Ōtsuchi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie Ōtsuchi', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Ōtsuchi: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie Ōtsuchi', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Ōtsuchi: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie ostrzem Ōtsuchi', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Ōtsuchi: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie ostrzem Ōtsuchi', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa');
 
 -- Stalowa maczuga (Siła: 8.14)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Stalowa maczuga: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Zamach maczugą na przeciwnika', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Stalowa maczuga: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie maczugą na przeciwnika', '', 'K8', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
+('Stalowa maczuga: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Zamach maczugą na przeciwnika', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Stalowa maczuga: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie maczugą na przeciwnika', 'K8', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
 
 -- Wielka maczuga (drewniana) (Siła: 8.11)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Wielka maczuga (drewniana): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wielką maczugą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Wielka maczuga (drewniana): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie wielką maczugą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Wielka maczuga (drewniana): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie końcem maczugi', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Wielka maczuga (drewniana): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie końcem maczugi', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Maczugi');
+('Wielka maczuga (drewniana): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wielką maczugą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Wielka maczuga (drewniana): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie wielką maczugą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Wielka maczuga (drewniana): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie końcem Maczugi', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Wielka maczuga (drewniana): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie końcem Maczugi', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Maczugi');
 
 -- Cep (Siła: 9.00)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Cep: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie cepem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
+('Cep: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie cepem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi');
 
 -- Miecz łańcuchowy szeroki (Hiroshiego) (Siła: 7.50)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Miecz łańcuchowy szeroki (Hiroshiego): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem łańcuchowym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Łańcuchowa');
+('Miecz łańcuchowy szeroki (Hiroshiego): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem łańcuchowym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Łańcuchowa');
 
 -- Nagamaki (Siła: 6.00)
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Nagamaki: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie nagamaki', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Prosty kostur z lakrimą: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z lakrimą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosty kostur z lakrimą: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z lakrimą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosty kostur z lakrimą: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z lakrimą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosty kostur z lakrimą: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z lakrimą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kanabo: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kanabo', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie halabardopórem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie halabardopórem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie halabardopórem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie halabardopórem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Miecz szeroki (Eisenmeteor): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem Eisenmeteor', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz szeroki (Eisenmeteor): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem Eisenmeteor', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz szeroki (Eisenmeteor): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem Eisenmeteor', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz szeroki (Eisenmeteor): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem Eisenmeteor', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Diamentowa włócznia (hasta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentową włócznią', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Diamentowa włócznia (hasta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentową włócznią (powtórzone)', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Diamentowa włócznia (hasta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie diamentową włócznią', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Diamentowa włócznia (hasta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie diamentową włócznią', '', 'K6', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Kopia: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kopią', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Kopia: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kopią', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Kopia: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kopią', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Kostur z drzewa smoczykwiatu z lakrimą: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu z lakrimą: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu z lakrimą: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu z lakrimą: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kosa bojowa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kosą bojową', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa bojowa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kosą bojową', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa bojowa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kosą bojową', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa bojowa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kosą bojową', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Berdysz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie berdyszem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Berdysz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie berdyszem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Berdysz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie berdyszem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Nagamaki: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie nagamaki', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Prosty kostur z lakrimą: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z lakrimą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosty kostur z lakrimą: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z lakrimą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosty kostur z lakrimą: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z lakrimą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosty kostur z lakrimą: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z lakrimą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kanabo: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kanabo', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie halabardopórem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie halabardopórem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie halabardopórem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Halabardopór (topór z oboma dodatkami (młot a nie hak!) i długość halabardy) "poleaxe": Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie halabardopórem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Miecz szeroki (Eisenmeteor): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem Eisenmeteor', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz szeroki (Eisenmeteor): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem Eisenmeteor', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz szeroki (Eisenmeteor): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem Eisenmeteor', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz szeroki (Eisenmeteor): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem Eisenmeteor', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Diamentowa włócznia (hasta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentową włócznią', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Diamentowa włócznia (hasta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentową włócznią (powtórzone)', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Diamentowa włócznia (hasta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie diamentową włócznią', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Diamentowa włócznia (hasta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie diamentową włócznią', 'K6', '=sukcesu', NULL, '', 4, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Kopia: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kopią', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Kopia: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kopią', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Kopia: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kopią', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Kostur z drzewa smoczykwiatu z lakrimą: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu z lakrimą: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu z lakrimą: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu z lakrimą: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kosa bojowa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kosą bojową', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa bojowa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kosą bojową', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa bojowa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kosą bojową', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa bojowa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kosą bojową', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Berdysz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie berdyszem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Berdysz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie berdyszem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Berdysz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie berdyszem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Berdysz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie berdyszem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Odachi (przykład): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie odachią', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Odachi (przykład): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie odachią', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Odachi (przykład): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie odachią', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Odachi (przykład): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie odachią', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Bec de Corbin (oskard dwuręczny): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie bec de corbin', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Bec de Corbin (oskard dwuręczny): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie bec de corbin', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Bec de Corbin (oskard dwuręczny): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie bec de corbin', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Bec de Corbin (oskard dwuręczny): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie bec de corbin', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Miecz wielki (zweihaender): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zweihanderem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz wielki (zweihaender): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie zweihanderem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz wielki (zweihaender): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zweihanderem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz wielki (zweihaender): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zweihanderem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Kostur czaszki: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem czaszki', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur czaszki: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem czaszki', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur czaszki: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem czaszki', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur czaszki: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem czaszki', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Bicz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie biczem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Bicz'),
-('Bicz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie biczem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Bicz'),
-('Bicz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie końcem bicza', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Bicz'),
-('Bicz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie końcem bicza', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Bicz'),
-('Kiścień: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kiścieniem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kiścień: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kiścieniem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kiścień: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kiścieniem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kiścień: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kiścieniem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Biały kostur (nabech): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie białym kostrem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Biały kostur (nabech): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie białym kostrem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Biały kostur (nabech): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie białym kostrem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Biały kostur (nabech): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie białym kostrem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Quarterstaff: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie quarterstaffem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Quarterstaff: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie quarterstaffem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Quarterstaff: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie quarterstaffem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Quarterstaff: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie quarterstaffem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Naginata: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie naginatą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Naginata: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie naginatą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Naginata: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie naginatą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Naginata: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie naginatą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Żelazny dwuręczny topór: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelaznym dwuręcznym toporem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Żelazny dwuręczny topór: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie żelaznym dwuręcznym toporem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Żelazny dwuręczny topór: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelaznym dwuręcznym toporem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Żelazny dwuręczny topór: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelaznym dwuręcznym toporem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Claymore (wielki): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie claymorem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Berdysz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie berdyszem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Odachi (przykład): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie odachią', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Odachi (przykład): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie odachią', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Odachi (przykład): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie odachią', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Odachi (przykład): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie odachią', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Bec de Corbin (oskard dwuręczny): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie bec de corbin', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Bec de Corbin (oskard dwuręczny): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie bec de corbin', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Bec de Corbin (oskard dwuręczny): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie bec de corbin', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Bec de Corbin (oskard dwuręczny): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie bec de corbin', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Miecz wielki (zweihaender): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zweihanderem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz wielki (zweihaender): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie zweihanderem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz wielki (zweihaender): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zweihanderem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz wielki (zweihaender): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zweihanderem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Kostur czaszki: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem czaszki', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur czaszki: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem czaszki', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur czaszki: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem czaszki', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur czaszki: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem czaszki', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Bicz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie biczem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Bicz'),
+('Bicz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie biczem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Bicz'),
+('Bicz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie końcem bicza', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Bicz'),
+('Bicz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie końcem bicza', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Bicz'),
+('Kiścień: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kiścieniem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kiścień: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kiścieniem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kiścień: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kiścieniem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kiścień: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kiścieniem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Biały kostur (nabech): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie białym kostrem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Biały kostur (nabech): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie białym kostrem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Biały kostur (nabech): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie białym kostrem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Biały kostur (nabech): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie białym kostrem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Quarterstaff: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie quarterstaffem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Quarterstaff: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie quarterstaffem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Quarterstaff: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie quarterstaffem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Quarterstaff: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie quarterstaffem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Naginata: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie naginatą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Naginata: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie naginatą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Naginata: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie naginatą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Naginata: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie naginatą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Żelazny dwuręczny topór: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelaznym dwuręcznym toporem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Żelazny dwuręczny topór: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie żelaznym dwuręcznym toporem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Żelazny dwuręczny topór: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelaznym dwuręcznym toporem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Żelazny dwuręczny topór: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelaznym dwuręcznym toporem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Claymore (wielki): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie claymorem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Claymore (wielki): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie claymorem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Claymore (wielki): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie claymorem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Claymore (wielki): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie claymorem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Żelazna siekiera: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelazną siekierą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Żelazna siekiera: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie żelazną siekierą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Żelazna siekiera: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelazną siekierą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Claymore (wielki): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie claymorem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Claymore (wielki): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie claymorem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Claymore (wielki): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie claymorem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Żelazna siekiera: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelazną siekierą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Żelazna siekiera: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie żelazną siekierą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Żelazna siekiera: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelazną siekierą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Żelazna siekiera: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelazną siekierą', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Diamentowy kij (pałka prosta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentowym kijem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Diamentowy kij (pałka prosta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie diamentowym kijem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Diamentowy kij (pałka prosta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie diamentowym kijem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Diamentowy kij (pałka prosta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie diamentowym kijem', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot lucerski (specyficzny młot dwuręczny): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem lucerskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot lucerski (specyficzny młot dwuręczny): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie młotem lucerskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot lucerski (specyficzny młot dwuręczny): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie młotem lucerskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot lucerski (specyficzny młot dwuręczny): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie młotem lucerskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Topór runiczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem runicznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór runiczny: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem runicznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór runiczny: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem runicznym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór runiczny: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem runicznym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Kosa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kosą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kosą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kosą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Kosa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kosą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Topór duński: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem duńskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór duński: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem duńskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór duński: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem duńskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór duński: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem duńskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Włócznia (hasta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie włócznią', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Żelazna siekiera: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelazną siekierą', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Diamentowy kij (pałka prosta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentowym kijem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Diamentowy kij (pałka prosta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie diamentowym kijem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Diamentowy kij (pałka prosta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie diamentowym kijem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Diamentowy kij (pałka prosta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie diamentowym kijem', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot lucerski (specyficzny młot dwuręczny): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem lucerskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot lucerski (specyficzny młot dwuręczny): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie młotem lucerskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot lucerski (specyficzny młot dwuręczny): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie młotem lucerskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot lucerski (specyficzny młot dwuręczny): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie młotem lucerskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Topór runiczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem runicznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór runiczny: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem runicznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór runiczny: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem runicznym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór runiczny: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem runicznym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Kosa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kosą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kosą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kosą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Kosa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kosą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Topór duński: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem duńskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór duński: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem duńskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór duński: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem duńskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór duński: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem duńskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Włócznia (hasta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie włócznią', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Włócznia (hasta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie włócznią (powtórzone)', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Włócznia (hasta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie włócznią', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Włócznia (hasta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie włócznią', '', 'K6', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Krótki obosieczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim obosiecznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Lanca: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lancą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Lanca: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lancą (powtórzone)', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Lanca: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie lancą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Lanca: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie lancą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
-('Miecz długi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem długim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz długi: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem długim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz długi: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem długim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Włócznia (hasta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie włócznią (powtórzone)', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Włócznia (hasta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie włócznią', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Włócznia (hasta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie włócznią', 'K6', '=sukcesu', NULL, '', 3, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Krótki obosieczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim obosiecznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Lanca: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lancą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Lanca: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lancą (powtórzone)', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Lanca: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie lancą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Lanca: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie lancą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Broń Drzewcowa'),
+('Miecz długi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem długim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz długi: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem długim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz długi: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem długim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Miecz długi: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem długim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Kostur z drzewa smoczykwiatu: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur z drzewa smoczykwiatu: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z drzewa smoczykwiatu', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Miecz długi: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem długim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Kostur z drzewa smoczykwiatu: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur z drzewa smoczykwiatu: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem z drzewa smoczykwiatu', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Ararebo (tetsubō): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie ararebo', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Ararebo (tetsubō): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie ararebo', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Ararebo (tetsubō): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie ararebo', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Ararebo (tetsubō): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie ararebo', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Szeroki topór z kolcem: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szerokim toporem z kolcem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Szeroki topór z kolcem: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie szerokim toporem z kolcem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Szeroki topór z kolcem: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szerokim toporem z kolcem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Szeroki topór z kolcem: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szerokim toporem z kolcem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Młot bojowy: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem bojowym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot bojowy: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie młotem bojowym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot bojowy: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie młotem bojowym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Młot bojowy: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie młotem bojowym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kostur: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Katana: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie katana', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Katana: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie katana', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Katana: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie katana', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Katana: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie katana', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Topór jednoręczny z kolcem tylnym: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem jednoręcznym z kolcem tylnym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny z kolcem tylnym: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie toporem jednoręcznym z kolcem tylnym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny z kolcem tylnym: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem jednoręcznym z kolcem tylnym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny z kolcem tylnym: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem jednoręcznym z kolcem tylnym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem jednoręcznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem jednoręcznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem jednoręcznym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór jednoręczny: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem jednoręcznym', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Koncerz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie konserzem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Koncerz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie konserzem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Koncerz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie konserzem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Koncerz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie konserzem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Topór "łamacz zaklęć" (maginium): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem "łamacz zaklęć"', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór "łamacz zaklęć" (maginium): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem "łamacz zaklęć"', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór "łamacz zaklęć" (maginium): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem "łamacz zaklęć"', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Topór "łamacz zaklęć" (maginium): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem "łamacz zaklęć"', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
-('Miecz rycerski: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem rycerskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz rycerski: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem rycerskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz rycerski: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem rycerskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz rycerski: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem rycerskim', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Buława: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie buławą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Buława: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie buławą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Buława: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie buławą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Buława: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie buławą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosta drewniana pałka: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie prostą drewnianą pałką', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosta drewniana pałka: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie prostą drewnianą pałką', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosta drewniana pałka: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie prostą drewnianą pałką', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Prosta drewniana pałka: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie prostą drewnianą pałką', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Szabla (Karabela Ila): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szablą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szabla (Karabela Ila): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie szablą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szabla (Karabela Ila): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szablą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szabla (Karabela Ila): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szablą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Żelazny zakrzywiony sztylet: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelaznym zakrzywionym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Żelazny zakrzywiony sztylet: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie żelaznym zakrzywionym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Żelazny zakrzywiony sztylet: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelaznym zakrzywionym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Żelazny zakrzywiony sztylet: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelaznym zakrzywionym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Lewak: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lewakiem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Lewak: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie lewakiem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Lewak: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie lewakiem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Lewak: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie lewakiem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Nunczako: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie nunczako', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Nunczako'),
-('Nunczako: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie nunczako', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Nunczako'),
-('Nunczako: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie nunczako', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Nunczako'),
-('Nunczako: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie nunczako', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Nunczako'),
-('Kij krótki (pałka prosta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim kijem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kij krótki (pałka prosta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie krótkim kijem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kij krótki (pałka prosta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie krótkim kijem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Kij krótki (pałka prosta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie krótkim kijem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Diamentowe ostrze (bez reszty miecza): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentowym ostrzem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Zatruty sztylet: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zatrutym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zatruty sztylet: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie zatrutym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zatruty sztylet: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zatrutym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zatruty sztylet: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zatrutym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zardzewiały sztylet (krótki): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zardzewiałym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zardzewiały sztylet (krótki): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie zardzewiałym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zardzewiały sztylet (krótki): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zardzewiałym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Zardzewiały sztylet (krótki): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zardzewiałym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Puginał: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie puginałem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Puginał: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie puginałem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Puginał: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie puginałem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Puginał: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie puginałem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Szpada: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szpadą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szpada: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie szpadą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szpada: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szpadą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Szpada: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szpadą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Tonfa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie tonfą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
-('Tonfa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie tonfą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
-('Tonfa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie tonfą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Tonfa'),
-('Tonfa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie tonfą', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Tonfa'),
-('Sztylet z maginium: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie sztyletem z maginium', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Sztylet z maginium: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie sztyletem z maginium', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Sztylet z maginium: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie sztyletem z maginium', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Ararebo (tetsubō): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie ararebo', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Ararebo (tetsubō): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie ararebo', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Ararebo (tetsubō): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie ararebo', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Ararebo (tetsubō): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie ararebo', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Szeroki topór z kolcem: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szerokim toporem z kolcem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Szeroki topór z kolcem: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie szerokim toporem z kolcem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Szeroki topór z kolcem: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szerokim toporem z kolcem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Szeroki topór z kolcem: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szerokim toporem z kolcem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Młot bojowy: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie młotem bojowym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot bojowy: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie młotem bojowym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot bojowy: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie młotem bojowym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Młot bojowy: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie młotem bojowym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kostrem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie kostrem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie kostrem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kostur: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie kostrem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Katana: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie katana', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Katana: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie katana', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Katana: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie katana', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Katana: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie katana', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Topór jednoręczny z kolcem tylnym: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem jednoręcznym z kolcem tylnym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny z kolcem tylnym: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Kolne uderzenie toporem jednoręcznym z kolcem tylnym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny z kolcem tylnym: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem jednoręcznym z kolcem tylnym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny z kolcem tylnym: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem jednoręcznym z kolcem tylnym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem jednoręcznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem jednoręcznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem jednoręcznym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór jednoręczny: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem jednoręcznym', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Koncerz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie konserzem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Koncerz: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie konserzem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Koncerz: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie konserzem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Koncerz: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie konserzem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Topór "łamacz zaklęć" (maginium): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie toporem "łamacz zaklęć"', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór "łamacz zaklęć" (maginium): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie toporem "łamacz zaklęć"', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór "łamacz zaklęć" (maginium): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie toporem "łamacz zaklęć"', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Topór "łamacz zaklęć" (maginium): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie toporem "łamacz zaklęć"', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Topory'),
+('Miecz rycerski: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem rycerskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz rycerski: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie mieczem rycerskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz rycerski: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie mieczem rycerskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz rycerski: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie mieczem rycerskim', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Buława: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie buławą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Buława: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie buławą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Buława: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie buławą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Buława: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie buławą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosta drewniana pałka: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie prostą drewnianą pałką', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosta drewniana pałka: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie prostą drewnianą pałką', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosta drewniana pałka: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie prostą drewnianą pałką', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Prosta drewniana pałka: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie prostą drewnianą pałką', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Szabla (Karabela Ila): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szablą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szabla (Karabela Ila): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie szablą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szabla (Karabela Ila): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szablą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szabla (Karabela Ila): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szablą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Żelazny zakrzywiony sztylet: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie żelaznym zakrzywionym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Żelazny zakrzywiony sztylet: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie żelaznym zakrzywionym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Żelazny zakrzywiony sztylet: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie żelaznym zakrzywionym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Żelazny zakrzywiony sztylet: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie żelaznym zakrzywionym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Lewak: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie lewakiem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Lewak: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie lewakiem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Lewak: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie lewakiem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Lewak: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie lewakiem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Nunczako: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie nunczako', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Nunczako'),
+('Nunczako: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie nunczako', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Nunczako'),
+('Nunczako: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie nunczako', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Nunczako'),
+('Nunczako: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie nunczako', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Nunczako'),
+('Kij krótki (pałka prosta): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim kijem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kij krótki (pałka prosta): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie krótkim kijem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kij krótki (pałka prosta): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie krótkim kijem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Kij krótki (pałka prosta): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie krótkim kijem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Diamentowe ostrze (bez reszty miecza): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie diamentowym ostrzem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Zatruty sztylet: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zatrutym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zatruty sztylet: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie zatrutym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zatruty sztylet: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zatrutym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zatruty sztylet: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zatrutym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zardzewiały sztylet (krótki): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie zardzewiałym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zardzewiały sztylet (krótki): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie zardzewiałym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zardzewiały sztylet (krótki): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie zardzewiałym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Zardzewiały sztylet (krótki): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie zardzewiałym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Puginał: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie puginałem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Puginał: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie puginałem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Puginał: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie puginałem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Puginał: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie puginałem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Szpada: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie szpadą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szpada: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie szpadą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szpada: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie szpadą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Szpada: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie szpadą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Tonfa: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie tonfą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
+('Tonfa: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Obuchowe uderzenie tonfą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
+('Tonfa: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie tonfą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Tonfa'),
+('Tonfa: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie tonfą', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Tonfa'),
+('Sztylet z maginium: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie sztyletem z maginium', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Sztylet z maginium: Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie sztyletem z maginium', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Sztylet z maginium: Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie sztyletem z maginium', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Sztylet z maginium: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie sztyletem z maginium', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Kama (mała kosa): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kamą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
-('Mały sztylet (~10-15cm): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie małym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Mały sztylet (~10-15cm): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie małym sztyletem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Mały sztylet (~10-15cm): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie małym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Mały sztylet (~10-15cm): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie małym sztyletem', '', 'K6', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
-('Krótki miecz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim mieczem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Półtoraręczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie półtoraręcznym', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Wakizashi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wakizashi', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('"Katana" jednoręczna: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie katana jednoręczną', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Sztylet z maginium: Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie sztyletem z maginium', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Kama (mała kosa): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie kamą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Kosy'),
+('Mały sztylet (~10-15cm): Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie małym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Mały sztylet (~10-15cm): Machnięcie 2', 'bazowa', 0, NULL, 16, NULL, 'Szarpane uderzenie małym sztyletem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Mały sztylet (~10-15cm): Dźgnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Dźgnięcie małym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Mały sztylet (~10-15cm): Pchnięcie', 'zaawansowana', 0, NULL, 16, NULL, 'Pchnięcie małym sztyletem', 'K6', '=sukcesu', NULL, '', 2, 'Podstawowy', 0, 0, 0, 'Sztylety'),
+('Krótki miecz: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie krótkim mieczem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Półtoraręczny: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie półtoraręcznym', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Wakizashi: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie wakizashi', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('"Katana" jednoręczna: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie katana jednoręczną', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
 INSERT INTO Techniki (Nazwa, Typ, Bazowy_koszt_w_manie, Modyfikatory_kosztu_w_manie, Bazowy_koszt_w_energii, Modyfikatory_kosztu_w_energii, Efekt, Test_sukcesu, Test_trafienia, Test_na_zniszczenie, Wymagania_specjalne, Minimalny_poziom_nauki, Stopien_zaawansowania, Wymaga_nauczyciela, Wymaga_dodatkowego_treningu, Wymaga_nauki_z_ksiegii, Umiejetnosci_Nazwa) VALUES
-('Półszabla: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie półszablą', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Rapier: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie rapierem', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Miecz hakowy chiński: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem hakowym chińskim', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Cinquedea: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie cinquedea', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
-('Sai: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie sai', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
-('Łamacz mieczy: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie łamaczem mieczy', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
-('Haladie: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie haladie', '', 'K6', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze');
+('Półszabla: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie półszablą', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Rapier: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie rapierem', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Miecz hakowy chiński: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie mieczem hakowym chińskim', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Cinquedea: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie cinquedea', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze'),
+('Sai: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie sai', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Tonfa'),
+('Łamacz mieczy: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie łamaczem mieczy', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Maczugi'),
+('Haladie: Machnięcie', 'bazowa', 0, NULL, 16, NULL, 'Machnięcie haladie', 'K6', '=sukcesu', NULL, '', 1, 'Podstawowy', 0, 0, 0, 'Miecze');
 
 -- ==========================================
 -- I.5.C. Techniki_Kategorie 
