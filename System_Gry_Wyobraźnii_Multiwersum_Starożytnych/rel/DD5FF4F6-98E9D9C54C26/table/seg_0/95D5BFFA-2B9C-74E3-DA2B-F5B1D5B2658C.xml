@@ -539,15 +539,16 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Rasy_Nazwa" id="54112022-B5FC-AC86-BFAA-34B78E89557A">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>D520425A-8926-BAED-9614-104147AE7CB3</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>256</dataTypeSize>
-<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>

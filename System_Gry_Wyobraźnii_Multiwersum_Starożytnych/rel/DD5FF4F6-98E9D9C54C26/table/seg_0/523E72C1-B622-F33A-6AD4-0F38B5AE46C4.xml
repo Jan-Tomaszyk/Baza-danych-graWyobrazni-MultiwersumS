@@ -62,7 +62,7 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="7E495E83-179C-16B0-5DE3-37290C01E06F" name="Punkty_Klasowe_PKv1">
+<ind_PK_UK id="7E495E83-179C-16B0-5DE3-37290C01E06F" name="Punkty_Klasowe_PK">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
@@ -76,7 +76,7 @@
 <colUsage columnID="88FDD3A4-8CA2-D329-7163-B6522E43936A"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="79B79BE1-762A-79B7-3EDC-A6DF7AAFB1EE" name="Punkty_Klasowe_Klasy_FKv2">
+<ind_PK_UK id="79B79BE1-762A-79B7-3EDC-A6DF7AAFB1EE" name="Punkty_Klasowe_Klasy_FK">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <generatorID>D605D08D-7A8A-AC6C-8B9B-73F470E7468B</generatorID>

@@ -13,14 +13,15 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255</dataTypeSize>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>255,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="D51CAA76-4556-07F6-F839-F2A569E45952" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+<colAssociation fkAssociation="AC628E89-4754-36E3-4A30-E54ACAC4E55C" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
 </associations>
 </Column>
 <Column name="poziom" id="9F252C53-895B-4CA8-2CFF-4387B7CF63F0">
@@ -67,17 +68,6 @@
 <colUsage columnID="86A98219-65CD-FC6F-EEB6-93E63998CC4A"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="C901F6B3-8BF8-7E57-DBD4-459CB13B0661" name="Opanowane_Umiejetnosci_FK">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>C6C8F078-DDCE-283E-01F1-F7DF612F4C75</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<indexState>Foreign Key</indexState>
-<isSurrogateKey>false</isSurrogateKey>
-<indexColumnUsage>
-<colUsage columnID="86A98219-65CD-FC6F-EEB6-93E63998CC4A"/>
-</indexColumnUsage>
-</ind_PK_UK>
 <ind_PK_UK id="995BDCD3-2EB8-4DCC-BE9D-18ABDCEFAD6C" name="Opanowane_Postacie_FK">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -87,6 +77,16 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="87F177D0-1832-6692-C722-01952CC4C326"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="08450549-110A-C8FA-A882-1288234FD709" name="Opanowane_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="86A98219-65CD-FC6F-EEB6-93E63998CC4A"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

@@ -56,7 +56,15 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>C3E56104-1107-FE93-8C9F-19FCD1C80608</importedID>
+<constraintName>Bronie_Bron_Dwurecznosc_CK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
 <use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>32B77823-F46A-92A5-CA9B-E0B40AE6819A</domain>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -264,14 +272,15 @@
 <generatorID>3DC1EE03-7B7F-5971-2D59-5EE96CA56A54</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="2CD268B4-0186-603E-5CB9-1EA01583B1CB" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+<colAssociation fkAssociation="13063AD2-4E04-78AE-5B8A-A399A6484AE4" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
 </associations>
 </Column>
 <Column name="Broń_Kategoria_Obrażeń" id="8E309A90-E226-662E-7CD0-496DFA440631">
@@ -344,10 +353,9 @@
 <colUsage columnID="6C764346-8F89-0AD4-595B-26CD8CE00B54"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="44C97F22-8B34-1146-E8A2-D0590B7CDC9F" name="Bronie_Umiejetnosci_FK">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>7E8E5383-0CC0-9617-FEDF-9145474770A0</generatorID>
+<ind_PK_UK id="64D21AF5-849F-D15E-217F-2A1C1A858660" name="Bronie_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>

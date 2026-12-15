@@ -4,7 +4,7 @@
 <createdTime>2026-06-03 23:12:53 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <adequatelyNormalized>NO</adequatelyNormalized>
 <expectedVolumes>0</expectedVolumes>
@@ -22,7 +22,7 @@
 <createdTime>2026-06-05 20:25:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -33,7 +33,7 @@
 <createdTime>2026-06-05 20:27:52 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -44,7 +44,7 @@
 <createdTime>2026-06-05 20:30:59 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -55,7 +55,7 @@
 <createdTime>2026-06-05 20:28:11 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -67,7 +67,7 @@
 <createdTime>2026-06-05 20:33:00 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -78,7 +78,7 @@
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -90,7 +90,7 @@
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -101,7 +101,7 @@
 <createdTime>2026-06-05 20:28:12 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -112,7 +112,7 @@
 <createdTime>2026-06-05 20:36:21 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -124,7 +124,7 @@
 <createdTime>2026-06-05 20:36:22 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -136,7 +136,7 @@
 <createdTime>2026-11-19 23:26:18 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
@@ -147,7 +147,7 @@
 <createdTime>2026-11-19 23:26:49 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
@@ -157,7 +157,7 @@
 <createdTime>2026-11-19 23:26:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
@@ -167,7 +167,7 @@
 <createdTime>2026-11-19 23:27:05 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
@@ -178,7 +178,7 @@
 <createdTime>2026-11-19 23:27:16 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
@@ -189,7 +189,7 @@
 <createdTime>2026-11-19 23:27:25 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
@@ -201,24 +201,10 @@
 <generatorID>AA52BFA7-87C1-F471-FA43-3E56FFCB05E1</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <nullsAllowed>true</nullsAllowed>
 <referedAttribute>9EB098FD-D90C-330B-DA59-E5A0A88319DF</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="Nazwa2" id="7843ECAF-DD21-4352-8CE4-62E0CAA4DBB3">
-<createdBy>Jasiu</createdBy>
-<createdTime>2026-06-06 17:30:48 UTC</createdTime>
-<generatorID>262F86E1-3475-02F0-C315-D1EB5707C3BA</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
-</engineerTo>
-<nullsAllowed>true</nullsAllowed>
-<referedAttribute>3DC1EE03-7B7F-5971-2D59-5EE96CA56A54</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
@@ -230,7 +216,7 @@
 <createdTime>2026-06-05 20:26:42 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <engineerTo>
-<item key="AE2C2BE6-4EDE-9808-AE8C-99FD9782DC62" value="true"/>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

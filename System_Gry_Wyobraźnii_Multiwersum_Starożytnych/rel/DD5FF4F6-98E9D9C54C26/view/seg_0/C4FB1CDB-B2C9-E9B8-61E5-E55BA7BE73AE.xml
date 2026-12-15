@@ -1,0 +1,406 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE" name="kontrola_cech_postaci">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>073AAF48-9B4C-6593-6DE9-8DAAF83220F6</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[WITH Sumy as 
+(
+    SELECT
+        ID_postaci,
+        Imie,
+        Nazwisko,
+        ----
+        Poziom,   
+        (
+            Sila_poziom_1 
+            + Wytrzymalosc_poziom_1
+            + Kondycja_poziom_1
+            + Zrecznosc_poziom_1
+            + Zwinnosc_poziom_1
+            + Madrosc_poziom_1
+            + Inteligencja_poziom_1
+            + Charyzma_poziom_1
+            + Poboznosc_poziom_1
+            + Wola_poziom_1
+        ) AS SUMA_poziom_1,
+        (
+            Sila_z_awansow 
+            + Wytrzymalosc_z_awansow
+            + Kondycja_z_awansow
+            + Zrecznosc_z_awansow
+            + Zwinnosc_z_awansow
+            + Madrosc_z_awansow
+            + Inteligencja_z_awansow
+            + Charyzma_z_awansow
+            + Poboznosc_z_awansow
+            + Wola_z_awansow
+        ) AS SUMA_z_awansow,
+        10*(poziom-1) AS punkty_cech_z_awansow,
+        (
+            Sila_klasowa 
+            + Wytrzymalosc_klasowa
+            + Kondycja_klasowa
+            + Zrecznosc_klasowa
+            + Zwinnosc_klasowa
+            + Madrosc_klasowa
+            + Inteligencja_klasowa
+            + Charyzma_klasowa
+            + Poboznosc_klasowa
+            + Wola_klasowa
+        ) AS SUMA_klasowa
+        FROM Postacie 
+)
+SELECT 
+    s.ID_postaci,
+    s.Imie,
+    s.Nazwisko,
+    ----
+    s.SUMA_poziom_1,
+    50 AS oczekiwana_suma_poziom_1,
+    50-SUMA_poziom_1 AS do_przydzielenia_poziom_1,
+    ------
+    s.Poziom,
+    s.SUMA_z_awansow,
+    s.punkty_cech_z_awansow AS oczekiwana_suma_z_awansow,
+    s.punkty_cech_z_awansow-s.SUMA_z_awansow AS do_przydzielenia_z_awansow,
+    ----
+    s.SUMA_klasowa,
+    m.maksymalne_punkty_klasowe,
+    m.przykładowe_potrzebne_aktywne_klasy,
+    CASE
+        WHEN m.maksymalne_punkty_klasowe<s.SUMA_klasowa THEN 'wykryto ewidentny błąd'
+        WHEN m.maksymalne_punkty_klasowe=s.SUMA_klasowa THEN 'wykryto anomalię - zbadaj przyczynę'
+        ELSE 'nie wykryto poważnych błędów'
+    END AS czy_wykryto_ewidentny_błąd
+FROM Sumy s INNER JOIN maksymalne_punkty_cech_z_klas m ON s.ID_postaci=m.ID_postaci]]></userDefinedSQL>
+<parsed>true</parsed>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ID_postaci" id="306B30F9-66F7-2B5A-CF3B-4470F89875B3">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>ID_postaci</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Imie" id="DC769113-98B0-8B98-204A-5A108EE6AE1D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Imie</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwisko" id="306A5CBA-5969-7ED0-88E5-91C1158AD23A">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Nazwisko</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SUMA_poziom_1" id="080DF1E7-BBC2-EEE0-EB65-A534E8C40E4D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>SUMA_poziom_1</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="oczekiwana_suma_poziom_1" id="46F8B7C7-00DF-FF59-1C11-32F1A7DF1979">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>oczekiwana_suma_poziom_1</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>oczekiwana_suma_poziom_1</headerAlias>
+<expression>50</expression>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="do_przydzielenia_poziom_1" id="CF7BAADF-C1A0-C842-7F67-DBA376D9F9C4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>do_przydzielenia_poziom_1</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>do_przydzielenia_poziom_1</headerAlias>
+<expression>50-SUMA_poziom_1</expression>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Poziom" id="EF7F3C65-E00B-2FFB-0823-6C0DF8EDC76E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Poziom</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SUMA_z_awansow" id="EBDA31F8-51CA-A3B4-4B64-32038ED4E883">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>SUMA_z_awansow</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="AS" id="BAD33211-B5D8-8CD9-16D9-24B55C79FAD9">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>oczekiwana_suma_z_awansow</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>oczekiwana_suma_z_awansow</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="do_przydzielenia_z_awansow" id="2A43FBC1-8E24-AAA3-429E-0ADE777D6F8E">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>do_przydzielenia_z_awansow</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>do_przydzielenia_z_awansow</headerAlias>
+<expression>s.punkty_cech_z_awansow-s.SUMA_z_awansow</expression>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="SUMA_klasowa" id="149478D0-9BAA-15AF-F346-F4993377CF57">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>SUMA_klasowa</headerAlias>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="maksymalne_punkty_klasowe" id="ED8D02D5-C2CD-5300-FCCB-1C2F1F9ADFA9">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER</dataType>
+<headerAlias>maksymalne_punkty_klasowe</headerAlias>
+<reference>false</reference>
+<referencedColumnViewID>A99A3F4C-765B-02B2-70A8-C698848F93E4</referencedColumnViewID>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="przykładowe_potrzebne_aktywne_klasy" id="1380A230-53DE-1FB2-6210-586455ECF0EA">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>przykładowe_potrzebne_aktywne_klasy</headerAlias>
+<reference>false</reference>
+<referencedColumnViewID>CEF61CDE-DAC6-402D-2822-4F3A74C79610</referencedColumnViewID>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="czy_wykryto_ewidentny_błąd" id="CF80E85F-6030-CC69-8E47-0168A1F67D4C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>czy_wykryto_ewidentny_błąd</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>czy_wykryto_ewidentny_błąd</headerAlias>
+<expression>CASEWHENm.maksymalne_punkty_klasowe&lt;s.SUMA_klasowaTHEN&apos;wykryto ewidentny błąd&apos;WHENm.maksymalne_punkty_klasowe=s.SUMA_klasowaTHEN&apos;wykryto anomalię - zbadaj przyczynę&apos;ELSE&apos;nie wykryto poważnych błędów&apos;END</expression>
+<reference>false</reference>
+<viewID>C4FB1CDB-B2C9-E9B8-61E5-E55BA7BE73AE</viewID>
+</viewElement>
+</viewElements>
+<usedObjects>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C2D35D02-15F2-8C9D-98B6-7EA7AD130C56">
+<container>true</container>
+<tableName>maksymalne_punkty_cech_z_klas</tableName>
+<view>true</view>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="A99A3F4C-765B-02B2-70A8-C698848F93E4">
+<columnName>maksymalne_punkty_klasowe</columnName>
+<tableName>maksymalne_punkty_cech_z_klas</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="CEF61CDE-DAC6-402D-2822-4F3A74C79610">
+<columnName>przykładowe_potrzebne_aktywne_klasy</columnName>
+<tableName>maksymalne_punkty_cech_z_klas</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C">
+<container>true</container>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="A3B87C3F-D35C-2410-36E0-30A6531AF49E">
+<columnName>Charyzma_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EE809554-EDB8-4781-1636-8438AB34D522">
+<columnName>Kondycja_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="878C9104-E048-DAFF-767E-75CBA9BA1542">
+<columnName>Inteligencja_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="49DB5DD0-1CCA-194C-2978-D378886A711E">
+<columnName>Madrosc_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="F88A0612-2A4A-1093-86D9-CCC9370AC052">
+<columnName>Zwinnosc_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7A03390D-A503-AA14-8309-B4A728D73C3B">
+<columnName>Wytrzymalosc_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9A017190-04DC-3590-6924-99E2361E5BF5">
+<columnName>Sila_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80">
+<columnName>Imie</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="D8430D90-08B7-7335-F5A4-9493E73BFDE8">
+<columnName>Wola_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="77A72B25-6E85-7D80-33B5-9CD333533C2D">
+<columnName>Charyzma_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EE403D52-78E6-3233-80CC-FBBD40F157A9">
+<columnName>Sila_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="C4DA8033-D700-C438-783A-D38D95600B70">
+<columnName>Wola_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7609205C-60F2-EAB3-E39B-9E23DC5F9C84">
+<columnName>Madrosc_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="9E574367-F3E0-2F13-3B8A-9B0E3407F225">
+<columnName>Wytrzymalosc_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="F4F64BC4-72D8-1145-09CB-7248EBB1142E">
+<columnName>Zwinnosc_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7B575B20-B990-1B16-E476-436B3829C17D">
+<columnName>Charyzma_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="27CB68C1-48B6-E5C7-C8F2-2AE889884EF9">
+<columnName>Poboznosc_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="993BC05F-1133-B37C-D2D8-8E53E2D764C1">
+<columnName>Id_postaci</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="87A0E5F5-FCB6-96CE-1424-96B50256231B">
+<columnName>Zwinnosc_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="98E929DA-0689-1031-69AD-D178091D0929">
+<columnName>Madrosc_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="29FD2AE8-98A6-9717-650F-6F2A2AC1DCCF">
+<columnName>Inteligencja_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8013AA1C-E383-C4B5-7166-EA08D5FE1D58">
+<columnName>Nazwisko</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="3DF55205-D413-D492-8CE5-30DBFC8E0E6E">
+<columnName>Sila_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="A3863DE1-3DCD-72D3-F767-7F98253683C2">
+<columnName>Kondycja_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="E154AB8D-701A-6BB0-9E79-A31EADB0CBCC">
+<columnName>Poboznosc_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="EA73135B-BB25-03DF-43CC-361842AC2449">
+<columnName>Poboznosc_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="BAC9F862-4BA7-1D63-D7D0-05033CAA292F">
+<columnName>Zrecznosc_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="FBF9D7AB-9CF6-AEB7-F1AD-6E1366639739">
+<columnName>Wytrzymalosc_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="AAAC693A-404E-3AC9-7B3F-288E17096DFB">
+<columnName>Zrecznosc_klasowa</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="026AE671-B0F8-7F2E-D231-DFD242209C84">
+<columnName>Inteligencja_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8BD73829-F69D-8A60-9504-D6021DF65824">
+<columnName>Poziom</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="7D266CA1-104C-B7DE-A5C5-91FE49BFE1F0">
+<columnName>Zrecznosc_poziom_1</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="8EC2CF4E-21B1-CAEC-CE6F-AF4469C70BDE">
+<columnName>Kondycja_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="331164CD-732F-9327-C7BE-19E7DBCA88A8">
+<columnName>ID_postaci</columnName>
+<tableName>maksymalne_punkty_cech_z_klas</tableName>
+</UsedObject>
+<UsedObject class="oracle.dbtools.crest.swingui.editor.viewbuilder.SQLNameHelper" id="98FF555D-365E-6F5D-EF16-A70B3DDEB3FA">
+<columnName>Wola_z_awansow</columnName>
+<tableName>Postacie</tableName>
+</UsedObject>
+</usedObjects>
+</TableView>

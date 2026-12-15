@@ -153,7 +153,7 @@
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="C4EC1C1F-3C77-3829-B314-BE1BAE131051" name="Rangi_klasowe_PKv1">
+<ind_PK_UK id="C4EC1C1F-3C77-3829-B314-BE1BAE131051" name="Rangi_klasowe_PK">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
@@ -191,7 +191,7 @@
 <colUsage columnID="8C0EE595-AA5D-8698-11D8-723F3E8B9200"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="C692EC88-CF2F-FB9C-373F-5B79764ADFB4" name="Rangi_klasowe_Poprzednia_Ranga_FK">
+<ind_PK_UK id="C692EC88-CF2F-FB9C-373F-5B79764ADFB4" name="Rangi_klasowe_Klasy_FK">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>

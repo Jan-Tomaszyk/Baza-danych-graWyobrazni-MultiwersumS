@@ -374,9 +374,9 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>5845F824-7262-0FC7-66E0-D810AC767850</importedID>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>256</dataTypeSize>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>

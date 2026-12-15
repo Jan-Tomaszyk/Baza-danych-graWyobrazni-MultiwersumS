@@ -261,7 +261,7 @@
 <colUsage columnID="D11EA314-4989-4DB5-5AF0-28B52EA377C0"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="66D8ABAA-A8A9-3E2A-9307-A454473CE323" name="Pancerze_i_stroje_Przedmioty_FKv2">
+<ind_PK_UK id="66D8ABAA-A8A9-3E2A-9307-A454473CE323" name="Pancerze_i_stroje_Przedmioty_FK">
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <generatorID>891293CD-8750-3751-976C-7CA458C33636</generatorID>

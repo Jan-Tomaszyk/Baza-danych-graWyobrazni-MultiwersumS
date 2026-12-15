@@ -241,14 +241,15 @@
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>255</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="9A11C0C4-B65D-2498-1D31-5505E44FDFD0" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
+<colAssociation fkAssociation="179E75A1-62E0-88FD-E222-CE1DDBCAF27F" referredColumn="DE302B4D-DA96-E2DF-CA71-3E89D3FF1436"/>
 </associations>
 </Column>
 <Column name="Stopień_zaawansowania" id="FD9F8876-EDDE-8EF5-F203-8F30F971ED55">
@@ -361,17 +362,6 @@
 <colUsage columnID="80C14932-0C15-9E4F-148A-78528AF52D6D"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="F26F0A7E-8939-E808-2AF7-26CD04527D19" name="Techniki_Umiejetnosci_FK">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>AA52BFA7-87C1-F471-FA43-3E56FFCB05E1</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<indexState>Foreign Key</indexState>
-<isSurrogateKey>false</isSurrogateKey>
-<indexColumnUsage>
-<colUsage columnID="F4C57877-A6B6-9C9D-FE9F-6B689FB4BB4F"/>
-</indexColumnUsage>
-</ind_PK_UK>
 <ind_PK_UK id="01007B5D-A208-E457-F8F5-8CB352A70D74" name="Techniki_Bronie_FK">
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -381,6 +371,16 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="88617F49-6D0C-2C81-B43C-2E3B9DBA4A5E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="95BD4740-EFA9-806D-1CFB-8C5B23F00A21" name="Techniki_Umiejetnosci_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F4C57877-A6B6-9C9D-FE9F-6B689FB4BB4F"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>

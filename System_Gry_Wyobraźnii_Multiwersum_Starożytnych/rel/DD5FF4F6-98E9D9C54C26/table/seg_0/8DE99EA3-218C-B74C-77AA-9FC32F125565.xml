@@ -87,7 +87,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Klasy_Przeciwnikow_Nazwa" id="DEC04A52-CDDF-51BC-9F05-439A38D65C6E">
+<Column name="Posiadany_przez_Klase_Przeciwnikow" id="DEC04A52-CDDF-51BC-9F05-439A38D65C6E">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
@@ -115,9 +115,6 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="D6F05B4C-7B08-98F9-77C1-70DC094E85BA" referredColumn="6F58E1E6-1AC4-06F9-2C0A-F413F3C35CF5"/>
-</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -131,17 +128,6 @@
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
 <colUsage columnID="82F702E1-545C-1376-AEE1-4910E063D300"/>
-</indexColumnUsage>
-</ind_PK_UK>
-<ind_PK_UK id="F5A94B21-BF37-ECCC-FC17-DA4FA68C1F34" name="Przedmioty_Klasy_Przeciwników_FK">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>28118F81-1E29-11FB-54F4-04BE9A78BA73</generatorID>
-<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
-<indexState>Foreign Key</indexState>
-<isSurrogateKey>false</isSurrogateKey>
-<indexColumnUsage>
-<colUsage columnID="9638A0DE-D401-5C8C-356F-7F023372F7D0"/>
 </indexColumnUsage>
 </ind_PK_UK>
 <ind_PK_UK id="EFCBD5AF-51FA-C81E-BFE0-E581F7E81C1B" name="Przedmioty_Klasy_Przeciwnikow_FK">

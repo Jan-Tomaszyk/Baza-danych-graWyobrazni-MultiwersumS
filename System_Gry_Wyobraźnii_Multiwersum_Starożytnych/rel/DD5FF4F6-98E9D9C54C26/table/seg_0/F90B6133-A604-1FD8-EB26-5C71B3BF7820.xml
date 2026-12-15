@@ -41,8 +41,15 @@
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>2A1E557C-47E1-0E85-4871-C85AE8BDC8C1</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<constraintName>Klasa_postaci_Aktywna_CK</constraintName>
 <useDomainConstraints>false</useDomainConstraints>
 <use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>32B77823-F46A-92A5-CA9B-E0B40AE6819A</domain>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -61,7 +68,7 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
 <colAssociation fkAssociation="C28F5099-10CB-A86C-E656-79774F7F3B53" referredColumn="920B7A1B-406E-00E0-160C-5F32479DF730"/>
-<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="8C0EE595-AA5D-8698-11D8-723F3E8B9200"/>
+<colAssociation fkAssociation="B9F4680E-2B9A-F446-0274-51E4E6F1AE47" referredColumn="8C0EE595-AA5D-8698-11D8-723F3E8B9200"/>
 </associations>
 </Column>
 <Column name="Rangi_klasowe_Nazwa" id="9A8E03DC-258F-2D26-AB1E-ED51B08E428B">
@@ -76,7 +83,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="C3BD0ABD-4053-016F-0ED5-3B333EA93718"/>
+<colAssociation fkAssociation="B9F4680E-2B9A-F446-0274-51E4E6F1AE47" referredColumn="C3BD0ABD-4053-016F-0ED5-3B333EA93718"/>
 </associations>
 </Column>
 <Column name="Postacie_Id_postaci" id="2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5">
@@ -104,9 +111,6 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <previousColumn>false</previousColumn>
 <autoIncrementCycle>false</autoIncrementCycle>
-<associations>
-<colAssociation fkAssociation="4115C1F8-F605-FCF9-F771-E82DB23B1144" referredColumn="9C307386-0C91-279A-EA2F-0F2CF63661E4"/>
-</associations>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
@@ -145,10 +149,9 @@
 <colUsage columnID="003917F8-A66E-42A1-6C18-15362122F932"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="6B2C2980-AF4E-D735-5B72-D6AACA25D8BC" name="Klasa_postaci_Rangi_klasowe_FK">
-<createdBy>jeroj</createdBy>
-<createdTime>2026-12-05 17:01:04 UTC</createdTime>
-<generatorID>2BE06E2D-8B03-FC0F-C8FE-47716BF7DAC0</generatorID>
+<ind_PK_UK id="DA908C9A-4657-5AF8-D56D-125447EFC5D4" name="Klasa_postaci_Rangi_klasowe_FK">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>

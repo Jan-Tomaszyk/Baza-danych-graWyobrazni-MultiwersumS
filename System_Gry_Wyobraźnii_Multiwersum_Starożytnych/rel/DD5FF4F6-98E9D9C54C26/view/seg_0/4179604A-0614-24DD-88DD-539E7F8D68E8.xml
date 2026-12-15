@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="4179604A-0614-24DD-88DD-539E7F8D68E8" name="punkty_cech_z_klas">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>C1368EA6-44F1-98B1-A9FB-CE43A6A512BD</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT
+    p.ID_postaci,
+    p.Imie,
+    p.Nazwisko,
+    r.punkty_cech_na_awans,
+    k.aktywna,
+    k.Klasy_Nazwa,
+    -- elementy techniczne
+    ---- Przypisz numer wiersza w ramach każdej postaci, sortując od największej wartości
+    ROW_NUMBER() OVER
+    (
+        PARTITION BY p.ID_postaci 
+        ORDER BY r.punkty_cech_na_awans DESC
+    ) AS rn,
+    p.poziom
+FROM Postacie p 
+    INNER JOIN klasa_postaci k ON p.ID_postaci = k.Postacie_Id_postaci
+    INNER JOIN Rangi_klasowe r ON k.Klasy_Nazwa = r.Klasy_Nazwa
+        AND k.Rangi_klasowe_Nazwa=r.Nazwa]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ID_postaci" id="ADAEB9EB-35BE-B7C3-36EB-CB988265F692">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>ID_postaci</headerAlias>
+<reference>false</reference>
+<referencedColumn>993BC05F-1133-B37C-D2D8-8E53E2D764C1</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<tableAlias>p</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Imie" id="237E9226-8FAD-3105-7D3B-DBB7105C938D">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Imie</headerAlias>
+<reference>false</reference>
+<referencedColumn>2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<tableAlias>p</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwisko" id="4B638596-0CD2-A052-53FD-31B4B3C060A9">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Nazwisko</headerAlias>
+<reference>false</reference>
+<referencedColumn>8013AA1C-E383-C4B5-7166-EA08D5FE1D58</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<tableAlias>p</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="punkty_cech_na_awans" id="047ECF43-A5EF-8379-3CF3-E6E20D697426">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>punkty_cech_na_awans</headerAlias>
+<reference>false</reference>
+<referencedColumn>7C830A84-37E7-EB08-E7A8-E3F878208B51</referencedColumn>
+<table>E0AF0925-DBD4-4775-489B-28C1BF357C3D</table>
+<tableAlias>r</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="aktywna" id="1E61CDF1-19F6-C172-06A3-917B302434A2">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER</dataType>
+<headerAlias>aktywna</headerAlias>
+<reference>false</reference>
+<referencedColumn>013A8E2D-8DE0-4DE7-1D89-D2FD2A69F655</referencedColumn>
+<table>F90B6133-A604-1FD8-EB26-5C71B3BF7820</table>
+<tableAlias>k</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Klasy_Nazwa" id="3B57DC85-D50F-BA6E-8AEB-933536512E09">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Klasy_Nazwa</headerAlias>
+<reference>false</reference>
+<referencedColumn>003917F8-A66E-42A1-6C18-15362122F932</referencedColumn>
+<table>F90B6133-A604-1FD8-EB26-5C71B3BF7820</table>
+<tableAlias>k</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="rn" id="F2141AD8-2FDD-EEF9-5EB3-69B78199DFD8">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>rn</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>rn</headerAlias>
+<expression>ROW_NUMBER()OVER(PARTITIONBYp.ID_postaciORDERBYr.punkty_cech_na_awansDESC)</expression>
+<reference>false</reference>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="poziom" id="E7FA8460-77FF-C059-2B6E-63BDDFF1E7A5">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>poziom</headerAlias>
+<reference>false</reference>
+<referencedColumn>8BD73829-F69D-8A60-9504-D6021DF65824</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<tableAlias>p</tableAlias>
+<viewID>4179604A-0614-24DD-88DD-539E7F8D68E8</viewID>
+</viewElement>
+</viewElements>
+</TableView>

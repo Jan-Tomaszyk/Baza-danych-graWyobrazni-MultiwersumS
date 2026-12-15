@@ -28,7 +28,16 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>FD281677-4C3A-115A-7211-B0E1A1779368</importedID>
+<constraintName>Waluta_Glowna_CK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
 <use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>32B77823-F46A-92A5-CA9B-E0B40AE6819A</domain>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
+<defaultValue>0</defaultValue>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -78,7 +87,7 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>6FDB5D01-8046-0D18-7A2D-360F89BC04A5</importedID>
-<indexExpression>CASE WHEN Glowna = TRUE THEN 1 END</indexExpression>
+<indexExpression>CASE WHEN Glowna = 1 THEN 1 END</indexExpression>
 <indexState>Unique Plain Index</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 </ind_PK_UK>

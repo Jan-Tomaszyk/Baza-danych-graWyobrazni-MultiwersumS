@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Techniki_przedmiotow" directorySegmentName="seg_0" id="91EE9EE4-4110-6D39-7D35-7D5AF6E04268">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-15 00:13:47 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<engineerTo>
+<item key="DD5FF4F6-D517-DB83-0C1E-98E9D9C54C26" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>wymaga</nameOnSource>
+<nameOnTarget>dptyczy</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>C7B594AA-7DCC-DE56-63D0-EE17CF5F2B9A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4EF04BDD-97D1-58AB-FD7E-C8A0767AC96B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

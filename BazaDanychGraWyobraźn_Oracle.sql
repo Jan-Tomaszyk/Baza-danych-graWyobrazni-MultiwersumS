@@ -1544,26 +1544,6 @@ SELECT
 FROM bonusy_klasowe_postaci_na_poziom b JOIN POSTACIE p ON b.ID_postaci = p.ID_postaci;
 
 
-CREATE OR REPLACE VIEW punkty_cech_z_klas AS
-SELECT
-    p.ID_postaci,
-    p.Imie,
-    p.Nazwisko,
-    r.punkty_cech_na_awans,
-    k.aktywna,
-    k.Klasy_Nazwa,
-    -- elementy techniczne
-    ---- Przypisz numer wiersza w ramach każdej postaci, sortując od największej wartości
-    ROW_NUMBER() OVER
-    (
-        PARTITION BY p.ID_postaci 
-        ORDER BY r.punkty_cech_na_awans DESC
-    ) AS rn,
-    p.poziom
-FROM Postacie p 
-    INNER JOIN klasa_postaci k ON p.ID_postaci = k.Postacie_Id_postaci
-    INNER JOIN Rangi_klasowe r ON k.Klasy_Nazwa = r.Klasy_Nazwa
-        AND k.Rangi_klasowe_Nazwa=r.Nazwa;
 
 --POSTACIE II
 ---kontrola poprawności przydziału punktów cech z awansów i klasowych 

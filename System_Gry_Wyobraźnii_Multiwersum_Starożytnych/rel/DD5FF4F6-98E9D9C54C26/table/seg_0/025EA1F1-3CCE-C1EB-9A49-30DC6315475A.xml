@@ -23,7 +23,7 @@
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Premiowana_cecha_pierwsza" id="979C1F06-0424-8921-7350-F97B359D3AC3">
+<Column name="Premiowana_cecha_1" id="979C1F06-0424-8921-7350-F97B359D3AC3">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -38,18 +38,18 @@
 <valueDef value="Charyzma" description=""/>
 <valueDef value="Inteligencja" description=""/>
 <valueDef value="Kondycja" description=""/>
-<valueDef value="Madrosc" description=""/>
-<valueDef value="Poboznosc" description=""/>
-<valueDef value="Sila" description=""/>
+<valueDef value="Mądrość" description=""/>
+<valueDef value="Pobożność" description=""/>
+<valueDef value="Siła" description=""/>
 <valueDef value="Wola" description=""/>
-<valueDef value="Wytrzymalosc" description=""/>
-<valueDef value="Zrecznosc" description=""/>
-<valueDef value="Zwinnosc" description=""/>
+<valueDef value="Wytrzymałość" description=""/>
+<valueDef value="Zręczność" description=""/>
+<valueDef value="Zwinność" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Premiowana_cecha_druga" id="FE361BA4-D4C4-A764-816E-1C7A0D476796">
+<Column name="Premiowana_cecha_2" id="FE361BA4-D4C4-A764-816E-1C7A0D476796">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -64,18 +64,18 @@
 <valueDef value="Charyzma" description=""/>
 <valueDef value="Inteligencja" description=""/>
 <valueDef value="Kondycja" description=""/>
-<valueDef value="Madrosc" description=""/>
-<valueDef value="Poboznosc" description=""/>
-<valueDef value="Sila" description=""/>
+<valueDef value="Mądrość" description=""/>
+<valueDef value="Pobożność" description=""/>
+<valueDef value="Siła" description=""/>
 <valueDef value="Wola" description=""/>
-<valueDef value="Wytrzymalosc" description=""/>
-<valueDef value="Zrecznosc" description=""/>
-<valueDef value="Zwinnosc" description=""/>
+<valueDef value="Wytrzymałość" description=""/>
+<valueDef value="Zręczność" description=""/>
+<valueDef value="Zwinność" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="Premiowana_cecha_trzecia" id="D0B5EC4C-06A9-594B-3952-8A3F2B7F8E64">
+<Column name="Premiowana_cecha_3" id="D0B5EC4C-06A9-594B-3952-8A3F2B7F8E64">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
@@ -91,13 +91,13 @@
 <valueDef value="Charyzma" description=""/>
 <valueDef value="Inteligencja" description=""/>
 <valueDef value="Kondycja" description=""/>
-<valueDef value="Madrosc" description=""/>
-<valueDef value="Poboznosc" description=""/>
-<valueDef value="Sila" description=""/>
+<valueDef value="Mądrość" description=""/>
+<valueDef value="Pobożność" description=""/>
+<valueDef value="Siła" description=""/>
 <valueDef value="Wola" description=""/>
-<valueDef value="Wytrzymalosc" description=""/>
-<valueDef value="Zrecznosc" description=""/>
-<valueDef value="Zwinnosc" description=""/>
+<valueDef value="Wytrzymałość" description=""/>
+<valueDef value="Zręczność" description=""/>
+<valueDef value="Zwinność" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>

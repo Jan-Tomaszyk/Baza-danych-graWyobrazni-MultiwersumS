@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="C2D35D02-15F2-8C9D-98B6-7EA7AD130C56" name="maksymalne_punkty_cech_z_klas">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>5E391456-1B92-9DB2-E36B-51199A2A6258</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[SELECT
+    ID_postaci,
+    Imie,
+    Nazwisko,
+    (poziom-1)*SUM(punkty_cech_na_awans) AS maksymalne_punkty_klasowe,
+    LISTAGG(Klasy_Nazwa, ', ') AS przykładowe_potrzebne_aktywne_klasy
+FROM punkty_cech_z_klas punkty
+WHERE rn <= 2  -- Wybierz tylko wiersze z rangą 1 lub 2 dla każdej postaci
+GROUP BY ID_postaci, Imie, Nazwisko, poziom]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ID_postaci" id="331164CD-732F-9327-C7BE-19E7DBCA88A8">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>ID_postaci</headerAlias>
+<reference>false</reference>
+<referencedColumn>993BC05F-1133-B37C-D2D8-8E53E2D764C1</referencedColumn>
+<viewID>C2D35D02-15F2-8C9D-98B6-7EA7AD130C56</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Imie" id="3290C900-7B8B-2AEB-A670-05676D551056">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Imie</headerAlias>
+<reference>false</reference>
+<referencedColumn>2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80</referencedColumn>
+<viewID>C2D35D02-15F2-8C9D-98B6-7EA7AD130C56</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwisko" id="B04A1BB9-2516-2FC4-529A-76C8D95046D2">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Nazwisko</headerAlias>
+<reference>false</reference>
+<referencedColumn>8013AA1C-E383-C4B5-7166-EA08D5FE1D58</referencedColumn>
+<viewID>C2D35D02-15F2-8C9D-98B6-7EA7AD130C56</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="maksymalne_punkty_klasowe" id="A99A3F4C-765B-02B2-70A8-C698848F93E4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>maksymalne_punkty_klasowe</alias>
+<dataType>NUMBER</dataType>
+<headerAlias>maksymalne_punkty_klasowe</headerAlias>
+<expression>(poziom-1)*SUM(punkty_cech_na_awans)</expression>
+<reference>false</reference>
+<viewID>C2D35D02-15F2-8C9D-98B6-7EA7AD130C56</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="przykładowe_potrzebne_aktywne_klasy" id="CEF61CDE-DAC6-402D-2822-4F3A74C79610">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>przykładowe_potrzebne_aktywne_klasy</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>przykładowe_potrzebne_aktywne_klasy</headerAlias>
+<expression>LISTAGG(Klasy_Nazwa,&apos;, &apos;)</expression>
+<reference>false</reference>
+<viewID>C2D35D02-15F2-8C9D-98B6-7EA7AD130C56</viewID>
+</viewElement>
+</viewElements>
+</TableView>

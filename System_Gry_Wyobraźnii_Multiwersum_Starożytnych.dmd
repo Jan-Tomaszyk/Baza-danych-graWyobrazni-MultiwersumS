@@ -9,5 +9,8 @@
 <designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="6AF69812-4E10-416E-06A9-5B3324D6D3C0">
 <designStoragePath>C:\BazaDanychGraWyobraźn_Oracle</designStoragePath>
 </designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="33AFD4AB-1117-B127-0481-34CA71EFFBD9">
+<designStoragePath>C:\BazaDanychGraWyobraźn_Oracle</designStoragePath>
+</designDescr>
 </usedDesignStorageDescriptors>
 </OSDM_Design>

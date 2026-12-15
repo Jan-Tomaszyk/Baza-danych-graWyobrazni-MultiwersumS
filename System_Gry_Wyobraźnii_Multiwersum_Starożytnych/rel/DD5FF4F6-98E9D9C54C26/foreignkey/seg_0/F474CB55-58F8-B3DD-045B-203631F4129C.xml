@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F474CB55-58F8-B3DD-045B-203631F4129C" containerWithKeyObject="523E72C1-B622-F33A-6AD4-0F38B5AE46C4" localFKIndex="79B79BE1-762A-79B7-3EDC-A6DF7AAFB1EE" name="Punkty_Klasowe_Klasy_FKv2">
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F474CB55-58F8-B3DD-045B-203631F4129C" containerWithKeyObject="523E72C1-B622-F33A-6AD4-0F38B5AE46C4" localFKIndex="79B79BE1-762A-79B7-3EDC-A6DF7AAFB1EE" name="Punkty_Klasowe_Klasy_FK">
 <sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>Jasiu</createdBy>
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>

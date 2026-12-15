@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_1" id="B9F4680E-2B9A-F446-0274-51E4E6F1AE47" containerWithKeyObject="F90B6133-A604-1FD8-EB26-5C71B3BF7820" localFKIndex="DA908C9A-4657-5AF8-D56D-125447EFC5D4" name="Klasa_postaci_Rangi_klasowe_FK">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>28FF580C-71F0-3E73-4896-40EA12AA04DE</importedID>
+<referredTableLongName>Rangi_klasowe</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E0AF0925-DBD4-4775-489B-28C1BF357C3D</referredTableID>
+<keyObject>C4EC1C1F-3C77-3829-B314-BE1BAE131051</keyObject>
+<referredKeyID>C4EC1C1F-3C77-3829-B314-BE1BAE131051</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Nazwa,Klasy_Nazwa</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

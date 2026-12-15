@@ -7,49 +7,49 @@
 <importedID>F3F14293-786D-21BC-AE4B-98ACD0248F39</importedID>
 <userDefined>true</userDefined>
 <userDefinedSQL><![CDATA[SELECT
-    RASY.Nazwa,
-    100+Mądrość*5             AS Mana,
+    Rasy.Nazwa,
+    100+Madrosc*5             AS Mana,
     Inteligencja*2            AS Regeneracja_many,
-    50+Wytrzymałość*5         AS Życie,
+    50+Wytrzymalosc*5         AS Zycie,
     100+Kondycja*5            AS Energia,
     Kondycja/10.0             AS Regeneracja_Energii,
     Round(inteligencja/5)     AS Koszt_Energetyczny_Regeneracji_many,
     --alternatywnie Round(Regeneracja_many/10) (z dołożonym podzapytaniem)
-    Pancerz_Ogólny,
-    Pancerz_miękki,
+    Pancerz_Ogolny,
+    Pancerz_miekki,
     Pancerz_twardy,
     Ochrona_przed_zimnem
-FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDefinedSQL>
+FROM Cechy_Rasowe INNER JOIN Rasy ON Cechy_Rasowe.Nazwa = Rasy.Nazwa]]></userDefinedSQL>
 <viewElements>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwa" id="9F3816CC-65BF-731B-06FC-F0D79403986D">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Nazwa" id="2D5A2AD9-FCBB-3A14-DFC7-518343709973">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<dataType>VARCHAR2 (256)</dataType>
+<dataType>VARCHAR2 (255)</dataType>
 <headerAlias>Nazwa</headerAlias>
 <reference>false</reference>
 <referencedColumn>08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0</referencedColumn>
-<tableAlias>RASY</tableAlias>
+<tableAlias>Rasy</tableAlias>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Mana" id="32D15C48-6459-DC76-D86C-1594282EA5F3">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Mana" id="DB19C0EE-A8BC-9B01-56EA-3296FDDB7213">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <alias>Mana</alias>
 <dataType>NUMBER</dataType>
 <headerAlias>Mana</headerAlias>
-<expression>100+Mądrość*5</expression>
+<expression>100+Madrosc*5</expression>
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_many" id="CBB49664-5313-B1D4-A71B-71C3CE25A864">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_many" id="94FBD91C-32DB-ABC8-2DF1-76CBCEFEB9D3">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -60,22 +60,22 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDef
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Życie" id="EAB56B47-24A0-7B97-DB62-FC9585843826">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zycie" id="C5E24B9E-4DF3-4DE4-6A20-144BFE93FAD1">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<alias>Życie</alias>
+<alias>Zycie</alias>
 <dataType>NUMBER</dataType>
-<headerAlias>Życie</headerAlias>
-<expression>50+Wytrzymałość*5</expression>
+<headerAlias>Zycie</headerAlias>
+<expression>50+Wytrzymalosc*5</expression>
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Energia" id="21854389-0DB9-55B4-8A03-E0C281F5A083">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Energia" id="BE41C28B-F2E4-242A-8989-3AB745AC2C65">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -86,9 +86,9 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDef
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_Energii" id="D19A2C54-5484-C0C3-71A1-9284D366C5F0">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Regeneracja_Energii" id="2C648AC0-DA24-C3E6-EC33-074791633B6D">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -99,9 +99,9 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDef
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Koszt_Energetyczny_Regeneracji_many" id="CD8FDF94-6C4C-C6C4-C966-1A7AA3F18EB7">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Koszt_Energetyczny_Regeneracji_many" id="B851AF43-080B-132F-4B6F-55B07B7AA978">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -112,31 +112,35 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDef
 <reference>false</reference>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_Ogólny" id="85DE9272-EC2C-16B7-7BFB-573554C07F64">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_Ogolny" id="D7AE3FB6-F3B7-20AD-FC89-0390DAF0D439">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<dataType>UNKNOWN</dataType>
-<headerAlias>Pancerz_Ogólny</headerAlias>
+<dataType>INTEGER</dataType>
+<headerAlias>Pancerz_Ogolny</headerAlias>
 <reference>false</reference>
+<referencedColumn>0F8CCB44-546F-FDBA-6062-8B8C65976528</referencedColumn>
+<table>CA9C6197-F332-13AD-1BF3-9C8E8BDF535C</table>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_miękki" id="31A63138-34C2-96CF-1B4C-19A58C6A5368">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_miekki" id="079C04F1-502B-FFA9-A1D7-3F66B98A7CEC">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<dataType>UNKNOWN</dataType>
-<headerAlias>Pancerz_miękki</headerAlias>
+<dataType>INTEGER</dataType>
+<headerAlias>Pancerz_miekki</headerAlias>
 <reference>false</reference>
+<referencedColumn>9F4BB028-019E-EA9F-D9E6-99EC69CD8D5E</referencedColumn>
+<table>CA9C6197-F332-13AD-1BF3-9C8E8BDF535C</table>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_twardy" id="F0493E13-7401-5C20-44E4-405F339C2269">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Pancerz_twardy" id="9FD16459-99B9-1B47-4AD7-01F16F7B27FC">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
@@ -147,9 +151,9 @@ FROM Cechy_Rasowe INNER JOIN RASY ON Cechy_Rasowe.Nazwa = RASY.Nazwa]]></userDef
 <table>CA9C6197-F332-13AD-1BF3-9C8E8BDF535C</table>
 <viewID>997E37FD-A1D4-93B7-47AE-61C760271077</viewID>
 </viewElement>
-<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Ochrona_przed_zimnem" id="06D6D70B-4550-BC14-BA36-CC9EC4F2F002">
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Ochrona_przed_zimnem" id="12611BA0-71C3-CC1D-D21C-481BACB32B62">
 <createdBy>Jasiu</createdBy>
-<createdTime>2026-12-08 02:12:54 UTC</createdTime>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>

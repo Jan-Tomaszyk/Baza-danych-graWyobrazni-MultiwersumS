@@ -1,0 +1,248 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="ED5D0140-ECE2-4B55-BBCF-276C97423A6E" name="bonusy_klasowe_na_poziom">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>48F5CEFE-AE50-C6B5-0D8F-D396C62CBFF9</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[WITH bonusy_z_rang AS
+(
+    SELECT
+        (bonus_do_cech_wartosc/bonus_do_cech_co_poziomow) AS bonus_na_poziom,
+        Klasy_Nazwa,
+        Nazwa
+    FROM Rangi_klasowe
+)
+SELECT 
+    Postacie_Id_postaci,
+    klasa_postaci.Klasy_Nazwa AS Nazwa_Klasy,
+    CASE
+        WHEN 'Mądrość' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Madrosc_na_poziom,
+    CASE
+        WHEN 'Inteligencja' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Inteligencja_na_poziom,
+    CASE
+        WHEN 'Wola' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Wola_na_poziom,
+    CASE
+        WHEN 'Pobożność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Poboznosc_na_poziom,
+    CASE
+        WHEN 'Charyzma' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Charyzma_na_poziom,
+    CASE
+        WHEN 'Wytrzymałość' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Wytrzymalosc_na_poziom,
+    CASE
+        WHEN 'Siła' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Sila_na_poziom,
+    CASE
+        WHEN 'Zręczność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Zrecznosc_na_poziom,
+    CASE
+        WHEN 'Zwinność' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Zwinnosc_na_poziom,
+    CASE
+        WHEN 'Kondycja' IN(Premiowana_cecha_1, Premiowana_cecha_2, Premiowana_cecha_3)--(SELECT Cecha FROM Klasy_Cechy) 
+        THEN bonus_na_poziom
+        ELSE 0
+    END AS Kondycja_na_poziom,
+    aktywna
+FROM klasa_postaci
+    INNER JOIN bonusy_z_rang 
+        ON klasa_postaci.Klasy_Nazwa = bonusy_z_rang.Klasy_Nazwa
+            AND klasa_postaci.Rangi_klasowe_Nazwa = bonusy_z_rang.Nazwa
+    INNER JOIN KLASY--Klasy_Cechy
+        ON klasa_postaci.Klasy_Nazwa=Klasy.nazwa
+--ORDER BY ID_postaci]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Postacie_Id_postaci" id="5745D568-343F-11E4-01EF-D2408A158EC6">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>Postacie_Id_postaci</headerAlias>
+<reference>false</reference>
+<referencedColumn>2EDF8DFF-71A5-8D05-6537-A1B2A3ACD1F5</referencedColumn>
+<table>F90B6133-A604-1FD8-EB26-5C71B3BF7820</table>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="AS" id="63BC5791-9B19-0102-7CA7-FFFC030C99E4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Nazwa_Klasy</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Nazwa_Klasy</headerAlias>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Madrosc_na_poziom" id="B54B2EF4-9961-BB32-959C-5020E391CBE4">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Madrosc_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Madrosc_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Mądrość&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Inteligencja_na_poziom" id="C5EF1564-FB34-42D3-C280-4CFA82EF8DCB">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Inteligencja_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Inteligencja_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Inteligencja&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wola_na_poziom" id="3F45AAF9-2446-4C49-A244-91132F836568">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wola_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wola_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Wola&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Poboznosc_na_poziom" id="E011CCDA-91FB-CAD0-A35A-17B28AD4EE3B">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Poboznosc_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Poboznosc_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Pobożność&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Charyzma_na_poziom" id="50ADAF86-5559-D59B-4EA8-FC859FF63987">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Charyzma_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Charyzma_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Charyzma&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wytrzymalosc_na_poziom" id="BDCD8369-1727-A04D-C550-2045B4D360CE">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Wytrzymalosc_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wytrzymalosc_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Wytrzymałość&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Sila_na_poziom" id="3CDC843B-4757-DA04-097E-E2639E9BB11C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Sila_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Sila_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Siła&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zrecznosc_na_poziom" id="BA0D230D-F0C1-9A1F-FF14-E41979EE90AB">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zrecznosc_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zrecznosc_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Zręczność&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zwinnosc_na_poziom" id="A5BE7DCF-5085-4FD4-8EE3-BD03F763D065">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Zwinnosc_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zwinnosc_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Zwinność&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Kondycja_na_poziom" id="68CF06EB-AE80-4D10-64F6-5C567F6B0F79">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<alias>Kondycja_na_poziom</alias>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Kondycja_na_poziom</headerAlias>
+<expression>CASEWHEN&apos;Kondycja&apos;IN(Premiowana_cecha_1,Premiowana_cecha_2,Premiowana_cecha_3)THENbonus_na_poziomELSE0END</expression>
+<reference>false</reference>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="aktywna" id="C48A3546-B4CF-F9D8-B485-B71B1AFD3AB5">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>NUMBER</dataType>
+<headerAlias>aktywna</headerAlias>
+<reference>false</reference>
+<referencedColumn>013A8E2D-8DE0-4DE7-1D89-D2FD2A69F655</referencedColumn>
+<table>F90B6133-A604-1FD8-EB26-5C71B3BF7820</table>
+<viewID>ED5D0140-ECE2-4B55-BBCF-276C97423A6E</viewID>
+</viewElement>
+</viewElements>
+</TableView>

@@ -11,15 +11,16 @@
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
 <Column name="Nazwa" id="08D8D9C2-66B6-D7E7-EA7D-E54EA84FE1E0">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>98BD9DCB-82FF-8010-3980-5D839A25F343</generatorID>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>256</dataTypeSize>
-<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Rozumnosc" id="ADB583AD-5878-E208-88CF-66F1905C5243">
@@ -28,7 +29,15 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>D7429C00-602F-8AD5-5C4A-2EDA757595DF</importedID>
+<constraintName>Rasy_Rozumnosc_CK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
 <use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>32B77823-F46A-92A5-CA9B-E0B40AE6819A</domain>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -326,6 +335,7 @@
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Typ_przejecia" id="582E5C9C-8C9E-E75E-E2CF-913FD7AAFFD4">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
 <createdBy>jeroj</createdBy>
 <createdTime>2026-12-05 17:01:04 UTC</createdTime>
 <generatorID>56FF1DAB-2A68-0567-7B61-7BEDE4028526</generatorID>
@@ -333,9 +343,9 @@
 <constraintName>Typy_przejecia</constraintName>
 <nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
+<use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>256</dataTypeSize>
+<domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <listOfValues>
 <valueDef value="Bestii(Beast soul)" description=""/>
 <valueDef value="Maszyny(Machina soul)" description=""/>
@@ -343,7 +353,7 @@
 <valueDef value="Zwierzece(animal soul)" description=""/>
 <valueDef value="bozka(goddo soul)" description=""/>
 </listOfValues>
-<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 <Column name="Zdolnosci_rasowe" id="DE3CF1D0-5DC0-FF38-7346-1BE669187F9F">

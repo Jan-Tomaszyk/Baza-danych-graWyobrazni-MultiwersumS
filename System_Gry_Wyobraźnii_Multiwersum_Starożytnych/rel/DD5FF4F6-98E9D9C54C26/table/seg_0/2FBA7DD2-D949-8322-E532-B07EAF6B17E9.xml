@@ -27,7 +27,15 @@
 <createdTime>2026-12-08 02:12:54 UTC</createdTime>
 <ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
 <importedID>DC5A866C-5986-0DD7-9C1F-C2B4A48E61B0</importedID>
+<constraintName>Umiejetnosci_Poboczna_CK</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
 <use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>32B77823-F46A-92A5-CA9B-E0B40AE6819A</domain>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
@@ -43,9 +51,9 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <listOfValues>
-<valueDef value="Blogoslawienstwa" description=""/>
+<valueDef value="Blogosławienstwa" description=""/>
 <valueDef value="Fizyczna" description=""/>
-<valueDef value="Klatwy" description=""/>
+<valueDef value="Klątwy" description=""/>
 <valueDef value="Magia" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
@@ -67,7 +75,7 @@
 <valueDef value="atrybut" description=""/>
 <valueDef value="specjalizacja" description=""/>
 <valueDef value="typ" description=""/>
-<valueDef value="umiejetnosc szczegolowa" description=""/>
+<valueDef value="umiejętność szczegółowa" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -86,7 +94,7 @@
 <listOfValues>
 <valueDef value="kategoria" description=""/>
 <valueDef value="kategoria(+1)" description=""/>
-<valueDef value="umiejetnosc" description=""/>
+<valueDef value="umiejętność" description=""/>
 </listOfValues>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
@@ -103,6 +111,7 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <domain>691853F5-50EC-2F84-A078-06257488AA3F</domain>
 <listOfValues>
+<valueDef value="nierzadka" description=""/>
 <valueDef value="powszechna" description=""/>
 <valueDef value="rzadka" description=""/>
 <valueDef value="zaginiona" description=""/>

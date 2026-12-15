@@ -1,0 +1,193 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableView class="oracle.dbtools.crest.model.design.relational.TableView" directorySegmentName="seg_0" id="DAA14186-4818-D667-D26E-D2EC3726D282" name="bonusy_klasowe_postaci_na_poziom">
+<sourceDDLFile>BazaDanychGraWyobraźn_Oracle.sql</sourceDDLFile>
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<importedID>5952FF43-2322-4252-DEAA-928C874F96D0</importedID>
+<userDefined>true</userDefined>
+<userDefinedSQL><![CDATA[WITH Obliczenia AS
+(--FILTER (WHERE aktywna)
+    SELECT 
+    Postacie_Id_postaci,
+    SUM(Madrosc_na_poziom) AS Madrosc_na_poziom,
+    SUM(Inteligencja_na_poziom) AS Inteligencja_na_poziom,
+    SUM(Wola_na_poziom) AS Wola_na_poziom,
+    SUM(Poboznosc_na_poziom) AS Poboznosc_na_poziom,
+    SUM(Charyzma_na_poziom) AS Charyzma_na_poziom,
+    SUM(Wytrzymalosc_na_poziom) AS Wytrzymalosc_na_poziom,
+    SUM(Sila_na_poziom) AS Sila_na_poziom,
+    SUM(Zrecznosc_na_poziom) AS Zrecznosc_na_poziom,
+    SUM(Zwinnosc_na_poziom) AS Zwinnosc_na_poziom,
+    SUM(Kondycja_na_poziom) AS Kondycja_na_poziom
+    FROM bonusy_klasowe_na_poziom
+    WHERE aktywna=1
+    GROUP BY Postacie_Id_postaci
+)
+SELECT 
+    ID_postaci,
+    Imie,
+    NAZWISKO,
+    Madrosc_na_poziom,
+    Inteligencja_na_poziom,
+    Wola_na_poziom,
+    Poboznosc_na_poziom,
+    Charyzma_na_poziom,
+    Wytrzymalosc_na_poziom,
+    Sila_na_poziom,
+    Zrecznosc_na_poziom,
+    Zwinnosc_na_poziom,
+    Kondycja_na_poziom
+FROM Obliczenia o JOIN POSTACIE p ON o.Postacie_Id_postaci = p.ID_postaci]]></userDefinedSQL>
+<viewElements>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="ID_postaci" id="B5D31E3C-8680-9BF9-7941-CE3F922F3F4B">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>INTEGER</dataType>
+<headerAlias>ID_postaci</headerAlias>
+<reference>false</reference>
+<referencedColumn>993BC05F-1133-B37C-D2D8-8E53E2D764C1</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Imie" id="21D65098-123E-396B-81D3-7E56B2237EB8">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>Imie</headerAlias>
+<reference>false</reference>
+<referencedColumn>2DD9E2F4-53F7-DE26-22EC-917EB4DD6F80</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="NAZWISKO" id="66F0699D-0B37-C635-40D3-2FBA9959189C">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>VARCHAR2 (255)</dataType>
+<headerAlias>NAZWISKO</headerAlias>
+<reference>false</reference>
+<referencedColumn>8013AA1C-E383-C4B5-7166-EA08D5FE1D58</referencedColumn>
+<table>95D5BFFA-2B9C-74E3-DA2B-F5B1D5B2658C</table>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Madrosc_na_poziom" id="DFAA0AB5-C710-7805-7033-EB6DDD7293A1">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Madrosc_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Inteligencja_na_poziom" id="9F380A8C-27EE-E059-2CD0-D7377064B85F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Inteligencja_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wola_na_poziom" id="CB76F35A-E63E-C36C-D550-5756BDEE0472">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wola_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Poboznosc_na_poziom" id="23D90AB2-3987-EC3B-6AC4-59481D2A5B45">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Poboznosc_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Charyzma_na_poziom" id="1A468FE6-BF1D-8322-4E65-9F7BB20A2A27">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Charyzma_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Wytrzymalosc_na_poziom" id="57362DF1-E1B9-6E1F-6AA6-68CF1A93CE83">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Wytrzymalosc_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Sila_na_poziom" id="C5B727B3-35AA-0549-DFA6-4C48F977EDFA">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Sila_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zrecznosc_na_poziom" id="0D9F6B0A-D1EF-CAE4-4BF9-83A43C0F367F">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zrecznosc_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Zwinnosc_na_poziom" id="D6C50D13-2DF3-9445-8B89-8188942903D2">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Zwinnosc_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+<viewElement class="oracle.dbtools.crest.model.design.relational.ColumnView" name="Kondycja_na_poziom" id="D23858A3-732F-3A8A-79A4-046E2640E977">
+<createdBy>Jasiu</createdBy>
+<createdTime>2026-12-14 23:47:19 UTC</createdTime>
+<ownerDesignName>System_Gry_Wyobraźnii_Multiwersum_Starożytnych</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<dataType>UNKNOWN</dataType>
+<headerAlias>Kondycja_na_poziom</headerAlias>
+<reference>false</reference>
+<viewID>DAA14186-4818-D667-D26E-D2EC3726D282</viewID>
+</viewElement>
+</viewElements>
+</TableView>
